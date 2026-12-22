@@ -1,4 +1,4 @@
-![imagens](https://github.com/Josue-Praciano/Modelagem-Ontologica-de-Tracos-Tipologicos/imagens/PPGI-ufrj-logo.png)
+![Logo PPGI UFRJ](imagens/PPGI-ufrj-logo.png)
 
 # Pesquisa em Linguística Computacional e Ontologias — PPGI/UFRJ
 
@@ -52,10 +52,9 @@ Para inspecionar o recorte de pesquisa (**português, italiano, francês, occita
 
 ## Imagens disponibilizadas
 - Mapa de calor (*heatmap*) das 12 categorias OLiA para as 5 línguas em foco:
-![imagens](https://github.com/Josue-Praciano/Modelagem-Ontologica-de-Tracos-Tipologicos/outputs/heatmap_5_linguas.png)
+![Heatmap 5 línguas](outputs/heatmap_5_linguas.png)
 - Diagrama estrutural da ontologia em 3 camadas (Glottolog $\rightarrow$ Grambank $\rightarrow$ OLiA) em Mermaid:
-![iamgens](https://github.com/Josue-Praciano/Modelagem-Ontologica-de-Tracos-Tipologicos/imagens/diagrama_ontologia_mermaid.png)
-
+![Diagrama da ontologia](imagens/diagram.png)
 ---
 
 ## Como reproduzir
