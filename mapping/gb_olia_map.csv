@@ -1,0 +1,20 @@
+gb_id,relation,olia_class,notes
+GB020,rdfs:subClassOf,http://purl.org/olia/olia.owl#DefiniteArticle,Artigo definido ou específico (separa românicas do japonês; variações em dialetos occitanos)
+GB021,rdfs:subClassOf,http://purl.org/olia/olia.owl#IndefiniteArticle,Artigo indefinido (separa românicas do japonês)
+GB042,skos:relatedMatch,http://purl.org/olia/olia-top.owl#NumberFeature,Marcação de plural em substantivos
+GB043,skos:relatedMatch,http://purl.org/olia/olia-top.owl#NumberFeature,Concordância de número no sintagma nominal
+GB046,skos:broadMatch,http://purl.org/olia/olia-top.owl#NumberFeature,Marcador de plural associativo (ex.: japonês -tachi; ausente nas românicas)
+GB051,skos:broadMatch,http://purl.org/olia/olia-top.owl#GenderFeature,Sistema de gênero gramatical baseado em sexo (românicas vs. japonês)
+GB052,skos:broadMatch,http://purl.org/olia/olia-top.owl#GenderFeature,Sistema de gênero/classes nominais baseado em animacidade
+GB068,skos:relatedMatch,http://purl.org/olia/olia.owl#Adjective,Adjetivos predicativos com comportamento verbal (ex.: i-adjectives no japonês)
+GB069,skos:relatedMatch,http://purl.org/olia/olia.owl#Adjective,Adjetivos atributivos com comportamento verbal (ex.: i-adjectives no japonês)
+GB074,rdfs:subClassOf,http://purl.org/olia/olia.owl#Adposition,Uso de preposições (línguas românicas)
+GB075,rdfs:subClassOf,http://purl.org/olia/olia.owl#Adposition,Uso de posposições (japonês)
+GB079,skos:broadMatch,http://purl.org/olia/olia.owl#Affix,Verbos com prefixos/proclíticos
+GB080,skos:broadMatch,http://purl.org/olia/olia.owl#Affix,Verbos com sufixos/enclíticos (predominante no japonês)
+GB086,skos:broadMatch,http://purl.org/olia/olia-top.owl#AspectFeature,Distinção morfológica entre aspecto perfectivo e imperfectivo
+GB089,skos:relatedMatch,http://purl.org/olia/olia-top.owl#PersonFeature,Indexação do argumento S/A por sufixo no verbo (presente nas românicas; ausente no japonês)
+GB130,skos:relatedMatch,http://purl.org/olia/olia.owl#WordOrderInverse,Ordem dos constituintes principais SV vs. VS
+GB131,skos:relatedMatch,http://purl.org/olia/olia.owl#WordOrderInverse,Ordem dos constituintes principais VO (românicas) vs. OV (japonês)
+GB139,skos:broadMatch,http://purl.org/olia/olia.owl#Negation,Distinção entre negação imperativa/proibitiva e declarativa
+GB140,skos:relatedMatch,http://purl.org/olia/olia.owl#NegativeParticle,Mesma partícula/estratégia de negação para predicação verbal existencial e nominal

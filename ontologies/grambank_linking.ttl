@@ -1,0 +1,43 @@
+@prefix grambank: <https://example.org/grambank-olia/> .
+@prefix olia: <http://purl.org/olia/olia.owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+grambank:GB020 rdfs:subClassOf olia:DefiniteArticle .
+
+grambank:GB021 rdfs:subClassOf olia:IndefiniteArticle .
+
+grambank:GB042 skos:relatedMatch <http://purl.org/olia/olia-top.owl#NumberFeature> .
+
+grambank:GB043 skos:relatedMatch <http://purl.org/olia/olia-top.owl#NumberFeature> .
+
+grambank:GB046 skos:broadMatch <http://purl.org/olia/olia-top.owl#NumberFeature> .
+
+grambank:GB051 skos:broadMatch <http://purl.org/olia/olia-top.owl#GenderFeature> .
+
+grambank:GB052 skos:broadMatch <http://purl.org/olia/olia-top.owl#GenderFeature> .
+
+grambank:GB068 skos:relatedMatch olia:Adjective .
+
+grambank:GB069 skos:relatedMatch olia:Adjective .
+
+grambank:GB074 rdfs:subClassOf olia:Adposition .
+
+grambank:GB075 rdfs:subClassOf olia:Adposition .
+
+grambank:GB079 skos:broadMatch olia:Affix .
+
+grambank:GB080 skos:broadMatch olia:Affix .
+
+grambank:GB086 skos:broadMatch <http://purl.org/olia/olia-top.owl#AspectFeature> .
+
+grambank:GB089 skos:relatedMatch <http://purl.org/olia/olia-top.owl#PersonFeature> .
+
+grambank:GB130 skos:relatedMatch olia:WordOrderInverse .
+
+grambank:GB131 skos:relatedMatch olia:WordOrderInverse .
+
+grambank:GB139 skos:broadMatch olia:Negation .
+
+grambank:GB140 skos:relatedMatch olia:NegativeParticle .
+

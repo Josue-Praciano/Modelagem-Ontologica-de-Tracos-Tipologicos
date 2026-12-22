@@ -1,0 +1,2362 @@
+glottocode,lingua,family_id,familia,Adjective,Adposition,Affix,AspectFeature,DefiniteArticle,GenderFeature,IndefiniteArticle,Negation,NegativeParticle,NumberFeature,PersonFeature,WordOrderInverse
+abad1241,Abadi,aust1307,Austronesian,0,1,1,0,0,0,0,0,1,1,0,1
+abar1238,Mungbam,atla1278,Atlantic-Congo,0,1,0,1,1,1,0,1,0,0,0,1
+abau1245,Abau,sepi1257,Sepik,0,1,1,0,0,1,0,1,0,0,0,1
+abee1242,Abé,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,0,0,1
+aben1249,Abenlen Ayta,aust1307,Austronesian,0,0,0,1,0,0,0,0,0,0,0,1
+abip1241,Abipon,guai1249,Guaicuruan,0,1,1,1,0,1,0,0,0,0,1,1
+abkh1244,Abkhaz,abkh1242,Abkhaz-Adyge,1,1,1,1,1,1,1,1,1,0,0,1
+abua1245,Abu' Arapesh,nucl1708,Nuclear Torricelli,0,1,1,0,0,1,1,1,0,1,0,1
+abui1241,Abui,timo1261,Timor-Alor-Pantar,1,0,1,1,1,0,0,1,1,1,0,1
+acha1249,Longchuan Achang,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,1,0,0,1
+acha1250,Achagua,araw1281,Arawakan,0,1,1,0,0,1,0,1,1,0,1,1
+ache1245,Acheron,narr1279,Narrow Talodi,0,1,1,1,0,1,0,0,0,1,0,1
+ache1246,Aché,tupi1275,Tupian,1,1,1,1,0,1,0,1,0,0,0,1
+achi1256,Achi,maya1287,Mayan,1,1,1,1,1,0,0,0,0,0,1,1
+achi1257,Acehnese,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,1,1
+achu1247,Achumawi,pala1350,Palaihnihan,0,0,1,1,0,0,1,0,0,0,0,1
+achu1248,Achuar-Shiwiar,jiva1245,Chicham,1,0,1,1,0,0,0,1,1,0,1,1
+acol1236,Acoli,nilo1247,Nilotic,1,1,1,0,0,0,0,1,0,0,0,0
+adan1251,Adang,timo1261,Timor-Alor-Pantar,1,0,1,1,1,0,0,1,0,0,0,1
+adny1235,Adnyamathanha,pama1250,Pama-Nyungan,0,1,1,1,0,0,0,1,0,1,1,1
+adon1237,Adonara,aust1307,Austronesian,1,1,0,0,0,0,0,1,0,0,1,1
+adze1240,Adzera,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,1,0,1
+aeky1238,Aekyom,kamu1264,Kamula-Elevala,0,1,1,1,0,0,0,1,0,0,0,1
+afad1236,Afade,afro1255,Afro-Asiatic,1,0,1,1,0,1,0,0,0,0,0,1
+afar1241,Afar,afro1255,Afro-Asiatic,1,1,1,1,0,0,0,1,0,0,1,1
+aghe1239,Aghem,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+aghu1254,Aghu Tharnggalu,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+aghu1255,Aghu,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,1,0,1,1
+aghw1237,Aghwan,nakh1245,Nakh-Daghestanian,0,1,1,1,1,1,0,1,1,0,1,1
+agob1244,Agob-Ende-Kawam,paho1240,Pahoturi,0,1,1,1,0,0,0,1,1,0,1,1
+agua1253,Aguaruna,jiva1245,Chicham,1,0,1,1,0,0,1,1,0,0,1,1
+agus1235,Agusan Manobo,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,1,1
+agut1237,Agutaynen,aust1307,Austronesian,0,0,1,1,1,0,1,1,0,0,0,1
+aheu1239,Thavung,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,1,0,0,1
+ahin1234,Ahin-Kayapa Kalanguya,aust1307,Austronesian,0,0,1,1,1,0,1,0,0,0,1,1
+ahom1240,Ahom,taik1256,Tai-Kadai,0,1,0,0,0,0,0,1,1,0,0,1
+aime1238,Aimele,bosa1245,Bosavi,0,1,1,1,1,0,1,1,1,1,1,1
+ainu1240,Hokkaido Ainu,ainu1252,Ainu,1,1,1,1,0,0,0,1,0,0,1,1
+aito1238,Aiton,taik1256,Tai-Kadai,1,1,0,0,1,0,0,1,1,1,0,1
+ajab1235,Aja (Benin),atla1278,Atlantic-Congo,1,1,0,0,1,0,1,1,0,0,0,1
+ajas1235,Aja (South Sudan),kres1240,Kresh-Aja,1,1,1,0,0,0,0,0,0,0,1,1
+ajie1238,Ajië,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,0
+ajyi1238,Ajyíninka Apurucayali,araw1281,Arawakan,0,0,0,0,0,1,0,0,0,0,1,1
+akab1249,Akabea,grea1241,Great Andamanese,1,1,1,1,1,0,0,1,1,0,0,1
+akaj1239,Akajeru,grea1241,Great Andamanese,0,1,1,1,0,0,0,1,1,0,0,1
+akan1250,Akan,atla1278,Atlantic-Congo,0,0,1,1,1,0,0,1,0,1,0,0
+akei1237,Akei,aust1307,Austronesian,0,1,0,0,0,0,0,1,0,0,0,1
+akha1245,Akha,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,0,0,1
+akka1240,Akkadian,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,1,1,1,1,0
+akla1241,Kailibo Aklanon,aust1307,Austronesian,1,1,1,1,1,0,1,1,0,1,0,1
+akoo1248,Akoose,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+akun1241,Akuntsu,tupi1275,Tupian,0,1,1,0,1,0,0,0,1,0,0,1
+alab1237,Alabama,musk1252,Muskogean,1,1,1,1,0,0,0,1,0,0,1,1
+alab1254,Alaba-K'abeena,afro1255,Afro-Asiatic,1,1,1,1,1,1,0,1,1,0,1,1
+alac1244,Alacatlatzala Mixtec,otom1299,Otomanguean,1,1,1,1,0,1,0,1,0,1,1,1
+alag1248,Alagwa,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,1,1,1,1,1
+alam1246,Alamblak,sepi1257,Sepik,0,1,1,1,1,1,0,1,0,1,1,1
+alba1269,Inland-Buhi-Daraga Bikol,aust1307,Austronesian,0,1,1,1,0,0,0,0,1,1,0,1
+aleu1260,Aleut,eski1264,Eskimo-Aleut,1,1,1,1,0,0,0,1,1,1,1,1
+alor1247,Alorese,aust1307,Austronesian,1,1,0,0,0,0,1,1,1,0,0,1
+aluk1238,Alu Kurumba,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,0,1,1
+alya1239,Alyawarr,pama1250,Pama-Nyungan,0,0,0,0,1,0,0,0,0,0,0,1
+amah1246,Amahuaca,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,0,0,0,1,1
+amam1246,Amam,kuni1270,Kunimaipan,0,1,1,1,0,0,0,1,1,1,1,1
+amap1240,Ama (Papua New Guinea),left1242,Left May,0,1,1,0,0,1,0,1,0,0,1,1
+amar1272,Amara,aust1307,Austronesian,1,1,1,0,0,0,1,1,0,0,0,1
+amar1274,Amarakaeri,hara1260,Harakmbut,1,1,1,1,0,0,1,0,0,0,1,0
+amas1236,Ama (Sudan),nyim1244,Nyimang,0,1,1,0,0,0,0,1,1,0,0,1
+ambo1250,Ambonese Malay,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,0,0,1
+ambu1247,Ambulas,nduu1242,Ndu,0,1,1,0,0,1,0,1,1,1,1,1
+amdo1237,Amdo Tibetan,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,0,0,1
+amha1245,Amharic,afro1255,Afro-Asiatic,0,1,1,1,1,1,1,0,1,0,1,1
+amii1238,Ami,west2434,Western Daly,1,1,1,1,1,1,0,1,0,0,0,0
+amis1246,Amis,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+amri1238,Amri Karbi,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,0,0,1
+anci1242,Ionic-Attic Ancient Greek,indo1319,Indo-European,0,1,1,1,1,1,0,1,1,1,1,0
+anci1244,Ancient Hebrew,afro1255,Afro-Asiatic,0,1,1,0,1,1,0,1,1,1,1,1
+anei1239,Aneityum,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+anfi1235,Anfillo,gong1255,Ta-Ne-Omotic,0,1,1,1,1,0,0,0,0,0,0,1
+anga1288,Angami Naga,sino1245,Sino-Tibetan,1,1,1,1,1,0,0,1,0,1,0,1
+anga1290,Angaataha,anga1289,Angan,0,1,1,0,0,0,0,0,0,1,1,1
+ango1257,Angosturas Tunebo,chib1249,Chibchan,1,1,1,1,0,0,0,0,0,0,1,1
+anin1240,Anindilyakwa,gunw1250,Gunwinyguan,0,1,1,1,0,1,0,1,1,1,0,0
+anta1255,Antankarana Malagasy,aust1307,Austronesian,0,0,1,0,1,0,1,1,0,0,0,1
+anua1242,Anuak,nilo1247,Nilotic,1,1,0,0,1,0,0,0,0,1,1,0
+anuf1239,Anufo,atla1278,Atlantic-Congo,0,0,1,1,1,0,0,1,0,0,0,1
+anut1237,Anuta,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,0
+anuu1241,Anu-Hkongso,sino1245,Sino-Tibetan,1,1,1,0,1,0,1,1,1,0,0,1
+aona1235,Ao Naga,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+aoua1234,A'ou,taik1256,Tai-Kadai,0,1,1,1,1,0,0,1,0,0,0,1
+apat1240,Apatani,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,0,0,1
+apin1244,Apinayé,nucl1710,Nuclear-Macro-Je,1,1,1,0,1,0,0,0,0,0,0,1
+apma1240,Apma,aust1307,Austronesian,1,1,1,1,1,0,0,1,1,0,0,1
+apma1241,Ap Ma,kera1258,Keram,0,1,1,1,0,0,0,1,0,0,1,1
+apol1242,Apolista,araw1281,Arawakan,0,1,1,0,0,0,0,0,0,0,1,0
+apur1254,Apurinã,araw1281,Arawakan,1,1,1,1,0,1,0,0,1,0,1,1
+arab1267,Arabana,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,1
+arak1252,Araki,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+aram1253,Arammba,more1255,Yam,0,1,1,1,0,0,0,1,1,0,1,1
+arao1248,Araona,pano1259,Pano-Tacanan,1,1,1,1,1,0,0,1,0,1,0,1
+arap1274,Arapaho,algi1248,Algic,1,1,1,1,0,0,0,1,0,0,1,1
+araw1273,Araweté,tupi1275,Tupian,1,1,1,1,0,0,0,1,0,0,0,0
+araw1276,Lokono,araw1281,Arawakan,1,1,1,1,1,1,0,0,0,0,1,1
+arbo1245,Arbore,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,1,1,1,1
+arch1244,Archi,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,0,0,0,1
+area1240,'Are'are,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,1,0,1
+aree1239,Are,aust1307,Austronesian,0,1,1,1,0,0,0,1,1,0,0,0
+argo1244,Argobba,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,0,0,1,1
+arhu1242,Arhuaco,chib1249,Chibchan,1,1,1,1,1,0,0,1,1,0,1,1
+arib1241,Aribwatsa,aust1307,Austronesian,0,1,1,0,1,0,1,0,0,0,0,1
+arig1246,Arigidi,atla1278,Atlantic-Congo,1,1,0,0,1,0,0,1,0,0,0,1
+arik1265,Arikapú,nucl1710,Nuclear-Macro-Je,1,0,1,1,0,0,0,1,0,0,1,1
+arom1237,Aromanian,indo1319,Indo-European,0,1,1,1,1,1,1,0,1,1,1,1
+arop1242,Arop,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,0,0,1
+arop1243,Arop-Lokep,aust1307,Austronesian,0,1,1,1,0,0,0,1,1,1,0,1
+aros1241,Arosi,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,0
+arta1239,Arta,aust1307,Austronesian,0,1,1,1,1,0,1,0,1,0,0,1
+asha1243,Asháninka,araw1281,Arawakan,1,1,1,0,0,1,0,1,1,1,1,1
+ashe1272,Ashéninka Perené,araw1281,Arawakan,0,0,1,1,0,1,1,1,0,0,1,1
+asoa1238,Asoa,cent2225,Central Sudanic,0,1,1,0,0,0,0,1,0,0,0,1
+assi1247,Assiniboine,siou1252,Siouan,1,1,1,1,0,0,0,0,0,0,1,1
+asur1254,Asuri,aust1305,Austroasiatic,0,1,1,1,0,0,0,1,0,1,1,1
+asut1235,Asu (Tanzania),atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,1,0,0,1
+atam1239,Atampaya,pama1250,Pama-Nyungan,0,1,0,1,0,0,0,1,0,0,0,1
+atam1240,Ata Manobo,aust1307,Austronesian,0,0,1,1,1,0,1,0,0,1,0,1
+atay1247,Atayal,aust1307,Austronesian,1,0,1,0,1,0,0,1,0,0,0,1
+athp1241,Athpariya,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,1,1
+atii1237,Ati,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,0
+aton1241,Atong (India),sino1245,Sino-Tibetan,1,1,1,1,0,0,1,1,0,1,0,0
+aulu1238,Aulua,aust1307,Austronesian,1,1,1,1,0,0,0,0,1,0,0,1
+auuu1241,Au,nucl1708,Nuclear Torricelli,0,1,1,0,0,1,0,0,1,0,0,1
+auye1238,Auye,nucl1709,Nuclear Trans New Guinea,1,1,1,1,1,1,0,0,0,1,1,1
+avac1239,Avá-Canoeiro,tupi1275,Tupian,1,1,1,1,0,0,0,0,0,0,0,1
+avat1244,Avatime,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,1,1,0,1
+avok1242,Avokaya,cent2225,Central Sudanic,1,1,1,1,0,0,0,0,0,0,0,1
+awab1243,Awabakal,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,1
+awac1239,Awa-Cuaiquer,barb1265,Barbacoan,0,1,1,1,0,0,0,1,1,0,1,1
+awad1243,Awadhi,indo1319,Indo-European,0,1,1,0,0,1,0,1,0,0,1,1
+awad1244,Awad Bing,aust1307,Austronesian,0,0,1,1,0,0,1,1,0,1,0,1
+awap1236,Awa (Papua New Guinea),nucl1709,Nuclear Trans New Guinea,0,0,1,1,1,0,0,1,1,1,1,0
+awar1248,Awara,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+awar1249,Awar,ramu1234,Ramu,0,0,1,1,1,0,0,1,0,1,0,1
+awet1244,Awetí,tupi1275,Tupian,1,1,1,1,0,0,0,1,0,0,0,1
+awji1241,Awjilah,afro1255,Afro-Asiatic,1,1,1,1,0,1,0,0,0,1,1,1
+awtu1239,Awtuw,sepi1257,Sepik,0,0,1,1,0,1,0,0,0,1,1,1
+axam1237,Axamb,aust1307,Austronesian,1,1,1,1,1,0,1,1,0,1,0,1
+axiy1235,Axi Yi,sino1245,Sino-Tibetan,0,1,0,1,0,0,0,1,1,0,0,1
+ayac1239,Ayacucho Quechua,quec1387,Quechuan,0,1,1,1,0,0,0,1,0,0,1,1
+ayiw1239,Äiwoo,aust1307,Austronesian,0,1,1,1,0,0,0,1,1,0,1,0
+azha1235,Azha,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,1,1,0,0,1
+baba1264,Baba,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,0,0,1
+baba1266,Babanki,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,0,1,0,1
+baba1267,Baba Malay,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+baba1268,Babatana,aust1307,Austronesian,0,0,1,1,0,0,0,1,1,0,0,1
+babi1235,Witsuwit'en-Babine,atha1245,Athabaskan-Eyak-Tlingit,1,1,1,1,0,0,0,1,1,0,0,1
+bada1257,Badaga,drav1251,Dravidian,0,1,0,1,0,0,0,1,0,0,1,1
+bafa1247,Bafaw-Balong,atla1278,Atlantic-Congo,0,0,1,1,0,0,1,1,0,1,0,1
+bafi1243,Bafia,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+bafu1246,Bafut,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,0,1,0,1
+baga1272,Baga Sitemu,atla1278,Atlantic-Congo,0,1,1,1,0,1,0,1,0,0,0,1
+baga1273,Baga Koga,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,0,0,1,0,1
+bagi1246,Bagirmi,cent2225,Central Sudanic,1,1,1,0,1,0,0,0,1,0,0,1
+bagv1239,Bagvalal,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,1,1,1
+baha1259,Baharna Arabic,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,0,1,1,1
+baha1260,Bahamas Creole English,indo1319,Indo-European,0,1,0,1,1,0,0,0,1,1,0,1
+bahi1252,Bahing,sino1245,Sino-Tibetan,0,0,1,1,0,0,1,0,0,1,1,1
+bahn1262,Bahnar,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,0,0,0,1
+baik1238,Baikeno,aust1307,Austronesian,1,1,1,1,0,0,1,1,0,0,1,0
+baim1244,Baima,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+baka1272,Baka (Cameroon),atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,0,0,0,1
+baka1274,Baka (South Sudan),cent2225,Central Sudanic,1,1,1,0,1,0,0,1,1,0,1,1
+baki1244,Baki,aust1307,Austronesian,0,1,0,0,0,0,0,1,0,0,0,1
+bala1311,Balangingi,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,0,0,1
+bala1315,Balantak,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,1,1
+bala1316,Balade,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,0,1
+bali1278,Balinese,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,1,1
+balo1261,Loi-Likila,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,0,0,1,0,1
+balu1257,Paluai,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+bamb1262,Bambassi,maoo1243,Blue Nile Mao,1,0,1,1,1,0,0,1,0,1,1,1
+bamb1266,Bambili-Bambui,atla1278,Atlantic-Congo,0,0,0,0,0,1,0,0,0,1,0,1
+bamb1269,Bambara,mand1469,Mande,0,1,1,1,1,0,0,1,0,0,0,1
+bamb1270,Bambam,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,1,1
+bamu1253,Bamun,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,1,0,1
+bamw1238,Bamwe,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+bana1288,Banao Itneg,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+band1340,Bandial,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,1,0,1,0,1
+band1344,Banda-Bambari,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,0,0,1
+bang1354,Bobangi,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+bang1369,Bangru,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,1,0,0,0,1
+bani1255,Baniwa do Icana,araw1281,Arawakan,0,1,1,0,0,1,0,0,1,0,1,1
+bank1256,Bankon,atla1278,Atlantic-Congo,0,0,0,1,0,0,0,1,0,1,0,0
+bann1247,Bannoni,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,0
+bant1281,Bantawa,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,1,0,1
+bant1288,Bantoanon,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,1,0,1
+bara1357,Baraamu,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,0,0,0,0,1
+bara1361,Barambu,atla1278,Atlantic-Congo,1,0,1,0,0,0,0,1,1,0,1,1
+bara1369,Bara Malagasy,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,0,1,1
+bara1370,Baram Kayan,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,0,0,1
+bara1380,Barasana-Eduria,tuca1253,Tucanoan,1,0,0,0,0,1,1,0,0,0,1,0
+bard1255,Bardi,nyul1248,Nyulnyulan,0,1,1,1,0,0,0,0,1,0,0,1
+bare1276,Baré,araw1281,Arawakan,1,1,1,0,0,1,0,1,1,1,0,1
+bare1279,Barain,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,1,0,0,0,1
+barg1252,Bargam,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,1,1,0,1,1,1
+bari1286,Bariai,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,1,0,1
+baro1253,Barok,aust1307,Austronesian,1,1,1,1,1,0,1,1,0,0,0,1
+basa1282,Basa (Nigeria),atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,1,0,0,0
+basa1287,Basay,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,1,1
+bash1264,Bashkir,turk1311,Turkic,0,1,1,0,0,0,0,0,0,1,1,1
+bata1285,Batanga,atla1278,Atlantic-Congo,0,1,1,0,0,1,0,1,0,1,0,0
+bata1289,Batak Toba,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,1,1
+bata1293,Batak Karo,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,1,1
+bath1248,Batha,afro1255,Afro-Asiatic,1,1,1,0,1,1,0,1,1,1,1,1
+bats1242,Bats,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,0,1,1
+batu1257,Nias Selatan,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,0,1
+baur1253,Baure,araw1281,Arawakan,0,0,1,0,1,1,1,0,1,0,1,1
+bauz1241,Bauzi,geel1240,Geelvink Bay,1,1,1,1,0,0,0,1,0,1,0,1
+bawm1236,Bawm Chin,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,0,0,0,1
+bayb1234,Baybayanon,aust1307,Austronesian,0,1,1,0,1,0,1,1,0,0,0,1
+bayo1255,Kugere-Kuxinge,atla1278,Atlantic-Congo,0,0,1,0,1,1,0,0,0,1,1,0
+bebe1248,Bebele,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,1,0,1
+beel1236,Beele,afro1255,Afro-Asiatic,0,0,1,1,0,1,0,0,0,0,1,1
+beem1239,Beembe,atla1278,Atlantic-Congo,0,1,1,1,0,1,0,1,0,1,0,1
+beja1238,Beja,afro1255,Afro-Asiatic,1,1,1,0,1,1,0,1,1,1,1,1
+beka1241,Riuk Bekati',aust1307,Austronesian,1,1,1,0,1,0,1,1,1,0,1,1
+bekw1241,Bekwarra,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,1,1,0,1
+bekw1242,Bekwil,atla1278,Atlantic-Congo,0,0,0,0,0,0,0,0,0,1,0,1
+bela1254,Belarusian,indo1319,Indo-European,0,1,1,1,0,1,0,0,1,1,1,1
+bela1256,Belanda Bor,nilo1247,Nilotic,0,1,1,0,0,0,0,0,0,1,1,1
+bela1260,Lemeting,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,1,1
+belh1239,Belhariya,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,0,0,1,1
+beli1257,Beli (South Sudan),cent2225,Central Sudanic,1,1,1,0,1,0,0,0,0,0,0,1
+beli1260,Belize Kriol English,indo1319,Indo-European,1,1,0,0,1,0,0,0,1,0,0,1
+bell1243,Bella Coola,sali1255,Salishan,1,1,1,0,1,1,1,1,0,1,1,1
+belu1239,Belueli,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+bemb1257,Bemba (Zambia),atla1278,Atlantic-Congo,0,1,1,1,0,1,0,1,1,1,0,1
+bena1262,Bena (Tanzania),atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,1,1,0,1
+benc1235,Bench,gong1255,Ta-Ne-Omotic,0,0,0,0,0,1,0,0,0,0,1,1
+beng1282,Benga,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,0
+bent1238,Ben Tey Dogon,dogo1299,Dogon,0,1,1,1,1,0,0,1,0,1,1,1
+bera1262,Berau Malay,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,0
+berb1259,Berbice Creole Dutch,indo1319,Indo-European,1,1,1,1,1,0,0,0,0,1,0,1
+berj1234,Berjozovka,tung1282,Tungusic,0,1,1,1,0,0,0,0,0,0,1,1
+beta1252,Betawi,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,0
+betu1237,Betul,drav1251,Dravidian,1,1,1,1,0,1,0,1,0,0,1,1
+bezh1248,Bezhta,nakh1245,Nakh-Daghestanian,0,1,1,0,0,1,0,1,1,0,0,1
+bhoj1244,Bhojpuri,indo1319,Indo-European,0,1,1,1,0,1,0,1,0,0,1,1
+biaf1240,Biafada,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,0,1,1,1
+biak1248,Biak,aust1307,Austronesian,1,1,1,1,1,0,1,1,1,0,0,1
+bian1252,Biangai,kuni1270,Kunimaipan,0,0,1,1,0,0,0,1,0,1,0,1
+biao1253,Shidong Biao,taik1256,Tai-Kadai,1,1,0,0,0,0,0,1,1,0,0,1
+biao1254,Biao-Jiao Mien,hmon1336,Hmong-Mien,1,1,0,0,0,0,0,1,0,0,0,1
+biao1256,Biao Mon,hmon1336,Hmong-Mien,1,1,0,0,0,0,0,1,0,0,0,1
+biat1246,Biatah Bidayuh,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+bidy1244,Kanyaki-Kagbaaga-Kajoko Bidyogo,atla1278,Atlantic-Congo,0,1,1,1,0,1,0,0,1,1,0,1
+bier1244,Bierebo,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,1,1,1
+bign1238,Big Nambas,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,0,1
+biha1246,Bih,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+bila1255,Bila,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,0,1,0,1
+bilb1241,Bilibil,aust1307,Austronesian,0,1,1,0,1,0,1,1,1,0,0,1
+bili1250,Bilinarra,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,1,1,1,1
+bili1260,Bilin,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,1,0,0,1,1
+bimi1240,Bimin,nucl1709,Nuclear Trans New Guinea,0,1,1,1,1,0,1,1,0,0,1,1
+bina1277,Binandere,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,0,1,1
+bine1240,Bine,east2503,Eastern Trans-Fly,0,1,1,0,0,0,0,1,0,1,1,1
+bini1246,Bini,atla1278,Atlantic-Congo,0,1,0,1,0,0,0,0,1,0,0,1
+binu1244,Talaandig-Binukid,aust1307,Austronesian,0,1,1,0,1,0,1,0,0,1,0,1
+biri1256,Biri,pama1250,Pama-Nyungan,1,0,1,1,0,0,0,0,1,0,1,1
+birr1240,Birri,cent2225,Central Sudanic,1,1,0,0,1,0,0,0,0,0,1,1
+bisl1239,Bislama,indo1319,Indo-European,1,1,1,0,1,0,0,0,0,1,0,1
+bisu1244,Bisu,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,1,0,0,0,1
+bitt1240,Bit,aust1305,Austroasiatic,1,1,0,0,0,0,0,0,0,0,0,1
+biwa1243,Biwat,yuat1252,Yuat,0,0,1,1,0,0,0,1,0,0,0,1
+blab1237,Blablanga,aust1307,Austronesian,1,1,1,1,1,0,1,1,0,0,0,1
+blan1242,Blang,aust1305,Austroasiatic,1,1,1,0,0,0,0,1,1,0,0,1
+bobo1255,Bobongko,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,0
+bodo1267,Bodo Gadaba,aust1305,Austroasiatic,0,1,1,1,0,0,0,0,0,1,1,1
+bodo1269,Bodo-Mech,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,0,0,1
+bodo1272,Bodo (Central African Republic),atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,1,0,1
+boht1238,Gardabani Bohtan Neo-Aramaic,afro1255,Afro-Asiatic,0,1,1,1,1,1,1,0,0,0,1,1
+boka1249,Bokar-Ramo,sino1245,Sino-Tibetan,1,1,0,0,0,1,0,1,0,0,0,1
+bola1250,Bola,aust1307,Austronesian,1,1,1,1,1,0,0,1,1,0,0,0
+bolg1251,Bolgo,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,0,0,1
+boli1256,Bolinao,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,0,0,1
+bolo1262,Boloki,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,0,1,0,1
+boly1239,Bolyu,aust1305,Austroasiatic,1,1,0,0,0,0,0,0,1,0,0,1
+bomb1262,Bomboma,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,1,1,0,1
+bomk1234,Bom-Kim,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,1,0,1,0,1
+bona1250,Bonan,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,1,0,1
+bond1245,Bondo,aust1305,Austroasiatic,0,1,1,1,0,0,0,1,0,0,1,1
+bond1247,Bondei,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+bong1284,Bongili,atla1278,Atlantic-Congo,1,1,1,0,0,1,0,0,0,1,0,1
+bong1285,Bongo,cent2225,Central Sudanic,0,1,1,1,0,0,0,0,0,0,0,1
+bong1289,Bonggi,aust1307,Austronesian,1,1,1,1,1,0,0,1,1,0,0,1
+bora1263,Bora,bora1262,Boran,1,0,1,1,1,1,1,1,0,1,1,1
+bora1271,Borana-Arsi-Guji Oromo,afro1255,Afro-Asiatic,0,0,0,0,0,1,0,1,0,1,1,1
+bord1248,Border Kuna,chib1249,Chibchan,0,1,1,1,0,0,1,1,0,1,1,1
+bori1243,Bori-Karko,sino1245,Sino-Tibetan,1,1,1,1,1,0,1,1,1,0,0,1
+boro1277,Boro (Ethiopia),gong1255,Ta-Ne-Omotic,1,1,1,1,1,1,0,1,0,0,1,1
+boro1282,Bororo,boro1281,Bororoan,1,1,1,0,1,0,0,0,0,0,0,1
+boru1252,Boruca,chib1249,Chibchan,1,1,1,1,1,0,0,1,1,0,1,1
+boto1242,Botolan Sambal,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,1,0,1
+boun1243,Bouna Kulango,atla1278,Atlantic-Congo,0,1,0,1,0,0,0,1,1,1,0,1
+boun1245,Bo-Ung,nucl1709,Nuclear Trans New Guinea,0,1,1,0,1,0,0,0,0,0,1,1
+bouy1240,Bouyei,taik1256,Tai-Kadai,1,1,0,0,0,0,0,1,1,0,0,1
+brah1256,Brahui,drav1251,Dravidian,0,1,1,1,0,0,1,0,0,0,1,1
+bret1244,Breton,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,1,0,1
+brib1243,Bribri,chib1249,Chibchan,0,1,1,1,0,0,0,1,1,0,1,1
+bube1242,Bube,atla1278,Atlantic-Congo,0,1,0,1,1,1,1,0,0,0,0,1
+bubi1250,Bubi,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,1,0,1,0,0
+budu1248,Budukh,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,0,0,1
+budu1265,Buduma,afro1255,Afro-Asiatic,1,1,1,0,0,1,0,0,0,0,0,1
+budz1238,Budza,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+buga1247,Bugan,aust1305,Austroasiatic,0,1,1,1,0,0,0,1,0,0,0,1
+buga1250,Bugawac,aust1307,Austronesian,0,1,0,0,0,0,1,0,0,0,0,1
+bugh1239,Bughotu,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+bugi1244,Buginese,aust1307,Austronesian,0,1,1,1,1,0,0,1,1,0,1,1
+bugl1243,Buglere,chib1249,Chibchan,0,1,1,1,0,1,0,0,0,0,1,1
+bugu1246,Bugun,sino1245,Sino-Tibetan,0,0,1,1,0,1,0,0,0,0,0,1
+buhu1237,Buhutu,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+bujh1238,Bujhyal,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,1,1,1,1
+buka1257,Bukar-Sadung Bidayuh,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+buki1249,Bukiyip,nucl1708,Nuclear Torricelli,0,1,1,0,0,1,0,1,0,1,1,1
+buku1249,Bukusu,atla1278,Atlantic-Congo,0,1,0,0,0,1,0,0,0,1,0,1
+bula1255,Bularnu,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,0,1,0,1
+bull1247,Bullom So,atla1278,Atlantic-Congo,0,1,0,1,1,0,0,1,0,0,1,1
+bulo1242,Bulo Stieng,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,1,0,0,1
+bulu1251,Bulu (Cameroon),atla1278,Atlantic-Congo,0,1,1,0,0,1,0,1,0,1,0,1
+buna1276,Bunama,aust1307,Austronesian,1,0,1,1,1,0,0,1,0,0,0,1
+buna1278,Bunak,timo1261,Timor-Alor-Pantar,1,1,0,0,1,0,0,1,1,1,0,0
+bund1253,Bundeli,indo1319,Indo-European,0,1,1,0,0,1,0,0,0,0,1,1
+bunu1267,Bunun,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,1,1
+buol1237,Buol,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+bura1267,Burarra,mani1293,Maningrida,0,1,1,0,0,1,0,1,1,0,0,0
+bura1292,Bura-Pabir,afro1255,Afro-Asiatic,0,1,1,0,0,0,0,0,0,0,0,1
+bure1242,Bure,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,0,0,0,0,1
+burj1242,Burji,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,1,0,1,1
+buru1303,Buru (Indonesia),aust1307,Austronesian,1,1,1,1,0,0,0,1,1,1,0,1
+buru1320,Burunge,afro1255,Afro-Asiatic,0,1,1,1,0,0,0,1,0,1,1,1
+busa1253,Busa,mand1469,Mande,0,1,0,0,1,0,0,0,0,0,0,1
+bush1247,Bushoong,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,1,1,0,1
+buta1242,Butam,taul1250,Taulil-Butam,0,1,0,0,0,1,0,0,0,0,0,1
+buwa1243,Buwal,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,0,0,1,0,1
+bwai1242,Bwaidoka,aust1307,Austronesian,0,1,1,1,1,0,1,0,0,0,0,1
+bwat1240,Bwatoo,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,1,1
+byan1241,Byangsi,sino1245,Sino-Tibetan,0,1,1,1,0,0,1,1,0,1,1,1
+caac1237,Caac,aust1307,Austronesian,0,1,1,0,1,1,1,1,0,0,0,1
+cabe1245,Cabécar,chib1249,Chibchan,1,1,1,1,0,0,0,1,0,0,0,1
+caca1249,Cacataibo de Mariscal,pano1259,Pano-Tacanan,1,1,1,1,0,0,0,1,1,0,1,1
+cacu1241,Kakua,kaku1242,Kakua-Nukak,0,0,1,0,0,1,0,1,1,1,0,1
+cahu1264,Cahuilla,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,0,1,0,1,1
+cakf1236,Cakfem-Mushere,afro1255,Afro-Asiatic,0,1,0,1,0,0,0,1,1,0,0,1
+cald1236,Calderón Highland Quichua,quec1387,Quechuan,0,0,1,1,0,0,0,1,0,0,1,1
+caml1239,Camling,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,0,1,1
+camp1261,Campidanese Sardinian,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,1,1,1
+cane1242,Central-Southern Timbira,nucl1710,Nuclear-Macro-Je,1,1,0,0,0,0,0,0,1,0,0,1
+caom1238,Cao Miao,taik1256,Tai-Kadai,1,1,1,0,0,0,0,0,1,0,0,1
+capa1241,Capanahua,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,0,0,0,1,1
+cari1276,Caribbean Javanese,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+carn1240,Car Nicobarese,aust1305,Austroasiatic,1,1,1,1,1,0,0,1,1,0,0,1
+caro1242,Carolinian,aust1307,Austronesian,0,1,1,0,0,0,1,1,1,0,0,1
+casi1235,Casiguran-Nagtipunan Agta,aust1307,Austronesian,0,1,1,0,1,0,1,1,1,0,0,1
+cata1286,Catawba,siou1252,Siouan,1,1,1,1,1,0,1,0,0,0,1,1
+cavi1250,Cavineña,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,1,1,1,0,1
+cebu1242,Cebuano,aust1307,Austronesian,0,0,1,1,1,0,1,1,1,1,0,1
+cemu1238,Cemuhî,aust1307,Austronesian,1,1,1,0,1,1,1,1,0,0,1,1
+cent1972,Central Kurdish,indo1319,Indo-European,0,0,0,0,1,0,0,0,0,0,0,0
+cent1989,Central Khmer,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,0,0,0,1
+cent1990,Central Nicobarese,aust1305,Austroasiatic,0,1,1,0,1,0,1,1,1,0,0,1
+cent1992,Central Mnong,aust1305,Austroasiatic,1,1,0,0,0,0,0,0,0,0,0,1
+cent2004,Central Bai,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,0,0,1
+cent2050,Central Kanuri,saha1256,Saharan,0,1,1,1,0,0,0,1,0,0,1,1
+cent2058,Central Maewo,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,0
+cent2060,Central Pacific linkage,aust1307,Austronesian,0,0,1,0,0,0,0,0,0,0,0,1
+cent2084,Central Cagayan Agta,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,0,0,1
+cent2087,Coastal-Naga Bikol,aust1307,Austronesian,1,1,1,1,0,1,0,0,0,0,0,1
+cent2090,Central Tagbanwa,aust1307,Austronesian,0,0,1,1,0,0,0,0,0,0,0,1
+cent2091,Central Palawano,aust1307,Austronesian,0,0,1,1,0,0,0,1,0,0,0,1
+cent2100,Kadazan Dusun,aust1307,Austronesian,0,0,1,1,1,0,1,0,0,1,0,1
+cent2126,Central Okinawan,japo1237,Japonic,1,0,1,1,0,0,0,1,0,0,0,1
+cent2127,Central Alaskan Yupik,eski1264,Eskimo-Aleut,1,0,1,0,0,0,0,1,0,1,1,0
+cent2131,Central Tarahumara,utoa1244,Uto-Aztecan,0,1,1,0,1,0,1,0,0,0,1,1
+cent2140,Central Sierra Miwok,miwo1274,Miwok-Costanoan,0,1,1,1,0,0,0,1,1,0,1,1
+cent2142,Central Aymara,ayma1253,Aymaran,0,0,1,0,1,0,1,0,1,0,1,1
+cent2150,Central Tunebo,chib1249,Chibchan,1,1,1,1,0,0,0,1,0,0,0,1
+cent2292,Central Bontoc,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,1,1,0
+cent2314,Central Chong,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,1,0,0,1
+cent2322,Central Mansi,ural1272,Uralic,0,1,1,0,0,0,0,1,0,1,1,1
+chac1249,Cha'palaa,barb1265,Barbacoan,1,1,1,1,0,0,0,0,1,1,0,1
+chac1251,Chácobo,pano1259,Pano-Tacanan,0,0,1,1,0,0,0,0,1,1,1,0
+chad1249,Chadian Arabic,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,1,1,1,1
+chak1270,Chak,sino1245,Sino-Tibetan,1,1,1,1,1,0,0,1,0,1,0,1
+chak1271,Chakali,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,0,1,0,1
+chal1275,Chaldean Neo-Aramaic,afro1255,Afro-Asiatic,0,1,1,1,1,1,1,1,1,0,1,0
+cham1309,Chamalal,nakh1245,Nakh-Daghestanian,0,1,1,0,0,1,0,1,1,0,0,1
+cham1312,Chamorro,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,1,1
+cham1315,Chamacoco,zamu1243,Zamucoan,0,0,1,0,1,1,1,0,0,0,1,1
+cham1318,Chamicuro,araw1281,Arawakan,0,1,1,0,1,0,0,0,0,0,0,1
+chan1313,Chang Naga,sino1245,Sino-Tibetan,1,0,1,1,0,0,1,1,0,0,0,1
+chao1238,Chaozhou,sino1245,Sino-Tibetan,0,1,1,1,0,1,0,0,1,0,0,1
+char1269,Chara,gong1255,Ta-Ne-Omotic,0,1,1,1,0,0,0,1,1,0,1,1
+chas1234,Chashan,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,0,1,0,0,1
+chec1245,Chechen,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,0,0,0,1
+chek1238,Cheke Holo,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+chen1255,Chenchu,drav1251,Dravidian,0,1,0,1,0,1,0,1,0,0,1,1
+chep1245,Chepang,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,0,1,0,1
+cher1273,Cherokee,iroq1247,Iroquoian,1,1,1,1,1,0,0,1,1,1,0,0
+chey1247,Cheyenne,algi1248,Algic,0,0,1,0,0,0,0,0,0,0,1,1
+chhi1245,Chintang,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,1,1
+chib1270,Chibcha,chib1249,Chibchan,0,1,1,1,0,0,0,1,0,0,0,1
+chic1270,Chickasaw,musk1252,Muskogean,1,0,1,0,0,0,0,1,0,0,1,1
+chig1238,Chiga,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,1,1,0,1
+chil1280,Chilcotin-Nicola,atha1245,Athabaskan-Eyak-Tlingit,1,1,1,1,0,0,0,0,1,0,0,1
+chim1302,Bolivar-North Chimborazo Highland Quichua,quec1387,Quechuan,0,1,1,1,0,0,0,1,1,0,1,1
+chim1309,Chimila,chib1249,Chibchan,1,1,1,1,0,0,0,0,1,1,1,0
+chim1312,Chimwiini,atla1278,Atlantic-Congo,0,1,0,1,0,1,0,0,0,1,0,1
+chin1286,Clatsop-Shoalwater Chinook,chin1490,Chinookan,1,1,1,1,0,1,0,0,0,1,0,1
+chip1241,Chippewa,algi1248,Algic,1,1,1,1,0,0,0,1,0,0,0,1
+chip1261,Chipewyan,atha1245,Athabaskan-Eyak-Tlingit,1,1,1,1,0,0,0,1,1,0,0,1
+chiq1248,Lomeriano-Ignaciano Chiquitano,chiq1253,Chiquitano,1,1,1,1,1,1,0,1,0,1,1,1
+chir1283,Chiru,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,0,0,0,1
+choc1275,Chocangacakha,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,0,0,1
+choc1276,Choctaw,musk1252,Muskogean,1,1,1,1,1,0,0,1,0,0,1,1
+chol1284,Cholón,hibi1242,Hibito-Cholon,0,1,1,1,0,0,0,1,1,0,0,1
+chon1284,Chong of Chanthaburi,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,0,0,0,1
+chot1239,Chothe,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,0,0,0,1
+chra1242,Chrau,aust1305,Austroasiatic,1,1,1,0,0,0,0,1,1,0,0,1
+chug1252,Duhumbi,sino1245,Sino-Tibetan,1,1,1,1,0,0,1,1,0,1,0,1
+chuj1250,Chuj,maya1287,Mayan,1,1,1,1,0,1,0,0,1,0,1,1
+chuk1273,Chukchi,chuk1271,Chukotko-Kamchatkan,1,1,1,1,0,0,0,1,0,1,1,1
+chuu1238,Chuukese,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+chuv1255,Chuvash,turk1311,Turkic,0,1,1,0,0,0,0,1,0,1,1,1
+chuw1238,Chuwabu,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,0,0,0,0,1
+cici1237,Cicipu,atla1278,Atlantic-Congo,1,1,1,1,1,1,1,1,0,1,0,1
+cire1240,Cirebon Javanese,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,0
+cjin1234,Basilectal Colloquial Jakarta Indonesian,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,1,0,1
+clas1249,Classical-Middle Armenian,indo1319,Indo-European,0,1,1,1,1,0,0,1,0,0,1,1
+clas1250,Classical Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,0,1,1,1
+coat1243,Coatlán Zapotec,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+coca1259,Cocama-Cocamilla,tupi1275,Tupian,1,1,1,1,0,0,0,1,1,0,0,1
+coch1272,Cochimi,coch1271,Cochimi-Yuman,1,0,1,1,0,0,0,0,0,0,0,1
+coco1260,Cocos Islands Malay,aust1307,Austronesian,0,1,1,0,1,0,0,1,0,0,0,1
+coeu1236,Coeur d'Alene,sali1255,Salishan,0,1,1,1,1,0,1,0,1,1,1,1
+cogu1240,Cogui,chib1249,Chibchan,0,1,1,1,0,0,0,0,0,0,0,1
+colo1256,Tsafiki,barb1265,Barbacoan,1,1,1,1,0,1,0,0,1,0,0,1
+colu1241,Columbia-Wenatchi,sali1255,Salishan,1,1,1,1,1,0,0,1,1,0,1,1
+coma1245,Comanche,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,1,1,1,0,1
+como1259,Comox,sali1255,Salishan,0,0,1,1,1,1,1,0,1,1,1,1
+cong1236,Congo Swahili,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+coos1249,Hanis,coos1248,Coosan,1,0,1,1,1,0,0,0,1,0,1,1
+copa1237,Copala Triqui,otom1299,Otomanguean,0,1,1,1,1,1,0,1,0,0,1,1
+copt1239,Coptic,afro1255,Afro-Asiatic,1,1,1,1,1,1,1,1,1,0,0,1
+cori1240,Kyoli,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,0,0,1
+cors1241,Corsican,indo1319,Indo-European,0,1,1,1,1,1,1,0,1,1,1,1
+cosa1234,Cosao,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,1,0,0,1
+cota1241,Cotabato Manobo,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,0,1,1
+cowl1242,Cowlitz,sali1255,Salishan,1,1,1,1,1,1,1,0,1,0,1,1
+cree1270,Creek,musk1252,Muskogean,1,1,1,1,0,0,0,1,1,0,1,1
+crim1257,Crimean Tatar,turk1311,Turkic,1,1,1,1,0,0,0,0,0,0,1,1
+cros1244,Cross River Mbembe,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,1,1,1,0,1
+crow1244,Crow,siou1252,Siouan,1,1,1,1,1,0,1,0,0,0,0,1
+cuaa1241,Cua,aust1305,Austroasiatic,0,0,1,0,0,0,0,0,0,0,0,1
+cube1242,Cubeo,tuca1253,Tucanoan,1,1,1,0,0,1,0,0,1,1,1,0
+culi1244,Culina,araw1282,Arawan,0,1,1,0,0,1,0,0,0,1,0,1
+cupe1243,Cupeño,utoa1244,Uto-Aztecan,1,0,0,0,1,0,0,0,0,0,0,1
+curr1243,Curripaco,araw1281,Arawakan,1,1,1,0,0,1,0,1,1,0,0,1
+cusc1236,Cusco Quechua,quec1387,Quechuan,0,1,1,1,0,0,0,1,1,0,1,1
+cuti1242,Kanamarí do Juruá-Japurá-Xeruã-Itaquaí-Jutaí,katu1274,Katukinan,1,1,1,1,0,0,0,0,1,0,0,0
+cypr1248,Cypriot Arabic,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,1,1,1,1,1
+czec1258,Czech,indo1319,Indo-European,0,1,1,1,0,1,0,0,1,1,1,1
+daai1236,Daai Chin,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,0,0,1
+daak1235,Da'a Kaili,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,0
+daas1238,Daasanach,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,0,1,0,1
+dadi1250,Dadibi,tebe1251,Teberan,0,1,1,0,1,0,0,1,1,0,0,1
+dagb1246,Dagbani,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,1,0,1
+dagi1241,Dagik,narr1279,Narrow Talodi,1,1,1,1,0,0,0,0,0,1,1,1
+daha1245,Dahalo,afro1255,Afro-Asiatic,0,1,0,0,0,1,0,0,0,1,1,1
+daka1243,Dakaka,aust1307,Austronesian,1,1,1,1,1,0,1,1,0,0,0,1
+damp1237,Dampelas,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,0
+dana1252,Danau,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,0,0,0,1
+dand1238,Dandami Maria,drav1251,Dravidian,1,1,1,1,0,1,0,1,0,0,1,1
+dani1285,Danish,indo1319,Indo-European,0,1,0,0,1,1,1,0,1,1,0,1
+dara1250,Darai,indo1319,Indo-European,0,1,1,1,0,1,0,1,1,0,1,1
+dard1243,Dar Daju Daju,daju1249,Dajuic,0,0,1,1,0,0,0,0,0,1,1,1
+darg1241,North-Central Dargwa,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,0,0,1
+darl1243,Paakantyi,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,1,0
+darm1243,Darma,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,1,0,1,1
+daur1238,Dagur,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,0,1,1
+dawr1236,Dawro,gong1255,Ta-Ne-Omotic,0,1,1,0,1,0,0,1,1,0,1,1
+daww1239,Dâw,nada1235,Naduhup,1,0,0,0,0,1,0,1,0,0,0,1
+daza1242,Dazaga,saha1256,Saharan,0,1,1,1,1,0,0,0,0,0,1,1
+dech1234,Dechang,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,1,0,1
+defa1248,Defaka,ijoi1239,Ijoid,0,1,1,1,1,0,0,0,0,0,0,1
+dege1246,Degema,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,1,0,1
+dehu1237,Dehu,aust1307,Austronesian,0,0,1,0,1,0,1,0,0,0,0,1
+dera1245,Dera (Indonesia),sena1264,Senagi,0,1,1,1,0,1,0,1,0,0,1,1
+dera1248,Dera (Nigeria),afro1255,Afro-Asiatic,1,1,1,1,1,1,0,1,0,0,1,1
+desa1247,Desano,tuca1253,Tucanoan,1,1,1,1,0,1,0,0,1,1,1,1
+dhao1237,Dhao,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,1,0,0
+dhar1247,Dhargari,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+dhar1248,Dharumbal,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,0,0,0,0,1
+dhim1246,Dhimal,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,1,1,1,1
+dibo1245,Dibole,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,0,0,1,0,1
+dido1241,Tsez,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,0,0,0,1
+dier1241,Dieri,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+diga1241,Tawra,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,0,1,1,1
+digo1243,Digo,atla1278,Atlantic-Congo,0,1,1,1,0,1,0,1,0,1,0,1
+dima1251,Dimasa,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,0,0,1
+dime1235,Dime,sout2845,South Omotic,0,0,1,1,0,1,0,1,1,0,1,0
+diri1252,Diriku-Shambyu,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,1,0,1,0,1
+dizi1235,Dizin,dizo1235,Dizoid,0,1,1,1,0,0,0,0,0,0,0,1
+djam1255,Jaminjung-Ngaliwurru,mirn1241,Mirndi,0,1,1,1,1,0,0,1,0,1,0,1
+djam1256,Djambarrpuyngu,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,1,0,0,0,1
+djap1238,Djapu,pama1250,Pama-Nyungan,0,1,1,1,0,0,0,0,0,0,0,0
+djee1236,Djeebbana,mani1293,Maningrida,1,1,1,0,0,1,0,1,0,0,0,0
+djeo1235,Djeoromitxí,nucl1710,Nuclear-Macro-Je,1,1,1,0,0,0,0,0,0,0,0,1
+djin1251,Jingulu,mirn1241,Mirndi,0,0,1,0,0,0,0,1,0,1,0,1
+djin1253,Djinang,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+dobe1238,Dobel,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,1,1
+dobu1241,Dobu,aust1307,Austronesian,1,0,1,1,1,0,1,0,0,0,0,1
+doma1260,Domaaki,indo1319,Indo-European,0,1,1,0,0,0,0,0,0,1,1,1
+domm1246,Dom,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,1,0,1,1
+dong1285,Dongxiang,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,0,0,1
+doro1266,Doromu-Koki,manu1261,Manubaran,1,1,1,1,0,0,0,1,1,0,1,1
+drun1238,Drung,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,0,1,1,1
+dual1243,Duala,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+dumb1241,Dumbea,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+dumi1241,Dumi,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,1,1,1
+dupa1235,Dupaninan Agta,aust1307,Austronesian,0,1,1,1,1,0,0,0,1,1,1,1
+dura1244,Dura,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,0,1
+duru1236,Duruwa,drav1251,Dravidian,1,1,1,1,0,1,0,1,0,0,1,0
+dusn1237,Dusner,aust1307,Austronesian,1,1,1,0,1,0,0,0,1,0,0,1
+dutc1256,Dutch,indo1319,Indo-European,0,1,1,0,1,0,1,1,1,0,1,1
+duun1241,Duungidjawu,pama1250,Pama-Nyungan,0,0,0,0,1,0,0,0,0,0,0,1
+dyan1250,Dyangadi,pama1250,Pama-Nyungan,1,0,1,1,0,0,0,1,0,0,0,1
+dyir1250,Dyirbal,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,1
+dyul1238,Dyula,mand1469,Mande,0,1,1,0,1,0,1,0,0,0,0,1
+dzao1238,Dzao Min,hmon1336,Hmong-Mien,1,1,0,0,0,0,0,1,1,0,0,1
+dzon1239,Dzongkha,sino1245,Sino-Tibetan,0,1,1,1,0,0,1,0,0,1,0,1
+east1236,Eastern Katu,aust1305,Austroasiatic,1,1,1,0,0,0,0,0,0,0,0,1
+east2330,Eastern Lawa,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,1,0,0,1
+east2332,Eastern Bru,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,1,0,0,1
+east2333,Eastern Mnong,aust1305,Austroasiatic,0,1,0,0,0,0,0,0,0,0,0,1
+east2342,Eastern Kayah,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,0,1
+east2343,Melamchi Yolmo,sino1245,Sino-Tibetan,0,1,1,1,1,0,0,0,0,0,0,1
+east2379,Eastern Arrernte,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,1
+east2440,East Makian,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,0
+east2443,East Ambae,aust1307,Austronesian,1,1,1,0,0,0,1,1,0,1,0,1
+east2447,East Futuna,aust1307,Austronesian,1,1,0,0,1,0,1,1,0,0,0,0
+east2485,Eastern Penan,aust1307,Austronesian,0,1,0,0,0,0,0,1,0,0,0,1
+east2516,East Kewa,nucl1709,Nuclear Trans New Guinea,0,1,1,1,1,0,0,0,0,1,1,1
+east2545,Eastern Pomo,pomo1273,Pomoan,0,0,1,1,1,0,0,1,0,0,1,1
+east2555,Eastern Bolivian Guaraní,tupi1275,Tupian,0,1,1,1,0,0,0,1,0,0,0,0
+east2556,Eastern Highland Otomi,otom1299,Otomanguean,1,1,1,1,1,0,1,1,0,0,1,1
+east2563,Eastern Cham,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+east2690,Eastern Egyptian Bedawi Arabic,afro1255,Afro-Asiatic,0,1,1,0,1,0,0,1,0,1,1,1
+east2694,Eastern Subanen,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,0,1,1
+east2773,Eastern Newari,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,1,1,1,1
+east2782,Eastern Kikongo,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,0
+east2851,Eastern Geshiza,sino1245,Sino-Tibetan,0,1,1,1,0,0,1,1,0,1,1,1
+egaa1242,Ega,atla1278,Atlantic-Congo,0,0,0,0,1,0,0,1,0,0,1,1
+egyp1253,Egyptian Arabic,afro1255,Afro-Asiatic,1,1,0,0,1,1,0,0,0,1,1,1
+eipo1242,Eipomek,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,1,0,1,1
+ekar1243,Ekari,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,1,1,1,0,1,1,1
+elem1253,Eleme,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,0,1,1
+elip1238,Elip,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+elmo1238,El Molo,afro1255,Afro-Asiatic,1,1,1,0,0,1,0,0,0,0,1,1
+elna1235,El Nayar Cora,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,0,0,0,1
+emae1237,Emae,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+emai1242,Emai,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,1,1,0,1
+embe1260,Emberá-Catío,choc1280,Chocoan,0,1,1,1,0,0,0,1,0,0,1,1
+embe1262,Emberá-Chamí,choc1280,Chocoan,0,1,1,1,1,0,0,1,0,0,1,1
+enap1235,Panare,cari1283,Cariban,0,1,1,1,0,1,0,1,1,0,0,1
+enuu1235,Enu,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,1,0,0,1
+epen1239,Epena,choc1280,Chocoan,0,1,1,1,1,0,0,1,1,0,1,1
+ersu1241,Ersu,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,0,1
+erzy1239,Erzya,ural1272,Uralic,0,1,1,0,0,0,0,1,0,0,1,1
+esan1238,Esan,atla1278,Atlantic-Congo,1,1,0,0,1,0,0,1,1,1,0,1
+esee1247,Ese,koia1260,Koiarian,0,0,1,0,0,0,0,1,0,0,1,1
+esee1248,Ese Ejja,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,1,1,1,0,1
+esim1238,Esimbi,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,1,1,1
+esto1258,Estonian,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+eton1253,Eton-Mengisa,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,0,1,0,1
+eude1234,Eudeve,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,1,0,0,1,1
+even1259,Evenki,tung1282,Tungusic,0,1,1,1,0,0,0,0,1,0,1,1
+even1260,Even,tung1282,Tungusic,0,1,1,1,0,0,0,1,1,0,1,1
+ewee1241,Ewe,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,1,0,0,1
+eyak1241,Eyak,atha1245,Athabaskan-Eyak-Tlingit,0,0,1,1,0,0,0,1,1,0,0,1
+fait1240,Kulsab,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,1,1,0,1,1
+fala1243,Falam Chin,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,0,0,0,1
+fare1241,Farefare,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,1,0,1,0,1
+faro1244,Faroese,indo1319,Indo-European,1,1,1,1,1,1,0,0,1,0,1,1
+fass1245,Momu-Fas,baib1250,Baibai-Fas,0,1,1,0,0,0,0,0,0,0,1,1
+fefe1239,Fe'fe',atla1278,Atlantic-Congo,0,0,1,1,1,0,0,1,0,0,0,1
+fiji1243,Fijian,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,1,0,0
+fili1244,Filipino,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,1,0,1
+filo1235,Filomeno Mata Totonac,toto1251,Totonacan,1,1,1,1,0,0,0,0,1,0,1,1
+fina1242,Eastern-Southern Bontok,aust1307,Austronesian,0,1,1,1,1,0,1,1,0,0,0,1
+finn1310,Finnish Sign Language,sign1238,Sign Language,0,0,0,0,0,0,0,1,1,0,0,0
+finn1318,Finnish,ural1272,Uralic,0,1,1,0,0,0,0,1,0,0,1,1
+fipa1238,Fipa,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,1,0,1
+foii1241,Foi,east2499,East Kutubu,0,1,1,0,1,0,0,1,0,0,0,1
+fonn1241,Fon,atla1278,Atlantic-Congo,1,1,0,0,1,0,0,1,0,0,0,1
+fore1265,Forest Enets,ural1272,Uralic,0,1,1,0,0,0,0,1,0,1,1,1
+fore1270,Fore,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,1,1,0,1,0
+fran1266,Northern Chiapas Zoque,mixe1284,Mixe-Zoque,0,1,1,1,0,0,0,1,1,0,1,1
+furr1244,Fur,fura1235,Furan,0,1,1,1,0,0,0,1,1,1,1,1
+furu1242,Furu,cent2225,Central Sudanic,1,1,1,1,1,0,0,1,0,0,0,0
+futu1245,Futuna-Aniwa,aust1307,Austronesian,1,1,1,0,1,1,1,1,1,0,1,1
+gaaa1244,Ga,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,0,0,0,1
+gaaa1245,Gaa,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,0,0,1
+gaam1241,Gaam,east2386,Eastern Jebel,0,1,0,1,1,0,0,0,0,1,0,0
+gaan1243,Ga'anda,afro1255,Afro-Asiatic,1,1,1,0,1,0,0,1,0,0,1,1
+gada1258,Ga'dang,aust1307,Austronesian,0,0,1,1,1,0,0,1,0,0,0,1
+gade1242,Gade,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,1,0,1,0,1
+gaga1249,Gagauz,turk1311,Turkic,1,1,1,0,0,0,0,0,0,1,1,0
+gahr1239,Bunan,sino1245,Sino-Tibetan,0,1,1,0,1,0,1,1,1,0,1,1
+gala1264,Galambu,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,0,0,0,0,1
+gale1259,Galela,nort2923,North Halmahera,0,1,1,0,1,0,1,0,0,0,0,1
+gali1258,Galician,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,0,1,1
+gali1262,Galibi Carib,cari1283,Cariban,0,1,1,1,0,0,1,0,0,0,0,1
+galo1242,Galo,sino1245,Sino-Tibetan,0,1,1,1,0,0,1,1,0,0,0,1
+gamb1251,Gambera,worr1236,Worrorran,0,1,1,1,0,0,0,1,0,0,0,1
+gamo1243,Gamo,gong1255,Ta-Ne-Omotic,0,1,1,1,1,0,0,1,0,1,1,1
+gana1278,Ganai,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,0,0,1,1,1
+gand1255,Ganda,atla1278,Atlantic-Congo,1,1,1,0,1,1,0,1,0,1,0,1
+gang1266,Gangte,sino1245,Sino-Tibetan,1,0,1,1,0,0,0,1,1,1,0,1
+gang1267,Ganggalida,tang1340,Tangkic,0,0,1,0,0,0,0,1,0,1,0,1
+gant1244,Gants,nucl1709,Nuclear Trans New Guinea,0,1,1,0,1,0,1,0,0,0,1,1
+gapa1238,Gapapaiwa,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,1,0,1
+gara1269,Garrwa,garr1260,Garrwan,0,0,1,0,0,0,0,0,1,1,1,1
+gari1256,Garifuna,araw1281,Arawakan,0,1,0,0,0,1,1,0,0,0,1,1
+garo1247,Garo,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+gata1239,Gata',aust1305,Austroasiatic,0,1,1,1,0,0,0,0,1,1,1,1
+gayo1244,Gayo,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+gbay1278,Gbayi,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,0,0,1
+gbay1288,Kresh-Woro,kres1240,Kresh-Aja,1,1,1,0,1,0,0,1,1,0,1,1
+geba1237,Geba Karen,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,1,0,0,1
+gebe1237,Gebe,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+geda1237,Gedaged,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,1,0,1
+gela1263,Gela,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+geru1240,Geruma,afro1255,Afro-Asiatic,0,0,1,1,0,1,0,0,0,0,0,1
+gese1240,Geser-Gorom,aust1307,Austronesian,0,1,0,0,0,0,0,1,0,0,0,1
+ghad1239,Ghadames,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,0,0,1,1,1
+ghan1242,Ghanongga,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,0,1
+ghar1239,Ghari,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+gheg1238,Gheg Albanian,indo1319,Indo-European,0,1,1,1,1,1,0,1,0,0,1,1
+ghod1238,Godoberi,nakh1245,Nakh-Daghestanian,0,1,1,0,0,1,0,1,0,0,0,1
+ghom1257,Ghomara,afro1255,Afro-Asiatic,0,1,0,1,1,0,0,0,1,1,1,1
+gida1247,Gidar,afro1255,Afro-Asiatic,1,1,1,1,1,1,0,0,0,1,0,1
+giiw1236,Giiwo,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,0,0,0,1,1
+gilb1244,Gilbertese,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+gily1242,Amur Nivkh,nivk1234,Nivkh,1,1,1,1,0,0,1,1,0,1,1,1
+gira1247,Girawa,nucl1709,Nuclear Trans New Guinea,0,0,1,0,0,0,0,1,0,0,1,1
+giry1241,Giryama,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+gizr1240,Gizrra,east2503,Eastern Trans-Fly,1,1,1,1,0,1,0,1,1,0,1,1
+glav1244,Glavda,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,0,0,0,1,1
+gobu1238,Gobu,atla1278,Atlantic-Congo,1,1,0,0,0,0,0,1,0,0,0,1
+goem1240,Goemai,afro1255,Afro-Asiatic,0,1,0,0,1,0,0,0,1,1,0,1
+gofa1235,Gofa,gong1255,Ta-Ne-Omotic,0,1,1,1,0,1,0,1,0,0,1,1
+gogo1265,Gogodala,suki1244,Suki-Gogodala,0,1,1,0,0,0,0,1,1,0,0,1
+gola1255,Gola,atla1278,Atlantic-Congo,1,0,1,1,1,0,1,1,0,0,1,1
+goli1247,Golin,nucl1709,Nuclear Trans New Guinea,0,0,1,0,0,0,0,0,0,0,1,0
+golo1234,Golo,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,0,0,1
+goon1238,Gooniyandi,buna1274,Bunaban,0,1,1,1,0,0,0,0,1,1,0,1
+goro1270,Gorowa,afro1255,Afro-Asiatic,0,0,0,0,0,0,0,0,0,0,0,1
+gras1239,Grassland Mari,ural1272,Uralic,0,1,0,0,0,0,0,1,0,1,1,1
+gras1249,Grass Koiari,koia1260,Koiarian,0,1,1,0,0,0,0,1,0,0,1,1
+gros1243,Gros Ventre,algi1248,Algic,1,1,1,1,0,0,0,1,1,0,1,1
+guah1255,Sikuani,guah1252,Guahiboan,0,1,1,1,0,1,0,0,1,1,1,1
+guam1248,Guambiano,barb1265,Barbacoan,1,0,1,1,0,0,0,1,0,0,1,1
+guan1266,Khroskyabs,sino1245,Sino-Tibetan,1,1,1,1,1,0,1,1,0,1,1,1
+guan1269,Kotiria,tuca1253,Tucanoan,1,0,1,1,1,1,0,1,0,1,1,1
+guan1270,Kinikinao,araw1281,Arawakan,1,1,1,1,0,0,0,0,0,0,0,1
+guar1293,Baniva de Maroa,araw1281,Arawakan,0,1,1,0,0,1,0,1,1,0,1,1
+gube1234,Gubeeher-Gufangor-Gubelor,atla1278,Atlantic-Congo,1,1,1,1,0,1,0,1,1,1,1,1
+gude1246,Gude,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,1,1,0,0,1
+guer1241,Central Guerrero Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,1,1,1,1,1
+guer1243,Guerrero Amuzgo,otom1299,Otomanguean,1,1,1,1,1,0,1,0,0,0,1,1
+gugu1253,Gugu Badhun,pama1250,Pama-Nyungan,1,0,1,1,0,0,0,1,0,0,0,1
+gugu1255,Guugu Yimidhirr,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+guhu1244,Guhu-Samane,nucl1709,Nuclear Trans New Guinea,0,1,0,1,0,0,0,1,0,0,0,1
+guiq1238,Guiqiong,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,0,0,0,1
+gulf1241,Gulf Arabic,afro1255,Afro-Asiatic,0,1,1,0,1,1,0,1,0,1,1,1
+guma1254,Gumawana,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,0,1
+gumu1244,Northern Gumuz,gumu1250,Gumuz,1,1,1,1,0,1,0,0,1,0,0,0
+gung1248,Gungabula,pama1250,Pama-Nyungan,1,0,0,0,0,0,0,0,0,0,0,1
+gunw1252,Bininj Kun-Wok,gunw1250,Gunwinyguan,1,1,1,0,0,1,0,0,1,0,0,1
+guny1241,Gunya,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,0,0,1,1,1
+gura1251,Gurani,indo1319,Indo-European,0,1,1,1,1,0,1,1,0,0,1,1
+gure1255,Gureng Gureng,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,0,1,0,0,0
+guro1248,Guro,mand1469,Mande,0,1,0,1,1,0,0,1,1,1,0,1
+guru1261,Gurung,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,0,0,0,0,1
+guru1271,Guruntum-Mbaaru,afro1255,Afro-Asiatic,0,1,1,1,1,0,1,0,1,0,0,1
+gusi1247,Gusii,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+guwi1238,Guwidj,worr1236,Worrorran,0,0,1,1,0,1,0,1,0,1,0,1
+gwen1239,Gweno,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,1,1,0,1
+gyel1242,Gyele,atla1278,Atlantic-Congo,0,1,0,1,0,0,0,1,1,1,0,1
+haaa1252,Ha,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,0,1,0,1
+hadi1240,Hadiyya,afro1255,Afro-Asiatic,1,0,1,1,1,1,0,1,0,1,1,1
+haio1238,Hai//om-Akhoe,khoe1240,Khoe-Kwadi,0,0,0,0,0,1,0,1,0,1,1,0
+hait1244,Haitian,indo1319,Indo-European,1,1,0,0,1,1,1,0,1,0,0,1
+haka1240,Haka Chin,sino1245,Sino-Tibetan,0,0,1,1,1,0,0,1,0,0,0,1
+hakk1236,Hakka Chinese,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,1,0,0,1
+hala1252,Halang,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,1,0,0,1
+halh1238,Halh Mongolian,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,0,0,1
+hali1244,Halia,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,1,1
+halk1245,Halkomelem,sali1255,Salishan,1,1,1,1,1,0,1,0,1,0,1,1
+hame1242,Hamer-Banna,sout2845,South Omotic,1,1,1,1,0,0,0,0,0,0,1,1
+hang1263,Hanga Hundi,nduu1242,Ndu,0,1,1,1,0,1,1,1,0,0,1,1
+hani1248,Hani,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,1,0,0,1
+hano1246,Hano,aust1307,Austronesian,1,1,1,0,0,0,1,0,0,0,0,1
+haro1237,Haroi,aust1307,Austronesian,0,1,0,0,0,0,0,0,0,0,0,1
+haru1245,Haruai,piaw1238,Piawi,0,1,1,1,0,0,0,1,1,0,1,1
+hass1238,Hassaniyya,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,1,1,1,1
+hata1243,Hatam,hata1242,Hatam-Mansim,1,1,1,0,0,0,0,1,1,0,0,1
+haus1257,Hausa,afro1255,Afro-Asiatic,0,1,0,1,1,1,0,1,0,1,0,1
+hava1248,Havasupai-Walapai-Yavapai,coch1271,Cochimi-Yuman,1,1,1,0,1,0,0,1,0,0,1,1
+hawa1245,Hawaiian,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,1,0,1
+hdii1240,Hdi,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,1,1,1,1,1
+hebr1245,Modern Hebrew,afro1255,Afro-Asiatic,0,1,1,0,1,1,0,1,1,1,1,1
+hehe1240,Hehe,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+heil1246,Heiltsuk-Oowekyala,waka1280,Wakashan,0,1,1,1,0,0,0,0,0,0,1,1
+here1253,Herero,atla1278,Atlantic-Congo,0,1,1,1,0,1,0,1,0,1,0,1
+hert1241,Hertevin,afro1255,Afro-Asiatic,0,1,0,0,0,0,0,0,0,1,0,0
+hida1246,Hidatsa,siou1252,Siouan,0,1,1,1,1,0,0,0,0,0,1,1
+hier1240,Hieroglyphic Luwian,indo1319,Indo-European,0,1,1,0,0,0,0,1,0,1,1,1
+high1243,Highland Totonac,toto1251,Totonacan,1,0,1,1,0,0,0,0,1,0,1,0
+high1276,Highland Popoluca,mixe1284,Mixe-Zoque,1,1,1,1,0,0,0,1,0,0,1,1
+high1278,Highland Puebla Nahuatl,utoa1244,Uto-Aztecan,0,0,1,1,1,0,0,0,0,0,1,1
+hili1240,Hiligaynon,aust1307,Austronesian,0,0,1,1,1,0,0,0,1,1,0,1
+hind1269,Hindi,indo1319,Indo-European,0,1,1,1,0,1,0,1,1,1,0,1
+hinu1240,Hinuq,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,0,0,1
+hixk1239,Hixkaryána,cari1283,Cariban,0,1,1,1,0,0,0,0,0,0,1,0
+hlai1239,Hlai,taik1256,Tai-Kadai,1,1,0,0,0,0,0,1,0,0,0,1
+hler1235,Hlersu,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,0,0,0,0,0
+hoaa1235,Amkoe,kxaa1236,Kxa,1,1,1,1,0,0,0,1,1,0,0,1
+hoav1238,Hoava,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,0,1,1
+holo1240,Holoholo,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,0,1,1,0,1
+homa1239,Homa,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,0,0,0
+hone1235,Hõne,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,0,1,0,1
+honi1244,Honi,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,1,1,0,0,1
+hooo1248,Ho,aust1305,Austroasiatic,1,1,1,1,0,0,0,0,0,1,1,1
+hote1245,Hote,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+hozo1236,Hozo,maoo1243,Blue Nile Mao,0,1,1,1,1,1,0,0,0,0,0,1
+huaa1248,East Taa,tuuu1241,Tuu,0,1,0,0,0,0,0,0,0,1,0,1
+huaa1250,Hua (Yagaria),nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,1,1,1
+hual1240,Central Lisu,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,1,0,1
+hual1241,Huallaga Huánuco Quechua,quec1387,Quechuan,0,1,1,1,0,0,0,1,1,0,1,1
+huam1247,Huambisa,jiva1245,Chicham,0,1,1,0,0,0,0,1,0,0,1,1
+huar1255,Huarijio,utoa1244,Uto-Aztecan,0,1,1,1,0,0,0,1,0,0,1,1
+huas1242,Huastec,maya1287,Mayan,1,1,1,1,1,0,0,0,0,0,1,1
+huba1236,Huba,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,0,0,0,1,1
+huic1243,Huichol,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,0,0,1,1
+huih1238,Hulun Buir Solon,tung1282,Tungusic,0,1,1,1,0,0,0,0,0,1,1,1
+hula1239,Hula,aust1307,Austronesian,0,1,1,1,1,0,1,0,0,0,0,1
+hula1244,Hulaulá,afro1255,Afro-Asiatic,0,1,1,0,1,1,0,0,0,0,1,1
+huli1244,Huli,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,0,0,0,1,1
+humb1243,Humburi Senni Songhay,song1307,Songhay,1,1,1,0,1,0,0,0,0,0,0,1
+hung1274,Hungarian,ural1272,Uralic,0,1,1,1,1,0,1,1,0,1,1,1
+hung1275,Hung,aust1305,Austroasiatic,1,1,0,0,0,0,0,0,0,0,0,1
+hunz1247,Hunzib,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,0,1,0,1
+hupd1244,Hup,nada1235,Naduhup,1,1,1,1,0,1,0,1,0,1,0,1
+hurr1240,Hurrian,hurr1239,Hurro-Urartian,1,1,1,0,0,0,0,0,0,0,1,1
+huuu1240,Hu,aust1305,Austroasiatic,1,1,0,0,0,0,0,0,0,0,0,1
+hyam1245,Hyam,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,1,0,0,1
+iaai1238,Iaai,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,1,1,1
+iama1237,Iamalele,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,1,0,1
+iatm1242,Iatmul,nduu1242,Ndu,0,1,1,1,0,1,0,1,0,1,1,1
+ibal1244,Ibaloi,aust1307,Austronesian,1,0,1,1,1,0,0,1,0,1,1,1
+iban1264,Iban,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+iban1267,Ibanag,aust1307,Austronesian,0,1,1,1,1,0,1,0,1,0,1,1
+ibat1238,Ibatan,aust1307,Austronesian,0,1,1,1,1,0,0,0,0,0,0,1
+ibib1240,Ibibio,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,0,0,0,1
+icar1234,Icari,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,1,1,1
+icel1247,Icelandic,indo1319,Indo-European,0,1,1,1,1,1,0,1,1,0,1,1
+idaa1241,Ida'an,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+idii1243,Idi-Taeme,paho1240,Pahoturi,0,1,1,0,0,0,0,1,1,0,1,1
+idom1241,Idoma,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,0,0,0,0,1
+idum1241,Idu,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,0,1,1
+idun1242,Iduna,aust1307,Austronesian,0,0,1,1,1,0,0,0,1,0,0,1
+igna1246,Ignaciano,araw1281,Arawakan,1,0,1,0,1,1,1,1,1,0,1,1
+ikem1234,Ikema-Irabu,japo1237,Japonic,0,1,1,0,0,0,0,1,0,0,0,1
+ikkk1242,Ik,kuli1252,Kuliak,1,1,1,1,0,0,0,0,1,1,1,1
+ilaa1246,Ila,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,1,0,1
+ilia1236,Ilianen Manobo,aust1307,Austronesian,0,0,0,1,1,0,0,0,0,0,0,1
+iliu1237,Ili'uun,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,0,0,1
+ilok1237,Iloko,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,1,1
+ilon1239,Ilongot,aust1307,Austronesian,1,1,1,1,1,0,1,0,0,1,1,1
+imba1240,Imbabura Highland Quichua,quec1387,Quechuan,0,1,1,1,0,0,0,1,0,0,1,1
+imon1245,Imonda,bord1247,Border,1,1,1,1,0,0,0,1,0,0,1,1
+inap1243,Modern Iñapari,araw1281,Arawakan,1,1,1,0,0,1,0,0,1,0,1,1
+indo1316,Standard Indonesian,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+ines1240,Ineseño,chum1262,Chumashan,0,1,1,1,0,0,0,1,0,0,0,1
+inga1252,Colombian Inga,quec1387,Quechuan,0,0,0,0,0,0,0,1,0,1,1,1
+ingr1248,Ingrian,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+ingu1240,Ingush,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,0,1,0,1
+iqui1243,Iquito,zapa1251,Zaparoan,0,1,1,0,1,0,0,1,0,0,0,1
+irab1238,Irabu-Jima,japo1237,Japonic,1,0,1,0,0,0,0,1,1,0,0,1
+iran1262,Iranun,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,0,0,1
+iraq1241,Iraqw,afro1255,Afro-Asiatic,0,1,1,0,0,0,0,1,0,1,1,1
+irar1238,Irarutu,aust1307,Austronesian,0,1,1,1,1,0,0,1,1,0,0,0
+iray1237,Iraya,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,1,0,1
+iris1253,Irish,indo1319,Indo-European,0,1,1,1,1,1,0,1,1,0,1,1
+iron1242,Iron Ossetian,indo1319,Indo-European,0,1,1,1,0,1,0,1,0,1,1,1
+irul1244,Urali Irula,drav1251,Dravidian,1,1,1,1,0,1,0,0,0,0,1,1
+isco1239,Isconahua,pano1259,Pano-Tacanan,1,1,1,1,0,0,0,1,1,0,0,1
+isin1239,Isinai,aust1307,Austronesian,0,1,1,1,1,0,0,0,0,0,0,1
+isir1237,Isirawa,kwer1242,Greater Kwerba,0,1,1,1,0,0,0,1,0,0,0,1
+isla1278,Kalinago,araw1281,Arawakan,1,1,1,0,0,0,0,0,1,0,1,1
+isna1241,Isnag,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,0,0,1
+isth1240,Isthmus-Cosoleacaque Nahuatl,utoa1244,Uto-Aztecan,0,0,1,1,0,0,0,0,1,1,0,1
+isth1241,Isthmus-Pajapan Nahuatl,utoa1244,Uto-Aztecan,1,0,1,1,0,0,0,1,0,0,1,1
+isth1242,Isthmus-Mecayapan Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,1,0,0,1,0
+ital1282,Italian,indo1319,Indo-European,0,1,1,1,1,1,1,0,1,1,1,1
+itza1241,Itza',maya1287,Mayan,1,1,1,1,1,1,0,0,1,0,1,1
+iumi1238,Iu Mien,hmon1336,Hmong-Mien,1,1,0,0,1,0,0,0,0,1,0,1
+ivat1242,Itbayat,aust1307,Austronesian,1,0,1,0,0,0,0,0,0,0,0,1
+iwai1244,Iwaidja,iwai1246,Iwaidjan Proper,0,1,0,0,0,0,0,0,0,0,0,0
+iwal1237,Iwal,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+iwam1256,Iwam,sepi1257,Sepik,0,0,1,1,0,1,0,1,0,1,0,1
+iyoo1238,Iyo,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+jahh1242,Jah Hut,aust1305,Austroasiatic,1,1,0,0,0,0,0,0,0,0,0,0
+jalk1242,Jalkunan,mand1469,Mande,0,1,1,0,0,0,1,1,1,1,0,1
+jama1261,Madi,araw1282,Arawan,0,1,1,0,0,0,0,1,0,0,0,1
+jama1262,Jamaican Creole English,indo1319,Indo-European,1,1,1,0,1,0,0,0,0,1,0,1
+jamb1236,Jambi Malay,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,0
+jams1239,Jamsay Dogon,dogo1299,Dogon,0,1,1,1,1,0,0,1,1,1,1,1
+japh1234,Japhug,sino1245,Sino-Tibetan,1,1,1,1,0,0,1,1,0,0,1,1
+jaqa1244,Jaqaru,ayma1253,Aymaran,0,0,1,0,0,0,0,1,0,0,1,1
+jara1266,Jarai,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+jaru1254,Jaru,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,1,0
+java1254,Javanese,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+jede1239,Jedek,aust1305,Austroasiatic,0,1,1,1,0,0,0,1,1,0,0,1
+jeha1242,Jehai,aust1305,Austroasiatic,1,1,1,1,0,0,0,1,0,0,0,1
+jehh1245,Jeh,aust1305,Austroasiatic,0,0,1,0,0,0,0,1,0,0,0,1
+jenn1240,Jennu Kurumba,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,0,1,1
+jeru1240,Jerung,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,1,1,1
+jiba1237,Jiba,atla1278,Atlantic-Congo,0,0,1,1,1,0,0,0,0,0,0,1
+jina1244,Jina,afro1255,Afro-Asiatic,0,1,1,0,1,1,0,1,1,0,0,1
+jita1239,Jita,atla1278,Atlantic-Congo,0,0,1,1,1,0,0,1,0,1,0,0
+jjuu1238,Jju,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,0,0,1,0,1
+juan1238,Juang,aust1305,Austroasiatic,0,1,1,1,1,0,0,0,0,1,1,1
+juho1239,South-Eastern Ju,kxaa1236,Kxa,0,1,1,0,0,0,0,1,1,0,0,0
+juku1254,Jukun Takum,atla1278,Atlantic-Congo,1,1,0,0,1,0,0,0,1,0,0,1
+jurm1239,Jur Modo,cent2225,Central Sudanic,1,1,0,0,0,0,0,0,0,0,0,1
+kaba1278,Kabardian,abkh1242,Abkhaz-Adyge,0,1,1,1,0,0,0,1,0,1,1,1
+kaba1281,Kaba,cent2225,Central Sudanic,1,1,1,0,0,0,0,0,1,0,0,1
+kaby1243,Kabyle,afro1255,Afro-Asiatic,1,1,0,0,0,1,0,0,0,1,1,0
+kach1280,Southern Jinghpaw,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,1,0,0,1
+kach1284,Kachama-Ganjule-Haro,gong1255,Ta-Ne-Omotic,0,0,1,1,1,1,0,1,1,0,0,1
+kada1242,Kadar,drav1251,Dravidian,0,0,1,0,0,0,0,0,0,0,0,1
+kado1242,Kado,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,1,1,1,1
+kafa1242,Kafa,gong1255,Ta-Ne-Omotic,0,1,1,0,0,1,0,1,0,0,0,1
+kaga1256,Kagayanen,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+kagf1238,Ut-Main,atla1278,Atlantic-Congo,0,1,1,0,0,1,0,0,0,1,0,1
+kagu1239,Kagulu,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,0,1
+kaik1246,Kaike,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,1,1,1,1
+kain1272,Kaingang,nucl1710,Nuclear-Macro-Je,0,0,0,0,1,0,1,0,0,0,0,1
+kair1263,Kairiru,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+kala1377,Kala Lagaw Ya,pama1250,Pama-Nyungan,0,0,1,1,0,1,0,1,0,0,1,1
+kala1384,Kalanga,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+kala1388,Kalagan,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,0,1
+kala1399,Kalaallisut,eski1264,Eskimo-Aleut,1,0,1,1,0,0,0,0,1,1,1,1
+kala1400,Central Kalapuya,kala1402,Kalapuyan,1,0,1,1,0,0,0,0,0,0,0,0
+kali1308,Kalispel-Pend d'Oreille,sali1255,Salishan,1,1,1,1,1,0,0,0,1,1,0,1
+kalk1246,Kalkatungu,pama1250,Pama-Nyungan,0,0,1,1,0,0,1,1,0,1,1,1
+kalm1243,Oirad-Kalmyk-Darkhat,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,0,0,1
+kalu1248,Kaluli,bosa1245,Bosavi,0,1,1,0,0,0,0,1,0,0,1,0
+kama1367,Kamasau,nucl1708,Nuclear Torricelli,0,1,0,0,0,1,0,1,1,0,0,1
+kama1370,Kamano,nucl1709,Nuclear Trans New Guinea,0,0,1,1,0,0,0,0,0,1,1,1
+kama1378,Kamas (Uralic),ural1272,Uralic,0,1,1,1,0,0,0,1,0,1,1,1
+kamb1297,Kamba (Kenya),atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,1,0,1
+kamb1299,Kambera,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+kamb1316,Kambaata,afro1255,Afro-Asiatic,0,0,1,0,0,1,0,1,1,1,1,1
+kamm1249,Kam,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+kamo1255,Kamoro,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,1,0,0,1,1
+kamu1260,Kamula,kamu1264,Kamula-Elevala,0,1,1,1,0,0,0,1,1,0,0,1
+kana1286,Kanakanavu,aust1307,Austronesian,0,1,1,1,0,0,0,1,1,0,0,0
+kana1288,Kanasi,daga1274,Dagan,0,1,1,1,0,0,0,0,0,0,1,0
+kani1286,Kanite,nucl1709,Nuclear Trans New Guinea,0,0,1,1,0,0,0,0,0,0,1,1
+kank1243,Kankanaey,aust1307,Austronesian,0,1,1,1,1,0,1,0,0,0,1,1
+kaon1241,Kaonde,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,0
+kapi1249,Kapingamarangi,aust1307,Austronesian,0,1,1,0,0,0,0,0,1,0,0,1
+kaqc1270,Kaqchikel,maya1287,Mayan,0,1,1,1,1,0,0,1,0,0,0,1
+kara1476,Karadjeri,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,1,1
+kara1482,Kara (Central African Republic),cent2225,Central Sudanic,1,1,1,0,0,0,0,0,0,0,1,1
+kara1486,Kara (Papua New Guinea),aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+kara1487,Karao,aust1307,Austronesian,1,0,1,1,0,0,0,1,0,1,0,1
+kara1499,Kalamang,west2604,West Bomberai,0,0,0,0,0,0,0,1,0,0,0,1
+kara1500,Karajá,nucl1710,Nuclear-Macro-Je,0,1,1,1,0,0,1,0,0,0,0,1
+karb1241,Hills Karbi,sino1245,Sino-Tibetan,0,0,1,1,0,1,1,0,0,0,0,1
+kare1338,Kare (Central African Republic),atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,1,0,0,1
+kari1306,Kari,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,1,0,0,0
+kari1311,Karitiana,tupi1275,Tupian,1,1,1,1,1,0,0,1,0,0,0,1
+kark1258,Karkar-Yuri,pauw1244,Pauwasi,1,1,1,1,1,0,0,1,0,1,1,1
+karn1252,Karnai,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+kash1277,Kashmiri,indo1319,Indo-European,0,1,1,1,0,1,0,1,1,0,1,0
+kask1239,Kaska,atha1245,Athabaskan-Eyak-Tlingit,1,1,1,1,0,0,0,0,0,0,0,1
+katb1237,Avava,aust1307,Austronesian,0,1,1,0,0,0,1,0,0,0,0,1
+kats1235,Katso,sino1245,Sino-Tibetan,1,1,0,1,0,0,0,1,1,1,0,1
+katu1276,Katukína do Biá-Ipixuna,katu1274,Katukinan,1,1,1,1,0,0,0,0,1,0,0,0
+kaul1240,Kaulong,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+kaur1267,Kaurna,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,0
+kaur1271,Kaure-Narau,kaur1274,Kaure-Kosare,0,1,1,0,0,0,0,0,0,0,0,1
+kava1241,Kavalan,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+kawa1283,Kawaiisu,utoa1244,Uto-Aztecan,0,0,0,0,0,0,0,1,0,0,0,0
+kawi1241,Kawi,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,0,0,1
+kaya1315,Kayan Lahwi,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,0,1,0,0,1
+kaya1319,Kayardild,tang1340,Tangkic,0,0,1,0,0,0,0,1,0,1,0,1
+keap1239,Keapara,aust1307,Austronesian,0,1,1,1,0,0,1,1,0,0,0,1
+keda1252,Kedang,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,1,0
+keig1242,Keiga,kadu1256,Kadugli-Krongo,1,1,1,1,0,0,0,0,0,1,1,1
+kele1255,Kele-Foma,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+kele1258,Kele (Papua New Guinea),aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+kele1259,Keley-i Kallahan,aust1307,Austronesian,1,0,1,0,1,0,1,1,0,1,0,1
+kelo1247,Klon,timo1261,Timor-Alor-Pantar,0,1,1,0,0,0,0,0,1,1,0,1
+kemb1249,Mateq,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,0
+keme1240,Kemezung,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,0,1,0,1
+keng1240,Kenga,cent2225,Central Sudanic,0,1,0,0,1,0,0,0,0,1,0,1
+kens1248,Kensiu,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,0,0,0,1
+kenu1236,Kenuzi-Dongola,nubi1251,Nubian,0,1,1,1,0,0,1,0,1,0,1,1
+keoo1238,Kéo,aust1307,Austronesian,1,1,0,0,1,0,0,1,1,0,0,1
+kera1248,Keerak,atla1278,Atlantic-Congo,1,1,1,0,1,1,0,0,1,1,0,1
+kera1255,Kera,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,0,0,0,1
+keri1250,Kerinci,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,0
+kesa1244,Kesawai,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,1,0,1,1,1
+kett1243,Ket,yeni1252,Yeniseian,0,1,1,0,0,1,0,1,0,0,0,1
+kgal1244,Kgalagadi,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,1,1,0,1
+khak1248,Khakas,turk1311,Turkic,0,1,1,1,0,0,0,0,0,1,1,1
+khal1275,Khaling,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,1,1,1
+kham1282,Khams Tibetan,sino1245,Sino-Tibetan,0,1,1,0,1,0,1,0,0,0,0,1
+khan1274,Kháng,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,0,0,0,1
+khan1277,Southern Tangkhul Naga,sino1245,Sino-Tibetan,1,0,1,1,0,0,1,1,0,0,0,1
+khan1278,Khana,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,1,1,0,1
+khar1287,Kharia,aust1305,Austroasiatic,0,1,1,1,0,0,1,1,1,1,0,0
+khar1288,Kharam Naga,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,1,0,0,1
+khas1269,Khasi,aust1305,Austroasiatic,0,1,1,0,0,1,0,0,1,0,0,1
+khez1235,Khezha Naga,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,0,1,0,1
+khin1240,Khinalug,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,0,1,1
+khmu1256,Khmu,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,0,0,0,1
+khum1248,Khumi Chin,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,0,0,0,0,1
+khva1239,Khwarshi-Inkhoqwari,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,0,0,1
+kich1262,K'iche',maya1287,Mayan,0,1,1,1,1,0,0,1,0,0,0,1
+kiku1240,Kikuyu,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+kile1243,Kilen,tung1282,Tungusic,0,1,1,1,0,0,0,0,0,0,1,1
+kili1267,Kilivila,aust1307,Austronesian,1,1,1,1,0,1,0,1,1,0,1,1
+kima1244,Kimaragang,aust1307,Austronesian,1,0,1,0,1,0,0,0,0,0,0,1
+kima1246,Kimaama,kolo1268,Kolopom,0,1,0,0,0,0,0,1,1,0,0,1
+kimm1245,Kim Mun,hmon1336,Hmong-Mien,1,1,0,0,0,0,0,1,0,0,0,1
+kimm1246,Kim,atla1278,Atlantic-Congo,1,0,1,0,0,0,0,0,0,0,0,1
+kina1250,Kinaray-a,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,1,0,1
+kinn1249,Kinnauri,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,1,0,1,1
+kiow1266,Kiowa,kiow1265,Kiowa-Tanoan,0,1,1,1,0,0,0,1,1,1,0,1
+kips1239,Kipsigis,nilo1247,Nilotic,1,1,1,1,0,0,0,0,1,1,1,1
+kobo1249,Kobon,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,1,0,0,0,1,1
+koda1255,Kodava,drav1251,Dravidian,1,0,1,0,0,0,0,1,0,0,1,1
+koho1244,Koho,aust1305,Austroasiatic,1,1,1,0,0,0,0,1,1,0,0,1
+koir1240,Koireng,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+koit1244,Koitabu,koia1260,Koiarian,0,1,1,1,0,0,1,1,0,0,1,1
+koka1244,Kokata,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,1,0,0,0,1
+koko1269,Kokota,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,0,0,1
+kola1285,Kola,aust1307,Austronesian,1,1,0,0,0,0,1,1,0,1,1,1
+kolb1240,Kolbila,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,1,0,1,1
+kolc1235,Kol (Cameroon),atla1278,Atlantic-Congo,0,1,1,0,1,0,1,1,0,1,0,1
+kolu1245,Koluwawa,aust1307,Austronesian,0,1,1,1,0,0,1,0,0,0,0,1
+komb1274,Kombai,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,1,0,1,1
+komc1235,Kom (Cameroon),atla1278,Atlantic-Congo,1,1,1,0,0,1,0,1,0,1,0,1
+komi1268,Komi-Zyrian,ural1272,Uralic,0,1,0,0,0,0,0,1,0,1,1,1
+komi1269,Komi-Permyak,ural1272,Uralic,0,1,1,0,1,0,0,1,1,0,1,1
+komi1270,Kom (India),sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,1,1,1
+komo1260,Komo (Democratic Republic of Congo),atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,0,0,0,1
+kona1242,Konai,east2433,East Strickland,0,1,1,1,0,0,1,1,1,0,1,1
+konk1267,Konkan Marathi,indo1319,Indo-European,0,1,1,1,0,1,0,1,0,1,1,1
+kons1243,Konso,afro1255,Afro-Asiatic,1,1,1,0,1,1,0,1,0,1,1,1
+kony1248,Konyak Naga,sino1245,Sino-Tibetan,1,0,1,1,0,0,0,1,0,0,0,1
+konz1239,Konzo,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,0,1,0,1
+koon1244,South-Central Koongo,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,0,1,0,1
+koon1245,Koonzime,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,1,0,1
+koor1239,Koorete,gong1255,Ta-Ne-Omotic,0,0,1,1,1,1,0,1,1,0,1,1
+kora1294,Korafe-Yegha,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,1,1,1,1
+kore1280,Korean,kore1284,Koreanic,1,1,1,1,0,0,0,1,0,1,0,1
+kore1283,Koreguaje,tuca1253,Tucanoan,0,0,0,0,0,1,1,0,0,1,0,1
+kork1243,Korku,aust1305,Austroasiatic,0,0,1,1,0,0,0,1,0,1,1,1
+koro1298,Koromfé,atla1278,Atlantic-Congo,0,1,1,1,1,1,1,1,0,1,0,1
+koro1312,Korowai,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,1,0,1,1
+koro1313,Koromira,sout2948,South Bougainville,0,1,1,1,1,1,0,0,0,1,1,1
+korr1238,Korra Koraga,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,1,1,1
+kosa1249,Kosarek Yale,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,1,0,1,1
+kosr1238,Kosraean,aust1307,Austronesian,1,1,1,1,1,1,0,1,0,0,0,1
+kota1263,Kota (India),drav1251,Dravidian,0,1,1,0,0,1,0,1,0,0,1,1
+koti1238,Koti,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+kova1243,Kovai,nucl1709,Nuclear Trans New Guinea,0,0,1,0,0,0,0,0,0,0,1,1
+kove1237,Kove,aust1307,Austronesian,1,1,1,1,1,0,0,1,1,0,0,1
+koya1251,Koya,drav1251,Dravidian,0,1,1,0,0,0,0,1,0,0,1,1
+koyr1240,Koyra Chiini Songhay,song1307,Songhay,1,1,1,0,1,0,0,1,1,0,0,1
+koyr1242,Koyraboro Senni Songhai,song1307,Songhay,1,1,1,0,1,0,0,1,0,1,0,1
+koys1242,Koy Sanjaq Jewish Neo-Aramaic,afro1255,Afro-Asiatic,0,1,1,0,1,1,1,0,0,1,1,1
+kren1239,Borum,nucl1710,Nuclear-Macro-Je,0,1,1,0,0,0,0,1,0,0,0,1
+krim1238,Krim,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,1,0,1,0,1
+kris1246,I'saka,skoo1245,Sko,0,1,1,0,0,1,0,1,1,0,0,1
+kron1241,Krongo,kadu1256,Kadugli-Krongo,1,1,1,1,0,1,0,1,0,1,0,1
+kryt1240,Kryz,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,1,1,1
+kuan1247,Kuanyama,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,0,0,1,0,1
+kuan1248,Kuanua,aust1307,Austronesian,1,1,1,1,1,0,1,1,0,0,0,0
+kuii1252,Kui (India),drav1251,Dravidian,0,1,1,0,0,1,0,1,0,1,1,1
+kuik1246,Kuikúro-Kalapálo,cari1283,Cariban,0,1,1,1,0,0,0,1,1,1,0,1
+kuku1273,Kuku-Yalanji,pama1250,Pama-Nyungan,1,0,1,0,0,0,0,0,0,1,1,1
+kuku1280,Kuku-Uwanh,pama1250,Pama-Nyungan,0,1,1,0,0,0,0,0,0,0,0,1
+kulo1237,Pazeh-Kahabu,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+kulu1253,Kulung (Nepal),sino1245,Sino-Tibetan,0,0,1,0,0,0,0,1,0,1,1,1
+kuma1276,Nêlêmwa-Nixumwak,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,1,0,1
+kuma1280,Kuman,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,0,1,1
+kumb1268,Kumbainggar,pama1250,Pama-Nyungan,0,0,1,1,1,0,0,1,1,1,0,1
+kumz1235,Kumzari,indo1319,Indo-European,1,1,1,1,1,0,0,0,1,0,1,1
+kunb1251,Kunbarlang,gunw1250,Gunwinyguan,0,1,1,0,0,1,0,1,0,0,0,0
+kuni1267,Kunimaipa,kuni1270,Kunimaipan,0,0,1,1,0,1,0,1,1,1,1,1
+kunj1245,Kunjen,pama1250,Pama-Nyungan,1,1,1,0,0,1,0,1,0,0,0,0
+kupa1239,Kupang Malay,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+kurr1243,Kurrama,pama1250,Pama-Nyungan,0,0,1,1,1,0,0,0,0,1,0,1
+kurt1248,Kurtokha,sino1245,Sino-Tibetan,0,1,0,1,0,0,0,0,1,1,1,1
+kuru1302,Indian Kurux,drav1251,Dravidian,0,1,1,1,0,1,0,1,0,0,1,1
+kusa1251,Kusaghe-Njela,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,0,1,1
+kute1248,Kutep,atla1278,Atlantic-Congo,1,1,0,0,0,0,0,0,1,1,1,1
+kuvi1243,Kuvi,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,0,1,1
+kuyy1240,Kuy,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,0,0,0,1
+kwai1243,Kwaio,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+kwam1249,Gwama,koma1264,Koman,0,1,1,1,0,1,0,1,0,0,1,1
+kwam1252,Kwamera,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,1,0,1
+kwar1239,Kwara'ae,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,0,1
+kweg1241,Kwegu,surm1244,Surmic,0,1,1,1,0,0,0,1,0,0,0,1
+kwin1241,Kwini,worr1236,Worrorran,0,1,1,1,0,0,0,1,1,0,0,1
+kwom1262,Kwoma,sepi1257,Sepik,0,0,0,1,0,0,0,0,0,0,0,1
+kxoe1243,Kxoe,khoe1240,Khoe-Kwadi,1,1,1,1,1,1,0,1,0,1,0,1
+kyer1238,Kyerung,sino1245,Sino-Tibetan,1,0,1,1,1,0,1,0,0,0,0,1
+labe1239,Label,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,0
+labo1244,Ninde,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,0,0,1
+labu1248,Labu,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+labu1249,Labuk-Kinabatangan Kadazan,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+labw1238,Labwor,nilo1247,Nilotic,1,1,0,0,0,0,0,1,0,0,0,0
+lach1248,Lachi,taik1256,Tai-Kadai,0,1,0,0,0,0,0,1,0,0,0,1
+lafo1243,Lafofa,tege1244,Tegem,0,0,1,0,0,1,0,0,0,0,0,1
+lagw1237,Lagwan,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,0,0,0,1
+lahu1252,Lahu Shi,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,0,0,0,1
+lahu1253,Lahu,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,0,1,0,1
+laiy1246,Laiyolo,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,1,0,1
+lakk1252,Lak,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,0,1,1
+lala1264,Lala-Bisa,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+lala1268,Lala,aust1307,Austronesian,0,1,1,1,0,0,0,0,1,0,0,1
+lama1277,Lamaholot,aust1307,Austronesian,1,1,1,0,0,0,1,1,1,1,1,1
+lama1288,Lamang,afro1255,Afro-Asiatic,1,1,1,1,1,0,0,1,0,0,1,1
+lamb1269,Lambadi,indo1319,Indo-European,0,1,1,1,0,1,0,1,1,1,1,0
+lamb1272,Lambya,atla1278,Atlantic-Congo,1,0,1,1,0,1,0,0,0,1,0,1
+lamb1273,Lamboya,aust1307,Austronesian,0,1,1,0,0,0,1,1,0,0,1,0
+lame1260,Lamenu,aust1307,Austronesian,1,1,1,0,0,0,1,1,0,0,0,1
+lamj1247,Lamjung Yolmo,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,0,0,1
+lamk1238,Lamkang,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,0,0,1
+lamo1244,Lamogai,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+land1256,Landoma,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,1,0,0,1
+lang1320,Langi,atla1278,Atlantic-Congo,1,0,1,1,0,1,0,1,0,1,0,1
+lang1324,Lango (Uganda),nilo1247,Nilotic,1,1,1,1,0,0,0,0,1,0,0,1
+laoo1244,Lao,taik1256,Tai-Kadai,1,1,0,0,0,0,0,1,1,1,0,1
+lara1260,Larantuka Malay,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+lard1243,Lardil,tang1340,Tangkic,0,0,1,1,0,0,0,1,0,0,0,1
+lash1243,Lashi,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,1,1,0,1
+lati1261,Latin,indo1319,Indo-European,0,1,1,1,0,1,0,1,1,1,1,0
+latv1249,Latvian,indo1319,Indo-European,0,1,1,1,0,1,0,0,1,1,1,1
+lauu1247,Lau,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,0
+lave1248,Laven,aust1305,Austroasiatic,1,1,0,1,0,0,0,1,0,0,0,1
+lave1249,Brao,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,1,0,0,1
+lazz1240,Laz,kart1248,Kartvelian,0,1,1,1,0,0,0,1,1,1,1,1
+lega1249,Lega-Shabunda,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,0,0,1,0,1
+lega1250,Lega-Mwenga,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,1,1,0,1
+lele1267,Lelepa,aust1307,Austronesian,1,1,1,1,0,0,1,0,1,0,0,1
+lele1270,Lele (Papua New Guinea),aust1307,Austronesian,0,1,1,1,0,0,0,1,1,1,0,1
+lele1276,Lele (Chad),afro1255,Afro-Asiatic,0,1,1,0,1,0,0,0,1,0,0,1
+lemb1266,Lembena,nucl1709,Nuclear Trans New Guinea,0,0,1,1,1,0,1,0,0,0,1,1
+leme1238,Lemerig,aust1307,Austronesian,1,1,0,0,1,0,1,1,0,0,0,1
+lena1238,Lenakel,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,1,0,1
+lend1245,Lendu,cent2225,Central Sudanic,0,1,1,1,0,0,0,0,0,0,0,1
+leng1259,Lengo,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+lepc1244,Lepcha,sino1245,Sino-Tibetan,1,1,1,1,1,0,0,1,0,1,0,1
+lese1243,Lese,cent2225,Central Sudanic,0,1,1,1,1,0,0,0,0,0,0,1
+leti1246,Leti (Indonesia),aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,0,1
+lewo1242,Lewo,aust1307,Austronesian,1,1,1,0,0,0,0,0,1,0,0,1
+lewo1244,Lewotobi,aust1307,Austronesian,0,1,0,0,0,0,0,1,0,0,1,1
+lezg1247,Lezgian,nakh1245,Nakh-Daghestanian,0,1,1,1,0,0,0,1,0,1,0,1
+lian1251,Liangmai Naga,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,0,0,0,1
+libi1244,Libinza,atla1278,Atlantic-Congo,0,1,1,0,0,1,0,1,1,1,0,1
+liby1240,Libyan Arabic,afro1255,Afro-Asiatic,0,1,1,0,1,1,0,1,0,1,1,1
+lihi1237,Lihir,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+liji1238,Lijili,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,1,1,1,1
+lika1243,Liko,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,1,1,0,1
+liki1240,Balobo,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+lill1248,Lillooet,sali1255,Salishan,1,1,1,1,1,0,1,0,1,0,1,1
+limb1266,Limbu,sino1245,Sino-Tibetan,0,1,1,1,1,1,1,0,0,1,0,1
+limo1248,Limos Kalinga,aust1307,Austronesian,1,0,1,1,1,0,0,0,0,0,1,1
+limo1249,Limonese Creole,indo1319,Indo-European,0,1,1,1,1,0,0,0,0,0,0,1
+ling1263,Kinshasa Lingala,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,1,1,0,1
+ling1265,Neverver,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+lipo1242,Lipo,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,1,0,1
+lish1245,Lishanid Noshan,afro1255,Afro-Asiatic,0,1,1,1,1,0,1,1,0,1,1,1
+lith1251,Lithuanian,indo1319,Indo-European,0,1,1,1,0,1,0,0,1,1,1,0
+lito1235,Litoka,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+litz1237,Naman,aust1307,Austronesian,0,1,1,1,0,0,1,0,0,0,0,1
+livv1243,Livvi,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+livv1244,Liv,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+loba1239,Lobala,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+logo1259,Logo,cent2225,Central Sudanic,0,1,1,1,1,0,0,0,0,0,0,1
+loka1252,Lokaa,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,1,0,1,0,1
+lolo1259,Lolopo,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,1,0,0,0,1
+loma1260,Loma (Liberia),mand1469,Mande,0,1,0,1,1,0,0,0,1,0,1,1
+lomb1257,Lombard,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,1,1,1
+long1374,Longxi Qiang,sino1245,Sino-Tibetan,1,0,1,1,1,0,1,1,1,1,1,1
+long1395,Longgu,aust1307,Austronesian,0,1,1,1,1,0,0,0,0,1,0,1
+loni1238,Loniu,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,0,0,1
+lonw1238,Lonwolwol,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,0,0,0
+lote1237,Lote,aust1307,Austronesian,1,1,1,0,0,0,0,0,1,1,0,1
+loth1237,Lotha Naga,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,0,0,1
+lotu1250,Lotud,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,0,0,0
+loup1243,Nipmuck,algi1248,Algic,1,0,1,1,0,0,0,1,0,1,1,1
+louu1245,Lou,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+lowe1412,Tanudan Kalinga,aust1307,Austronesian,1,0,1,1,0,0,0,0,0,0,1,1
+lowe1427,Lower Chehalis,sali1255,Salishan,0,1,1,1,1,1,1,1,0,0,1,1
+lowl1260,Lowland Oaxaca Chontal,tequ1244,Tequistlatecan,0,1,1,1,1,0,0,1,1,0,1,1
+lowl1265,Western Tarahumara,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,1,1,0,1,1
+lozi1239,Lozi,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,0,0,0,1
+luan1263,Luang,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+lubu1243,Lubuagan Kalinga,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,1,1
+luch1239,Luchazi,atla1278,Atlantic-Congo,1,0,1,0,0,1,0,0,0,1,0,1
+ludi1246,Ludian,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+lugb1240,Lugbara,cent2225,Central Sudanic,0,1,0,0,0,0,0,0,0,1,0,1
+lugu1238,Luguru,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,1,1,0,1
+luis1253,Luiseno-Juaneño,utoa1244,Uto-Aztecan,1,0,1,1,0,0,0,1,0,0,1,1
+lule1254,Lule Saami,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+lumb1249,Lumbu,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,1,1,0,1
+lumu1239,Lumun,narr1279,Narrow Talodi,0,1,1,1,0,0,0,1,0,1,0,0
+lunb1237,Lun Bawang,aust1307,Austronesian,0,1,1,1,1,0,0,1,1,0,0,0
+lund1266,Lunda,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+lund1271,Lundayeh,aust1307,Austronesian,0,1,1,1,0,0,0,1,1,0,0,0
+luok1236,Luo (Kenya and Tanzania),nilo1247,Nilotic,1,1,1,1,0,0,0,1,0,0,0,1
+luse1252,Lusengo,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,0,1,0,1
+lush1249,Mizo,sino1245,Sino-Tibetan,0,0,1,0,1,0,0,1,0,1,0,1
+lush1252,Northern Lushootseed,sali1255,Salishan,1,1,1,1,1,1,0,0,0,0,1,1
+lusi1240,Lusi,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,1,0,1
+luva1239,Luvale,atla1278,Atlantic-Congo,0,0,1,1,0,1,0,1,0,1,0,1
+luya1241,Luyi,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,0,1,0,1
+maan1238,Ma'anyan,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+maas1239,Maasina Fulfulde,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,0,1,1,1
+maba1270,Mabaale,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+maba1277,Maba (Chad),maba1274,Maban,0,1,1,0,1,1,0,1,0,1,0,1
+maca1259,Hitnu,guah1252,Guahiboan,0,0,0,0,0,0,0,0,0,0,1,1
+mace1250,Macedonian,indo1319,Indo-European,0,1,1,1,1,1,1,0,1,1,1,1
+mach1267,Machiguenga,araw1281,Arawakan,1,1,1,1,0,1,0,0,1,0,1,1
+maco1239,Maco,sali1297,Saliban,1,0,1,0,0,1,0,1,0,0,1,1
+macu1259,Macushi,cari1283,Cariban,0,0,0,0,0,0,0,1,0,0,1,1
+macu1260,Macuna,tuca1253,Tucanoan,1,1,1,1,1,1,1,0,0,0,1,1
+mada1285,Madak,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,0,1
+madi1260,Ma'di,cent2225,Central Sudanic,0,1,1,0,1,0,0,0,0,0,0,1
+madn1237,Madngele,east2374,Eastern Daly,0,1,1,1,0,0,0,0,1,0,0,1
+maee1241,Tirax,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,0,0,1
+mafe1237,Mafea,aust1307,Austronesian,1,1,1,1,1,0,1,0,1,0,0,1
+maga1260,Magahi,indo1319,Indo-European,0,1,1,1,1,0,0,0,0,1,1,1
+maga1263,Mag-Anchi Ayta,aust1307,Austronesian,0,0,0,0,0,0,0,0,0,0,0,1
+magd1235,Magdalena Peñasco Mixtec,otom1299,Otomanguean,0,1,1,0,1,1,0,1,0,0,0,1
+magu1243,Maguindanao,aust1307,Austronesian,1,1,1,1,1,0,1,0,0,0,0,0
+maia1253,Maiani,nucl1709,Nuclear Trans New Guinea,1,1,1,0,1,0,0,0,0,0,1,1
+maia1254,Maia,nucl1709,Nuclear Trans New Guinea,1,1,1,0,0,0,0,0,0,0,1,1
+maib1239,Maybrat,mayb1237,Maybratic,1,0,1,0,0,0,0,0,1,0,0,1
+mail1248,Mailu,mail1249,Mailuan,1,1,1,1,1,0,0,0,1,0,1,1
+maip1246,Maipure,araw1281,Arawakan,0,1,1,1,0,0,0,1,1,0,0,1
+mais1250,Maisin,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,1,1
+mait1250,Maithili,indo1319,Indo-European,0,1,1,1,0,0,0,0,1,0,1,1
+maja1242,Majang,surm1244,Surmic,1,1,1,0,0,0,0,0,0,1,1,1
+maka1304,Makaa,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,1,0,1
+maka1311,Makasar,aust1307,Austronesian,0,1,1,0,1,0,0,0,1,0,1,1
+makc1235,Mak (China),taik1256,Tai-Kadai,0,1,0,0,0,0,0,0,1,0,0,1
+makh1264,Makhuwa,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+makh1266,Makhuwa-Saka,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+mako1251,Makonde,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+maku1277,Maku'a,aust1307,Austronesian,1,0,0,0,0,0,0,0,0,0,1,1
+makw1236,Makwe,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,1,0,1
+mala1463,Malavedan,drav1251,Dravidian,1,0,1,0,0,0,0,1,0,0,0,1
+mala1464,Malayalam,drav1251,Dravidian,0,1,1,1,0,1,0,1,0,0,0,1
+mala1479,Central Malay,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+mala1481,Manado Malay,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+mala1522,Malayo,chib1249,Chibchan,1,1,1,1,0,0,0,1,0,0,1,1
+mala1534,Malaweg,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,1,1,1
+male1284,Male (Ethiopia),gong1255,Ta-Ne-Omotic,0,0,1,1,1,1,1,1,1,0,0,1
+male1289,Maleu-Kilenge,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,1,0,1
+male1297,Maléku Jaíka,chib1249,Chibchan,1,1,1,0,1,0,0,1,1,0,0,1
+malg1251,Malgwa,afro1255,Afro-Asiatic,0,1,0,1,1,0,0,0,0,0,0,1
+mali1284,Mali,bain1263,Baining,1,1,1,0,1,1,0,1,0,1,1,0
+mali1285,Malinaltepec Me'phaa,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+malo1243,Tamambo,aust1307,Austronesian,1,1,1,1,1,0,1,0,1,0,1,1
+malt1254,Maltese,afro1255,Afro-Asiatic,1,1,1,1,1,1,0,1,0,1,1,1
+malu1245,Malua-Tepërav,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+mama1275,Minamanwa,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+mamb1294,Mambai,atla1278,Atlantic-Congo,0,1,1,1,0,0,1,1,1,0,0,1
+mamb1296,Mambwe-Lungu,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,1,1,0,1
+mamb1306,Mambae,aust1307,Austronesian,1,0,1,0,1,0,1,1,0,0,0,1
+mamm1241,Mam,maya1287,Mayan,1,1,1,1,0,1,0,1,0,0,1,1
+mamv1243,Mamvu,cent2225,Central Sudanic,0,1,1,0,0,0,0,1,0,0,0,1
+mana1288,Manange,sino1245,Sino-Tibetan,1,0,1,1,1,0,1,0,0,0,0,1
+mana1295,Manam,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,1,0,1
+mana1298,Manambu,nduu1242,Ndu,0,1,1,0,0,1,0,1,1,1,1,1
+mand1415,Mandarin Chinese,sino1245,Sino-Tibetan,1,1,0,1,0,0,0,1,1,0,0,1
+mand1423,Manda-Matumba,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,1,1,0,1
+mand1436,Mandinka,mand1469,Mande,1,1,0,1,1,0,0,1,1,1,0,0
+mand1440,Mandara,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+mang1378,Mang,aust1305,Austroasiatic,1,1,0,0,1,0,1,1,0,0,0,1
+mang1381,Mangarrayi,mang1423,Mangarrayi-Maran,1,0,1,1,1,1,0,1,1,1,0,0
+mang1394,Mangbetu,cent2225,Central Sudanic,0,1,1,1,0,0,0,0,0,1,0,0
+mang1401,Mangareva,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,0,1
+mang1403,Mangseng,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+mang1404,Mangga Buang,aust1307,Austronesian,0,1,0,1,0,0,0,0,1,0,0,0
+mang1405,Manggarai,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+mani1235,Sougb,east1459,East Bird's Head,0,1,1,0,0,0,0,0,0,0,0,1
+manm1238,Man Met,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,0,0,0,1
+mann1248,Mann,mand1469,Mande,0,1,0,1,0,0,0,1,1,1,0,1
+mans1260,Mansim,hata1242,Hatam-Mansim,0,1,1,0,0,0,0,1,0,0,0,1
+mans1262,Mansaka,aust1307,Austronesian,1,0,1,1,1,0,0,1,0,0,0,1
+manu1258,Manusela,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,1,1
+maon1241,Maonan,taik1256,Tai-Kadai,1,1,0,0,0,0,0,1,1,0,0,1
+maor1246,Maori,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,1,0,1
+mapo1242,Mapos Buang,aust1307,Austronesian,0,0,1,0,0,0,0,0,1,0,0,1
+mapu1245,Mapudungun,arau1255,Araucanian,0,1,1,1,1,0,1,1,1,1,1,0
+maqu1238,Ye'kwana,cari1283,Cariban,0,0,0,0,0,0,0,0,0,0,0,1
+mara1378,Marathi,indo1319,Indo-European,0,1,1,1,0,1,0,1,0,0,1,1
+mara1379,Maram Naga,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+mara1382,Mara,sino1245,Sino-Tibetan,1,1,1,0,0,1,0,1,1,0,0,1
+mara1385,Marra,mang1423,Mangarrayi-Maran,0,1,1,1,0,1,0,1,1,1,0,1
+mara1386,Maranunggu,west2434,Western Daly,0,1,0,0,0,0,0,0,0,0,0,1
+mara1396,Mararit,tama1329,Tamaic,0,0,1,1,0,0,0,0,0,1,0,1
+mara1399,Maragus,aust1307,Austronesian,1,1,1,0,1,0,0,0,1,0,0,1
+mara1404,Maranao,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+marg1253,Margany,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,0,0,0,0
+marg1265,Marghi Central,afro1255,Afro-Asiatic,0,1,1,1,1,0,0,0,1,1,1,1
+mari1414,Maria (India),drav1251,Dravidian,0,1,1,0,0,1,0,0,0,0,0,1
+mari1416,Maring Naga,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,0,0,1
+mari1424,Marithiel,west2434,Western Daly,1,0,1,0,0,0,0,0,1,0,0,1
+mari1426,Sunwadia,aust1307,Austronesian,0,1,1,0,1,0,1,1,0,0,0,1
+mari1428,Marik,aust1307,Austronesian,0,1,1,0,0,0,1,1,0,0,0,1
+mari1440,Maricopa,coch1271,Cochimi-Yuman,1,0,1,1,0,0,0,1,1,0,0,1
+maro1244,Marovo,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+mars1254,Marshallese,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,1,0,0
+mart1255,Martuthunira,pama1250,Pama-Nyungan,0,0,1,1,1,0,0,0,1,1,0,1
+maru1249,Maru,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,1,0,1
+maru1252,Marúbo,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,0,0,0,0,1
+masa1300,Masai,nilo1247,Nilotic,1,1,0,1,0,1,0,0,0,1,0,1
+masa1322,Masana,afro1255,Afro-Asiatic,0,1,1,1,1,0,1,0,0,0,0,1
+masb1238,Masbatenyo,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+mask1242,Maskelynes,aust1307,Austronesian,1,1,1,1,1,0,1,0,0,1,0,1
+matb1237,Matbat,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+mati1250,Matigsalug Manobo,aust1307,Austronesian,0,0,1,0,0,0,0,0,0,0,0,1
+mato1252,Mato,aust1307,Austronesian,0,1,1,1,1,0,0,1,1,0,0,1
+mats1244,Matsés,pano1259,Pano-Tacanan,0,1,1,0,0,0,0,1,0,0,1,1
+matu1259,Matumbi,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,1,0,1,0,1
+matu1261,Matukar,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,0,1
+maun1240,Mawng,iwai1246,Iwaidjan Proper,0,1,1,1,0,1,0,1,1,0,0,1
+mauw1238,Mauwake,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,0,0,0,1,0
+maxa1247,Maxakalí,nucl1710,Nuclear-Macro-Je,1,1,1,0,0,0,0,1,1,0,0,1
+maya1285,Mayangna,misu1242,Misumalpan,1,1,1,1,1,0,0,0,1,0,1,1
+mayk1239,Maykulan,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,1,0,0,0,1
+mayo1261,Mayogo,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,1,1,0,1
+mayo1264,Mayo,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,0,0,0,0,1
+maza1304,Mazagway,afro1255,Afro-Asiatic,0,1,1,1,0,0,0,0,1,0,1,1
+mbaa1245,Mba,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,0,1
+mbal1255,Central Wambo,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,1,0,1,0,1
+mban1263,Mbandja,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,0,1
+mbar1260,Mbara (Chad),afro1255,Afro-Asiatic,1,1,1,0,1,1,0,0,0,0,1,1
+mbay1241,Mbay,cent2225,Central Sudanic,1,1,0,0,1,0,0,1,0,0,1,1
+mboc1235,Mbo (Cameroon),atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+mbol1247,Mbole,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+mbug1242,Mbugwe,atla1278,Atlantic-Congo,1,1,1,1,0,1,0,1,0,1,0,1
+mbul1263,Mbula,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+mbya1239,Mbyá Guaraní,tupi1275,Tupian,1,1,1,0,0,0,0,1,0,0,0,0
+meen1242,Me'en,surm1244,Surmic,0,1,1,1,0,0,0,1,0,0,1,1
+mehe1243,Mehek,sepi1257,Sepik,0,1,1,0,1,1,1,1,1,0,1,1
+mehi1240,Mehináku,araw1281,Arawakan,0,0,0,0,0,1,0,0,0,0,0,0
+meke1243,Mekeo,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+mele1247,Mele Nadu Irula,drav1251,Dravidian,0,1,1,0,0,1,0,0,0,0,1,1
+mele1250,Mele-Fila,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+melo1242,Melo,gong1255,Ta-Ne-Omotic,0,0,1,1,1,1,0,1,1,0,0,1
+melp1238,Melpa,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,0,1,1
+mend1266,Mende (Sierra Leone),mand1469,Mande,0,1,0,1,1,0,0,1,0,1,0,1
+mend1268,Mende (Papua New Guinea),sepi1257,Sepik,0,1,1,0,0,0,1,1,0,0,0,1
+meng1267,Mengen,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,1,0,1
+meny1245,Menya,anga1289,Angan,0,1,1,1,1,0,0,1,1,0,1,1
+mera1242,Meramera,aust1307,Austronesian,0,1,0,0,0,0,0,1,0,0,0,1
+mere1242,Merei,aust1307,Austronesian,1,1,0,0,1,0,1,1,0,0,0,1
+meri1244,Meriam,east2503,Eastern Trans-Fly,0,1,1,1,1,0,0,1,0,1,0,1
+meru1245,Meru,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,1,1
+mesc1238,Mescalero-Chiricahua Apache,atha1245,Athabaskan-Eyak-Tlingit,0,1,1,1,0,0,0,0,0,0,0,0
+meta1238,Meta',atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,1,1,0,1
+meya1236,Meyah,east1459,East Bird's Head,1,1,1,1,0,0,0,0,0,0,0,1
+mezo1235,Mezontla Popoloca,otom1299,Otomanguean,1,1,1,1,1,1,1,0,1,0,1,1
+mezq1235,Mezquital Otomi,otom1299,Otomanguean,0,1,1,1,1,0,1,1,0,0,1,1
+miam1252,Miami,algi1248,Algic,1,0,1,1,0,0,0,0,0,1,1,0
+mian1256,Mian,nucl1709,Nuclear Trans New Guinea,0,1,1,1,1,1,0,1,1,1,1,1
+mich1245,Michoacán Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,0,1,1,1,1
+midd1327,Middle Watut,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+midd1357,Middle Clarence Bandjalang,pama1250,Pama-Nyungan,1,1,1,1,0,1,0,1,0,0,0,1
+mido1240,Midob,nubi1251,Nubian,0,1,0,1,0,0,0,0,0,0,1,1
+mids1243,Mid-Southern Banda,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,0,0,0,1
+miga1249,Migaama,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,0,0,1,0,1
+miju1243,Kman,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,0,1
+mika1239,Mikasuki,musk1252,Muskogean,0,0,1,0,0,0,0,1,0,0,1,1
+mikm1235,Mi'kmaq,algi1248,Algic,1,1,1,1,0,0,0,1,1,0,1,1
+mila1245,Milang,sino1245,Sino-Tibetan,1,0,1,1,1,0,1,1,1,0,0,1
+mill1237,Millcayac,huar1251,Huarpean,0,1,1,0,0,0,0,0,0,0,1,1
+mina1268,Minangkabau,aust1307,Austronesian,1,1,0,1,0,1,0,1,1,0,0,1
+mina1276,Mina (Cameroon),afro1255,Afro-Asiatic,0,1,1,0,0,0,0,1,0,0,0,1
+minh1238,Mangghuer,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,1,0,1
+mini1251,Minigir,aust1307,Austronesian,1,1,1,1,0,0,1,1,0,0,0,0
+mini1256,Minica Huitoto,huit1251,Huitotoan,1,1,1,1,0,1,0,1,0,1,1,1
+miri1266,Miriwung,jarr1235,Jarrakan,0,0,1,0,0,1,0,1,0,1,0,1
+misi1243,Misima-Paneati,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+misk1235,Mískito,misu1242,Misumalpan,0,1,1,0,1,0,0,1,0,0,1,1
+miwa1242,Miwa,worr1236,Worrorran,0,1,1,1,0,0,0,1,0,0,0,1
+mixt1426,Mixtepec Zapotec,otom1299,Otomanguean,0,1,1,1,0,1,0,1,0,0,0,1
+miya1266,Miya,afro1255,Afro-Asiatic,0,1,1,0,0,1,0,1,0,1,0,0
+mlab1235,Mlabri,aust1305,Austroasiatic,0,1,1,0,1,0,0,1,0,0,0,1
+mlah1239,Mlahsô,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,0,1,1,1
+mmen1238,Mmen,atla1278,Atlantic-Congo,0,0,0,0,0,0,0,0,0,0,0,1
+moba1244,Moba,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+moch1257,Mocho,maya1287,Mayan,1,1,1,1,1,0,0,0,1,0,1,1
+moco1246,Mocoví,guai1249,Guaicuruan,0,0,1,1,0,1,0,0,0,0,0,1
+mode1248,Modern Greek,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,1,1,1
+moha1258,Mohawk,iroq1247,Iroquoian,0,1,1,1,0,1,0,0,0,1,0,1
+moii1235,Moi (Indonesia),west1493,West Bird's Head,1,0,0,0,0,0,0,1,1,0,0,1
+moke1242,Moken,aust1307,Austronesian,1,1,0,0,0,0,1,1,0,0,0,1
+moki1238,Mokilese,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,1,0,1
+mokl1243,Moklen,aust1307,Austronesian,1,1,0,0,0,0,0,1,0,0,0,1
+mokp1239,Mokpwe,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,0,1,1,0,1
+moks1248,Moksha,ural1272,Uralic,1,1,1,0,1,0,0,1,0,0,1,1
+molo1266,Moloko,afro1255,Afro-Asiatic,0,1,1,1,0,0,0,0,0,0,1,0
+moma1245,Moma Even,tung1282,Tungusic,0,1,1,0,0,0,0,0,0,1,1,1
+mong1338,Mongo,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+moni1237,Mangue,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+monn1252,Mon,aust1305,Austroasiatic,0,0,0,0,1,0,0,1,0,0,0,1
+mono1270,Mono (Democratic Republic of Congo),atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,0,0,0
+mono1273,Mono-Alu,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,0,0,1
+mono1275,Mono (USA),utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,1,1,1,0,1
+mont1268,Montagnais,algi1248,Algic,1,0,1,1,0,0,0,1,0,0,1,1
+monz1249,Monzombo,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,1,1,0,0,1
+mopa1243,Mopan,maya1287,Mayan,1,1,1,1,1,0,0,1,1,0,1,1
+more1259,Morelos Nahuatl,utoa1244,Uto-Aztecan,0,0,1,1,0,0,0,0,0,1,0,1
+mori1268,Mori Bawah,aust1307,Austronesian,1,1,1,0,0,0,0,0,1,0,1,1
+mori1269,Mori Atas,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,1,1
+morm1235,Mor (Mor Islands),aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+moro1285,Moro,heib1242,Heibanic,1,1,0,1,0,1,0,0,1,1,0,1
+moro1287,Moronene,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,1,1
+mort1237,Mortlockese,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+mosi1247,Akie,nilo1247,Nilotic,1,1,1,1,0,0,0,0,1,1,0,1
+mota1237,Mota,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,0
+motl1237,Mwotlap,aust1307,Austronesian,1,1,1,0,0,0,1,1,0,1,0,1
+motu1246,Motu,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+mouk1239,Mouk-Aria,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+moun1252,Mountain Koiali,koia1260,Koiarian,1,1,1,1,0,0,0,1,0,0,1,1
+move1241,Move,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,0,1,1
+moyo1238,Moyon,sino1245,Sino-Tibetan,1,0,1,0,0,0,0,1,0,0,0,1
+mpad1242,Mpade,afro1255,Afro-Asiatic,0,1,1,0,1,0,0,1,0,0,0,1
+mpii1239,Mpi,sino1245,Sino-Tibetan,0,1,0,0,1,0,0,1,0,0,0,1
+mpot1240,Mpoto,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,1,1,0,1
+mual1241,Mualang,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,1,0,1
+mudu1239,Muduga,drav1251,Dravidian,0,0,1,0,0,1,0,0,0,0,1,1
+mudu1242,Muduapa,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,1,1
+mull1237,Mullukmulluk,nort1547,Northern Daly,1,0,1,1,0,0,0,1,0,0,0,1
+muna1247,Muna,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,1,0,0
+munc1235,Mün Chin,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,1,1
+mund1320,Mundari,aust1305,Austroasiatic,1,1,1,1,0,0,0,1,0,1,1,1
+mund1325,Mundang,atla1278,Atlantic-Congo,0,1,0,1,1,0,0,1,0,1,1,1
+mund1326,Mündü,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,0,0,1
+mund1328,Mundabli-Mufu,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,1,1,1,0,1
+mund1330,Mundurukú,tupi1275,Tupian,1,1,1,1,0,1,0,0,0,0,0,1
+munu1238,Munumburru,worr1236,Worrorran,0,0,1,1,0,1,0,1,0,1,0,1
+murl1244,Murle,surm1244,Surmic,1,1,1,1,0,0,0,1,1,0,1,1
+murr1258,Murriny Patha,sout2772,Southern Daly,0,1,1,1,0,1,0,0,0,0,0,1
+muru1266,Muruwari,pama1250,Pama-Nyungan,0,0,1,1,1,0,0,0,1,1,1,1
+muru1274,Murui Huitoto,huit1251,Huitotoan,1,1,1,1,0,0,0,0,1,0,1,1
+musa1266,Aisi,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,1,0,0,1,1
+musg1254,Musgu,afro1255,Afro-Asiatic,1,1,0,1,0,1,0,0,1,0,0,1
+muso1238,Musom,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,0,0,1
+muss1246,Mussau-Emira,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+muth1236,Muthuvan,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,0,1,1
+muyu1244,Muyuw,aust1307,Austronesian,1,1,1,1,0,0,0,0,1,1,1,1
+mwag1236,Mwaghavul,afro1255,Afro-Asiatic,1,1,1,0,1,0,0,1,1,0,0,1
+mwan1247,Mwani,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+mwan1250,Mwan,mand1469,Mande,0,1,1,1,1,0,0,1,0,0,0,1
+mwer1248,Mwera (Chimwera),atla1278,Atlantic-Congo,0,0,1,1,0,1,0,1,0,1,0,0
+naas1242,Naasioi,sout2948,South Bougainville,0,0,0,1,0,0,0,0,0,1,1,1
+naba1256,Nabak,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+nade1244,Nadëb,nada1235,Naduhup,1,0,0,0,0,0,0,0,0,0,0,1
+naka1262,Nakanai,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+nalc1240,Nalca,nucl1709,Nuclear Trans New Guinea,0,1,0,1,1,0,0,1,0,0,0,1
+nali1244,Nalik,aust1307,Austronesian,1,1,1,0,1,0,1,1,1,0,1,1
+nalo1235,Nalögo,aust1307,Austronesian,0,1,0,1,0,0,0,0,0,0,0,1
+nama1264,Nama (Namibia),khoe1240,Khoe-Kwadi,0,1,1,0,0,1,0,1,0,1,0,1
+nama1266,Nama (Papua New Guinea),more1255,Yam,0,1,1,1,0,0,0,0,0,0,1,0
+nama1268,Namakura,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+namb1293,Nambo,more1255,Yam,0,1,1,1,0,0,0,0,1,0,1,1
+nami1256,Namia,sepi1257,Sepik,0,1,1,0,0,0,1,1,0,0,1,1
+namu1246,Namuyi,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+nana1257,Nanai,tung1282,Tungusic,0,1,1,0,0,0,0,1,1,1,1,1
+nand1266,Nandi,nilo1247,Nilotic,1,1,1,1,0,0,0,0,0,1,0,1
+nang1262,Engdewu,aust1307,Austronesian,1,1,1,1,0,0,1,1,0,0,1,1
+nant1250,Nanti,araw1281,Arawakan,0,0,0,1,1,1,0,1,0,0,0,1
+naro1251,Narom,aust1307,Austronesian,0,1,1,1,0,0,0,1,1,0,0,0
+narr1259,Narrinyeri,pama1250,Pama-Nyungan,0,1,1,1,0,0,0,0,0,1,1,0
+naru1238,Narungga,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,0,1,0,1,1
+nati1243,Natioro,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,1,1,0,0
+nati1244,Nati,aust1307,Austronesian,0,1,0,0,0,0,0,0,0,0,0,1
+natu1246,Natügu,aust1307,Austronesian,0,1,1,1,1,0,0,1,0,0,1,1
+naue1237,Nauete,aust1307,Austronesian,0,1,0,1,1,0,0,1,0,1,0,1
+naur1243,Nauru,aust1307,Austronesian,0,1,1,1,0,1,0,0,1,0,0,1
+nava1243,Navajo,atha1245,Athabaskan-Eyak-Tlingit,1,1,1,1,1,0,0,1,1,0,0,1
+nawu1242,Nawuri,atla1278,Atlantic-Congo,0,0,0,0,0,0,0,1,0,1,0,1
+naxi1245,Naxi,sino1245,Sino-Tibetan,0,0,0,0,1,0,0,0,1,0,0,0
+ncan1245,Ncane-Mungong,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,0,0,1,0,1
+ndam1239,Ndamba,atla1278,Atlantic-Congo,0,0,1,1,0,1,0,1,0,1,0,1
+ndam1251,Ndam,afro1255,Afro-Asiatic,0,0,1,0,0,0,0,0,0,0,0,0
+nden1248,Ndengereko,atla1278,Atlantic-Congo,1,0,0,1,0,0,0,1,1,1,0,1
+ndob1238,Ndobo,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,0,1,0,1
+ndog1248,Ndogo,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,0,0,1
+ndom1245,Ndom,kolo1268,Kolopom,0,1,1,0,0,0,0,0,0,0,0,1
+ndun1249,Ndunga,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,1,1,1,1
+nege1240,Negeri Sembilan Malay,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+negi1245,Negidal,tung1282,Tungusic,0,1,1,1,0,0,0,1,0,1,1,1
+neha1247,Nehan,aust1307,Austronesian,0,1,1,1,1,0,1,0,0,0,1,0
+nend1239,Nend,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+nene1249,Tundra Nenets,ural1272,Uralic,1,1,1,1,0,0,0,0,0,1,1,1
+neng1238,Nengone,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,1,0,1
+nenn1238,Nen,more1255,Yam,0,1,1,1,0,0,0,0,1,0,1,1
+nepa1254,Nepali,indo1319,Indo-European,0,1,1,1,0,1,0,0,1,0,1,1
+nese1235,Nese,aust1307,Austronesian,1,1,0,0,1,0,0,1,1,0,0,1
+newa1246,Kathmandu Valley Newari,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,1,0,1
+nezp1238,Nez Perce,saha1239,Sahaptian,0,1,1,1,0,0,0,1,1,0,0,1
+ngaa1240,Ngaanyatjarra,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,0,0,1,1,1
+ngab1239,Ngäbere,chib1249,Chibchan,0,1,1,1,0,0,0,1,0,0,0,1
+ngal1292,Ngalkbun,gunw1250,Gunwinyguan,1,1,1,1,0,0,0,0,1,0,0,0
+ngal1296,Ngala-Santandrea,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,1,0,1
+ngam1268,Ngambay,cent2225,Central Sudanic,1,1,1,0,0,0,0,0,1,0,1,1
+ngan1291,Nganasan,ural1272,Uralic,0,1,0,1,0,0,0,0,0,1,1,1
+ngan1295,Ngandi,gunw1250,Gunwinyguan,0,1,1,1,0,1,0,0,0,1,0,1
+ngar1283,Ngarnka,mirn1241,Mirndi,0,0,1,1,0,1,0,1,1,1,0,0
+ngar1284,Ngarinyin,worr1236,Worrorran,0,1,1,1,0,1,0,1,0,1,0,1
+ngar1285,Ngarnawu,worr1236,Worrorran,0,0,1,1,0,1,0,1,0,1,0,1
+ngas1240,Ngas,afro1255,Afro-Asiatic,0,1,1,0,1,0,0,1,0,0,0,1
+ngba1284,Ngbaka Ma'bo,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,0,0,1
+ngba1285,Ngbaka Minagende,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,1,0,1
+ngeq1245,Kriang-Khlor,aust1305,Austroasiatic,1,1,1,1,0,0,0,0,0,0,0,1
+ngge1241,Nggem,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,1,0,1,1
+ngit1239,Ngiti,cent2225,Central Sudanic,0,1,1,0,0,0,0,1,0,1,0,1
+ngom1268,Ngombe (Democratic Republic of Congo),atla1278,Atlantic-Congo,1,1,1,0,0,1,0,1,0,1,1,1
+ngul1236,Nguluwan,aust1307,Austronesian,0,1,0,0,0,0,0,0,0,0,0,1
+ngur1261,Wilson River (Grey Range),pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+nhan1238,Nhanda,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,0,1,1,1
+nhen1239,Nheengatu,tupi1275,Tupian,1,1,1,1,0,0,1,1,0,0,0,1
+nica1252,Nicaragua Creole English,indo1319,Indo-European,1,1,1,0,1,0,0,0,0,1,0,1
+nige1253,Hausa States Fulfulde,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,0,1,1,1
+nila1242,Nilamba,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+nina1238,Ninam,yano1268,Yanomamic,1,0,0,0,0,0,0,1,0,0,0,1
+ning1281,Ninglang,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,1,0,1
+nisg1240,Nisga'a,tsim1258,Tsimshian,1,1,1,1,0,0,0,1,0,0,1,1
+niua1240,Niuafo'ou,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+niue1239,Niuean,aust1307,Austronesian,0,1,0,0,1,0,1,1,1,0,0,1
+niva1238,Nivaclé,mata1289,Mataguayan,0,1,1,1,1,1,0,1,0,0,1,1
+njan1240,Njanga,atla1278,Atlantic-Congo,1,1,1,1,1,0,1,1,1,1,0,1
+nkon1248,Nkonya,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,1,0,1
+nkor1239,Nkoroo,ijoi1239,Ijoid,1,1,0,0,0,0,0,1,1,0,0,1
+noct1238,Nocte Naga,sino1245,Sino-Tibetan,1,1,1,0,1,0,0,1,0,0,0,1
+noku1237,Nokuku,aust1307,Austronesian,0,1,0,0,1,0,0,1,0,0,0,1
+noma1260,Nomaande,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,1,0,1
+noma1263,Nomatsiguenga,araw1281,Arawakan,0,1,1,0,0,1,0,1,1,0,1,1
+nonu1241,Nonuya,huit1251,Huitotoan,0,1,1,0,0,1,0,0,0,0,0,1
+noon1242,Noon,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,0,1,1,1
+noon1243,Noone,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+nopa1235,Nopala Chatino,otom1299,Otomanguean,1,1,1,1,1,0,0,0,0,0,1,1
+nort2671,North Saami,ural1272,Uralic,0,1,1,1,0,0,0,1,1,0,1,1
+nort2673,Northern Karelian,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+nort2684,Northern Khmer,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,0,0,0,1
+nort2690,Northern Uzbek,turk1311,Turkic,0,1,1,1,0,0,0,0,0,1,1,1
+nort2697,North Azerbaijani,turk1311,Turkic,0,1,1,0,0,0,0,1,0,1,1,1
+nort2699,Northwestern Kolami,drav1251,Dravidian,0,1,1,1,0,1,0,1,0,0,1,1
+nort2701,Kasaba,drav1251,Dravidian,0,1,1,0,0,1,0,0,0,0,1,1
+nort2722,Northern Qiang,sino1245,Sino-Tibetan,1,1,1,1,1,0,1,1,1,0,1,1
+nort2723,Northern Pumi,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,1,0,0,1
+nort2724,Northern Bai,sino1245,Sino-Tibetan,0,0,0,0,0,0,0,0,0,0,0,1
+nort2732,Northern Tujia,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,1,0,1
+nort2745,Northern Yukaghir,yuka1259,Yukaghir,1,1,1,1,0,0,0,0,1,1,1,1
+nort2747,Northern Qiandong Miao,hmon1336,Hmong-Mien,1,1,1,0,0,0,0,1,1,0,0,1
+nort2774,Northern Ngbandi,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,1,0,0,0,1
+nort2775,Northwest Gbaya,atla1278,Atlantic-Congo,0,1,0,1,0,0,0,1,0,0,0,1
+nort2795,Zimbabwean Ndebele,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+nort2828,North Moluccan Malay,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+nort2836,North Efate,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+nort2839,North Ambrym,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,0,0,1
+nort2845,North Marquesan,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,0,0,1
+nort2847,North Tanna,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+nort2864,Wemale,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+nort2877,Northern Kankanay,aust1307,Austronesian,0,1,1,1,1,0,0,0,0,0,0,1
+nort2885,Northern Subanen,aust1307,Austronesian,0,1,1,1,1,0,1,0,0,0,0,1
+nort2930,Northeast Kiwai,kiwa1251,Kiwaian,0,1,1,1,1,0,0,1,0,1,0,1
+nort2938,Northern Haida,haid1248,Haida,1,1,1,1,1,0,0,1,1,0,1,1
+nort2942,North Slavey,atha1245,Athabaskan-Eyak-Tlingit,0,1,1,1,0,0,0,1,0,0,0,1
+nort2951,Northwest Maidu,maid1262,Maiduan,1,0,1,1,0,0,0,1,0,1,1,1
+nort2952,Northeast Maidu,maid1262,Maiduan,1,1,1,1,0,0,0,0,0,0,1,1
+nort2954,Northern Paiute,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,1,0,0,1
+nort2957,Northern Puebla Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,0,0,1,1,1
+nort2959,Northern Tepehuan,utoa1244,Uto-Aztecan,0,1,1,1,0,0,0,0,0,0,1,1
+nort2961,Northwestern Ojibwa,algi1248,Algic,1,1,1,1,0,0,0,1,1,0,0,1
+nort2972,Northern Emberá,choc1280,Chocoan,0,1,1,1,0,0,0,1,1,0,1,1
+nort2980,North Junín Quechua,quec1387,Quechuan,0,1,1,1,0,0,0,1,0,0,1,1
+nort2994,Northern Roglai,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,1,0,1
+nort3047,North Giziga,afro1255,Afro-Asiatic,0,1,1,0,1,0,0,0,0,0,1,1
+nort3139,Levantine Arabic,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,0,1,1,1
+nort3298,Northern Lisu,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,1,0,1
+nots1237,Notsi,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,0,0,1
+nsen1242,Nsenga,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,1,1,0,1
+nubi1253,Nubi,afro1255,Afro-Asiatic,1,1,1,1,1,0,0,0,1,0,0,1
+nucl1235,Eastern Armenian,indo1319,Indo-European,0,1,1,1,1,0,1,1,0,0,0,1
+nucl1240,Mumuye,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,1,0,0,1
+nucl1301,Turkish,turk1311,Turkic,1,1,1,1,0,0,0,0,0,1,1,1
+nucl1302,Georgian,kart1248,Kartvelian,0,1,1,1,0,0,0,1,1,0,1,1
+nucl1305,Kannada,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,0,1,1
+nucl1310,Burmese,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,1,0,0,1
+nucl1327,Limilngan,limi1242,Limilngan-Wulna,0,0,1,1,1,0,1,1,0,0,0,0
+nucl1347,Wolof,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,0,1,0,1
+nucl1417,Igbo,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,0,1
+nucl1452,Mombum,momb1255,Mombum-Koneraw,0,1,1,1,0,0,0,1,0,0,1,1
+nucl1454,Central-North Yawa,yawa1259,Yawa-Saweru,0,1,1,1,0,0,0,1,0,0,0,1
+nucl1458,Monumbo,monu1249,Bogia,0,1,1,1,0,1,1,1,1,0,0,1
+nucl1460,Madurese,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+nucl1464,Nias Utara,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,0,1
+nucl1483,Nixumwak,aust1307,Austronesian,1,1,1,0,0,1,0,1,0,1,0,1
+nucl1487,Northwest Viti Levu,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,0,1
+nucl1593,Kwomtari,kwom1263,Kwomtari-Nai,0,1,1,0,0,0,0,1,0,0,1,1
+nucl1594,Mairasi,mair1253,Mairasic,1,1,1,0,0,0,0,0,0,1,1,1
+nucl1595,Kwerba,kwer1242,Greater Kwerba,1,1,1,1,0,0,0,1,0,0,0,1
+nucl1622,Marind,anim1240,Anim,0,1,1,1,0,1,0,1,1,1,0,1
+nucl1630,Barai,koia1260,Koiarian,0,1,1,1,0,0,0,1,0,0,0,1
+nucl1632,Sentani,sent1261,Sentanic,0,1,1,1,0,0,0,1,1,0,1,1
+nucl1633,Nimboran,nimb1257,Nimboranic,0,1,1,0,0,0,0,0,1,0,1,1
+nucl1643,Japanese,japo1237,Japonic,1,1,1,1,0,0,0,1,1,1,0,1
+nucl1706,Neo-Mandaic,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,1,0,1,1
+nuer1246,Nuer,nilo1247,Nilotic,0,1,1,1,0,0,0,1,1,0,1,1
+nugu1242,Nugunu (Cameroon),atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+nukn1238,Nukna,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+nuku1260,Nukuoro,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+nung1282,Nung (Myanmar),sino1245,Sino-Tibetan,1,1,1,1,1,0,0,1,0,0,1,1
+nupe1254,Nupe-Nupe-Tako,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,0,0,1
+nusu1239,Nusu,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,0,0,1
+nuuc1236,Nuu-chah-nulth,waka1280,Wakashan,1,0,1,1,0,0,0,1,0,0,1,1
+nuuu1241,Ghaap-Kalahari,tuuu1241,Tuu,1,1,1,0,0,0,0,1,0,1,0,1
+nyah1249,Nyaheun,aust1305,Austroasiatic,0,1,0,0,0,0,0,0,0,0,0,1
+nyah1250,Nyahkur,aust1305,Austroasiatic,1,1,1,0,0,0,0,1,1,0,0,1
+nyak1260,Nyakyusa-Ngonde,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,0,1
+nyal1250,Nyali,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,1,0,1,0,0
+nyal1254,Belep,aust1307,Austronesian,1,0,1,1,0,0,0,1,0,1,1,1
+nyam1285,Nyam,afro1255,Afro-Asiatic,1,1,1,1,1,0,0,1,0,0,0,1
+nyan1301,Nyangumarta,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,1,0
+nyan1307,Nyankole,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,1,1,0,1
+nyat1246,Nyaturu,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+nyaw1247,Nyawaygi,pama1250,Pama-Nyungan,1,0,1,0,0,0,0,1,0,0,0,1
+nyig1240,Nyigina,nyul1248,Nyulnyulan,0,0,1,1,0,0,0,0,1,1,0,1
+nyis1236,Nyishi-Hill Miri,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,1,0,1,1
+nyor1246,Nyoro,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,1,1,0,1
+nyul1247,Nyulnyul,nyul1248,Nyulnyulan,0,1,1,1,1,0,0,1,1,0,0,1
+nyun1247,Nyunga,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+nzad1234,Nzadi,atla1278,Atlantic-Congo,0,1,0,1,0,0,0,1,0,1,0,1
+nzak1246,Nzakambay,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,0,1,1
+nzak1247,Nzakara,atla1278,Atlantic-Congo,1,1,0,0,0,0,0,1,0,0,1,1
+obok1239,Obokuitai,lake1255,Lakes Plain,0,1,1,1,0,0,0,1,0,0,0,1
+obom1235,Obo Manobo,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+occi1239,Occitan,indo1319,Indo-European,0,1,1,1,1,1,1,0,1,1,1,1
+ocea1241,Oceanic,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,0,0,1
+ocot1244,Ocotlán Zapotec,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+ofay1240,Ofayé,nucl1710,Nuclear-Macro-Je,1,1,1,1,0,1,0,1,0,0,1,1
+ogam1239,Ogami,japo1237,Japonic,0,1,1,1,0,0,0,1,0,1,0,1
+okan1243,Okanagan,sali1255,Salishan,1,1,1,1,1,0,0,0,1,0,1,0
+okin1246,Oki-No-Erabu,japo1237,Japonic,0,1,1,1,0,0,0,1,0,1,0,1
+okoe1238,Oko-Eni-Osayen,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,1,0,1
+oksa1245,Oksapmin,nucl1709,Nuclear Trans New Guinea,0,1,1,1,1,0,1,1,0,0,1,1
+okuu1243,Oku,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,0,1,0,1
+olde1238,Old English (ca. 450-1100),indo1319,Indo-European,0,1,1,1,1,1,0,0,1,1,1,1
+oldk1249,Old Khmer,aust1305,Austroasiatic,1,1,1,0,0,0,0,0,0,0,0,1
+oldm1242,Old Mon,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,0,0,0,1
+oldm1243,Old Malay,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+oloo1241,Olo,nucl1708,Nuclear Torricelli,0,1,1,1,0,1,0,1,0,1,0,1
+olut1240,Oluta Popoluca,mixe1284,Mixe-Zoque,1,1,1,1,1,0,0,1,1,1,1,0
+omah1247,Omaha-Ponca,siou1252,Siouan,0,1,1,0,1,0,0,0,0,0,1,0
+omba1241,Ombamba-Congo,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,0,0,1
+omie1241,Ömie,koia1260,Koiarian,0,1,1,1,1,0,0,1,0,1,1,1
+omii1238,Omi,cent2225,Central Sudanic,0,1,0,0,0,0,0,0,0,0,0,0
+onaa1245,Selk'nam,chon1288,Chonan,1,1,1,1,0,1,0,0,1,0,1,0
+onge1236,Önge,jara1244,Jarawa-Onge,0,1,1,0,0,0,0,0,0,1,0,1
+onon1246,Onondaga,iroq1247,Iroquoian,1,0,1,1,1,1,0,1,1,1,0,0
+onto1237,Luangiua,aust1307,Austronesian,1,1,0,0,1,0,1,1,0,1,0,1
+opat1246,Teguima,utoa1244,Uto-Aztecan,0,1,1,1,0,0,0,0,0,0,0,1
+oriy1255,Odia,indo1319,Indo-European,0,1,1,1,1,0,0,0,1,0,1,1
+orma1241,Orma,afro1255,Afro-Asiatic,0,1,1,0,1,1,0,1,0,1,1,1
+oroc1248,Oroch,tung1282,Tungusic,0,1,1,1,0,0,0,1,0,1,1,1
+oroh1237,Oroha,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,0
+orok1265,Orok,tung1282,Tungusic,0,1,1,0,0,0,0,0,0,0,1,1
+orok1266,Oroko,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+orok1267,Orokolo,nucl1580,Eleman,0,1,1,0,0,0,0,1,0,0,1,1
+orok1269,Orokaiva,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+orow1242,Orowe,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,1,0,1
+orya1242,Orya,toro1256,Tor-Orya,0,1,1,1,1,1,0,1,1,0,1,1
+osam1235,Osamayi,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,0,0,1,0,1
+otor1240,Otoro,heib1242,Heibanic,1,1,1,0,0,1,0,1,0,1,1,1
+otta1242,Ottawa,algi1248,Algic,1,1,1,1,0,0,0,1,0,0,1,1
+owaa1237,Owa,aust1307,Austronesian,0,1,1,0,1,0,0,1,0,0,0,1
+paaa1242,Pa'a,afro1255,Afro-Asiatic,0,1,1,1,1,1,1,1,1,0,0,1
+paam1238,Paama,aust1307,Austronesian,1,1,1,0,1,0,0,0,1,0,0,1
+paas1238,Paasaal,atla1278,Atlantic-Congo,0,1,0,0,1,0,0,1,0,0,0,1
+paco1243,Pacoh,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,0,0,0,1
+pagi1243,Pagibete,atla1278,Atlantic-Congo,0,1,1,1,0,1,0,0,0,1,0,1
+pagu1249,Pagu,nort2923,North Halmahera,1,1,1,1,1,1,1,1,0,0,0,1
+pahn1237,Pa-Hng,hmon1336,Hmong-Mien,1,1,0,0,0,0,0,1,0,0,0,1
+pait1244,Paite Chin,sino1245,Sino-Tibetan,0,0,1,1,1,0,0,0,0,1,0,1
+paiw1248,Paiwan,aust1307,Austronesian,0,0,1,1,0,0,0,1,1,0,1,1
+pala1344,Palauan,aust1307,Austronesian,1,1,1,1,0,0,0,0,1,0,0,1
+pali1279,Palikúr,araw1281,Arawakan,0,1,1,1,0,1,0,1,1,1,1,1
+pamb1243,Pambia,atla1278,Atlantic-Congo,1,1,0,0,0,0,0,0,0,0,1,1
+pamo1252,Pamona,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+pamp1243,Pampanga,aust1307,Austronesian,1,0,1,1,1,0,0,0,0,1,0,1
+pana1305,Panamint,utoa1244,Uto-Aztecan,1,1,0,0,1,0,0,0,0,0,0,1
+pana1307,Panará,nucl1710,Nuclear-Macro-Je,1,1,1,0,0,0,0,1,0,1,0,1
+pang1287,Pangwa,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,1,1,0,1
+pang1290,Pangasinan,aust1307,Austronesian,0,1,1,1,1,0,0,0,0,0,0,1
+pang1291,Pangutaran Sama,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+panj1256,Eastern Panjabi,indo1319,Indo-European,1,1,1,1,0,1,0,1,1,1,1,1
+pano1254,Panoan Katukína,pano1259,Pano-Tacanan,1,0,1,0,0,0,0,0,0,0,0,1
+pano1255,Panobo,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,1,1,0,1,1
+pany1241,Panytyima,pama1250,Pama-Nyungan,1,0,1,1,0,0,0,1,0,1,0,1
+papa1238,Papantla Totonac,toto1251,Totonacan,0,1,1,1,0,0,0,0,1,0,1,1
+papa1265,Papapana,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+papi1254,Papitalai,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+papu1250,Papuan Malay,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,1,0,1
+para1301,South Wa,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,0,0,0,1
+para1302,Jejara Naga,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,1,0,0,1
+para1311,Paraguayan Guaraní,tupi1275,Tupian,1,0,0,0,0,0,0,0,0,0,0,1
+para1316,Paraujano,araw1281,Arawakan,1,1,0,0,0,0,0,1,0,0,0,1
+pare1266,Gorum-Parenga,aust1305,Austroasiatic,0,1,1,1,0,0,0,0,0,0,1,1
+pare1272,Paresi,araw1281,Arawakan,1,1,1,1,0,1,0,1,1,1,0,1
+pate1247,Patep,aust1307,Austronesian,0,1,1,0,0,0,1,0,0,0,0,1
+patp1243,Patpatar,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,0,0,1
+patt1248,Pattani,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,1,1,1,1
+paul1238,Paulohi,aust1307,Austronesian,1,1,1,0,0,0,1,1,1,0,1,1
+paun1241,Paunaka,araw1281,Arawakan,1,1,1,0,0,0,0,1,1,0,1,1
+pawn1254,Pawnee,cadd1255,Caddoan,1,1,1,1,0,0,1,1,0,0,0,1
+payn1244,Manat,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,1,1,0,1,1
+pech1241,Pech,chib1249,Chibchan,1,1,1,1,0,0,1,1,0,0,1,1
+peer1241,Peere,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,1,1
+pela1242,Pela,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,1,0,0,1
+pemo1248,Pemon,cari1283,Cariban,0,1,1,1,0,0,0,1,0,1,1,1
+pend1242,Pendau,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+peng1244,Pengo,drav1251,Dravidian,1,1,1,0,0,1,0,0,0,0,1,1
+penr1237,Māngarongaro,aust1307,Austronesian,1,0,0,0,1,0,1,1,0,1,0,1
+peri1253,Peripheral Mongolian,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,0,0,1
+phai1238,Prai,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,0,0,0,0
+phak1238,Phake,taik1256,Tai-Kadai,1,1,0,0,1,0,0,1,1,0,0,1
+phoe1239,Phoenician,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,0,0,1,1
+phom1236,Phom Naga,sino1245,Sino-Tibetan,0,1,1,1,1,1,0,1,0,0,0,1
+phon1246,Phong-Kniang,aust1305,Austroasiatic,0,0,1,0,0,0,0,1,0,0,0,1
+piap1246,Piapoco,araw1281,Arawakan,1,0,0,0,0,0,0,0,0,0,0,0
+pich1237,Pichis Ashéninka,araw1281,Arawakan,0,0,1,1,0,1,0,0,0,0,1,0
+piji1239,Pijin,indo1319,Indo-European,1,1,1,0,1,0,0,0,0,0,0,1
+pila1245,Pilagá,guai1249,Guaicuruan,0,0,1,1,0,1,0,0,0,0,1,0
+pile1238,Vaeakau-Taumako,aust1307,Austronesian,1,1,1,0,1,0,1,1,1,1,0,1
+pima1248,Pima Bajo,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,1,1,0,0,1
+pina1252,Pinai-Hagahai,piaw1238,Piawi,0,1,1,1,0,0,0,0,0,0,1,1
+ping1243,Pingelapese,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+pint1250,Pintupi-Luritja,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,1,0,0,1
+pipi1250,Pipil,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,1,1,1,1,1
+pite1240,Pite Saami,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+pitt1247,Pitta Pitta,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,0,0,0,0
+plai1258,Plains Cree,algi1248,Algic,1,1,1,1,0,0,0,1,0,0,1,0
+plat1254,Plateau Malagasy,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,1,1,1
+plau1238,Plautdietsch,indo1319,Indo-European,0,1,1,0,1,1,1,0,0,1,1,1
+pnar1238,Pnar,aust1305,Austroasiatic,1,1,1,0,1,1,1,1,1,0,0,1
+pohn1238,Pohnpeian,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+poko1263,Pökoot,nilo1247,Nilotic,1,1,1,1,1,0,0,1,1,1,1,1
+poli1260,Polish,indo1319,Indo-European,0,1,1,1,0,1,0,1,0,1,1,1
+poly1242,Polynesian,aust1307,Austronesian,0,1,0,0,1,0,1,1,0,0,0,1
+popt1235,Popti',maya1287,Mayan,0,1,1,1,0,1,1,0,0,0,1,1
+port1283,Portuguese,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,1,1,1
+port1285,Port Sandwich,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,0,1
+pott1240,Pottangi Ollar Gadaba,drav1251,Dravidian,0,1,1,1,0,1,0,1,0,0,1,0
+poya1241,Poyanáwa,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,0,0,0,0,1
+pras1239,Prasun,indo1319,Indo-European,0,1,1,1,0,0,1,0,0,0,1,1
+psik1239,Psikye,afro1255,Afro-Asiatic,1,1,1,1,0,0,0,0,0,0,0,1
+puka1242,Pukapuka,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,1,0,1
+pula1262,Pular,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,0,1,1,1
+pula1263,Pulaar,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,1,1,1
+pulu1242,Puluwatese,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+puma1239,Puma,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,1,1
+puni1241,Punic,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,0,0,1,1
+puoc1238,Ksingmul,aust1305,Austroasiatic,1,1,0,0,0,0,0,0,0,0,0,1
+pure1242,Purepecha,tara1323,Tarascan,1,1,1,1,1,0,0,1,1,0,1,0
+puri1258,Purik-Sham-Nubra,sino1245,Sino-Tibetan,0,1,1,1,1,0,1,0,0,1,1,1
+puyu1239,Puyuma,aust1307,Austronesian,1,0,1,1,1,0,1,0,0,0,1,1
+qanj1241,Q'anjob'al,maya1287,Mayan,1,1,1,0,0,1,0,0,0,0,1,1
+qaqe1238,Qaqet,bain1263,Baining,0,1,0,0,0,1,0,1,1,1,0,1
+qaua1234,Central Gelao-Qau,taik1256,Tai-Kadai,0,0,0,0,0,0,0,1,1,0,0,1
+qawa1238,Qawasqar,kawe1237,Kawesqar,0,1,1,1,0,0,0,1,1,0,0,1
+qima1242,Qimant,afro1255,Afro-Asiatic,1,1,1,1,0,1,0,1,0,1,1,1
+quap1242,Quapaw,siou1252,Siouan,1,1,1,1,1,0,0,0,1,0,1,1
+quer1236,Querétaro Otomi,otom1299,Otomanguean,1,1,1,1,1,0,0,1,0,0,1,0
+quey1238,Queyu,sino1245,Sino-Tibetan,0,0,0,0,0,0,0,0,0,0,0,1
+quil1240,Quileute,chim1311,Chimakuan,1,1,1,1,1,1,0,1,0,0,1,1
+quio1240,Quiotepec Chinantec,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+rabh1238,Rabha,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,0,1
+rade1240,Rade,aust1307,Austronesian,0,1,0,0,0,0,0,0,0,0,0,1
+raji1240,Raji,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,1,1,1
+rama1270,Rama,chib1249,Chibchan,0,1,1,0,1,1,0,1,0,0,0,1
+ramo1244,Ramoaaina,aust1307,Austronesian,0,1,0,0,0,0,0,1,0,0,0,1
+rapa1244,Rapanui,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,0,0,1
+rapa1245,Mangaia-Old Rapa,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,1,0,1
+rapo1238,Rapoisi,nort2933,North Bougainville,1,1,1,0,1,1,0,0,0,1,1,1
+raro1241,Southern Cook Island Maori,aust1307,Austronesian,0,1,0,0,1,0,1,0,1,0,0,1
+rata1244,Ratahan,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+raut1239,Raute,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,0,0,1,1
+rawa1267,Rawa,nucl1709,Nuclear Trans New Guinea,0,1,1,1,1,0,0,0,0,0,1,0
+reja1241,Rejang Kayan,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,0
+remb1250,Rembong-Wangka,aust1307,Austronesian,1,1,0,0,0,0,0,1,0,0,1,1
+remo1247,Hatang Kayi,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+rend1243,Rendille,afro1255,Afro-Asiatic,0,0,1,0,0,1,0,1,0,0,0,1
+reng1252,Rengao,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,1,0,0,1
+renn1242,Rennell-Bellona,aust1307,Austronesian,1,1,1,0,1,0,1,1,1,0,0,1
+rere1240,Rerep,aust1307,Austronesian,0,1,0,0,1,0,1,1,0,0,0,1
+resi1247,Resígaro,araw1281,Arawakan,0,1,1,0,0,1,0,1,1,1,0,0
+reye1240,Reyesano,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,0,0,0,1,1
+rian1263,Riantana,kolo1268,Kolopom,0,1,0,0,0,1,0,1,0,0,0,1
+rikb1245,Rikbaktsa,nucl1710,Nuclear-Macro-Je,0,1,1,1,0,1,0,1,0,0,1,1
+rita1239,Ritharrngu,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,1,1,1,1,1
+roma1326,Romansh,indo1319,Indo-European,0,1,1,1,1,1,1,0,1,1,1,1
+romb1245,Romblomanon,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+rong1264,Rongpo,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,1,1,1
+rong1266,Rongmei Naga,sino1245,Sino-Tibetan,0,0,1,1,1,0,0,1,0,0,0,1
+ronn1241,Ron,afro1255,Afro-Asiatic,1,1,1,1,1,1,0,1,1,0,1,1
+roto1249,Rotokas,nort2933,North Bougainville,1,1,1,0,1,1,0,1,1,1,1,1
+rotu1241,Rotuman,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,1,1,1
+rovi1238,Roviana,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,0,1
+ruch1235,Ruching Palaung,aust1305,Austroasiatic,1,1,0,1,0,0,0,1,1,0,0,1
+ruka1240,Rukai,aust1307,Austronesian,1,0,1,1,0,0,0,1,0,0,1,1
+ruma1248,Rumai Palaung,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,0,0,0,1
+rumu1243,Rumu,tura1263,Turama-Kikori,0,1,1,1,0,0,0,0,0,0,0,0
+rund1243,Rundum,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+rung1258,Runga,maba1274,Maban,0,1,1,1,1,0,0,1,0,1,0,1
+rung1259,Rungus,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+russ1263,Russian,indo1319,Indo-European,0,1,1,1,0,1,0,1,1,1,1,1
+russ1264,Russia Buriat,mong1349,Mongolic-Khitan,0,1,1,1,0,0,0,1,0,0,1,1
+rutu1240,Rutul,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,0,0,0,1
+saaa1240,Sa'a,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+saaa1241,Sa,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+saam1283,Saamia,atla1278,Atlantic-Congo,1,0,1,1,0,0,0,1,0,0,0,1
+saar1237,Saaroa,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+saba1263,Sabah Malay,aust1307,Austronesian,1,1,0,0,1,0,0,1,0,0,0,1
+saba1267,Sabah Bisaya,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+saba1268,Sabanê,namb1299,Nambiquaran,1,1,1,1,0,0,0,0,0,0,0,1
+sabu1255,Hawu,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,0,1
+safw1238,Safwa,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,0,0,0,0
+saga1262,Sagalla,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+sais1237,Saisiyat,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,1,0,1
+saka1289,Wanohe,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,0,0,1
+saka1291,West Malagasy Sakalava,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,1,0,1
+saki1247,Sakizaya,aust1307,Austronesian,0,0,1,0,1,0,0,1,1,0,0,1
+saki1248,Sakirabiá,tupi1275,Tupian,1,0,1,0,0,0,0,1,0,0,1,1
+salt1242,Salt-Yui,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,1,0,1,0
+samb1305,Samba Leko,atla1278,Atlantic-Congo,1,1,0,0,1,0,0,0,1,0,1,1
+samb1311,Sama Mum,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,0,1,0,1,1
+samo1303,Samo,east2433,East Strickland,0,1,1,1,0,0,0,1,0,0,0,1
+samo1305,Samoan,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+sana1295,Sanaani Arabic,afro1255,Afro-Asiatic,0,1,0,1,1,1,0,0,0,1,1,1
+sana1297,San Andres Creole English,indo1319,Indo-European,1,1,0,0,1,0,0,0,1,1,0,1
+sanb1241,San Baltazar Loxicha Zapotec,otom1299,Otomanguean,1,0,1,1,0,0,0,1,0,0,1,1
+sanb1242,San Blas Kuna,chib1249,Chibchan,1,1,1,1,1,0,0,1,1,0,1,1
+sand1278,San Dionisio del Mar Huave,huav1256,Huavean,1,1,1,1,1,1,0,1,1,0,1,1
+sang1321,Sangtam Naga,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,0,0,0,1
+sang1330,Sangu (Tanzania),atla1278,Atlantic-Congo,0,1,1,1,0,1,0,0,0,1,0,1
+sang1331,Sanga (Democratic Republic of Congo),atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+sani1269,Sani,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,0,0,1
+sanj1284,Western Tlacolula Valley Zapotec,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+sanm1289,San Martín Quechua,quec1387,Quechuan,0,0,0,1,0,0,0,1,0,0,1,1
+sanm1295,San Miguel El Grande Mixtec,otom1299,Otomanguean,1,1,1,1,0,0,1,1,1,0,1,1
+sanm1301,San Marcos Tlalcoyalco Popoloca,otom1299,Otomanguean,0,1,1,1,0,1,0,0,0,0,0,1
+sant1410,Santali,aust1305,Austroasiatic,0,1,1,1,0,0,0,1,0,1,1,1
+sant1436,Santa María Zacatepec Mixtec,otom1299,Otomanguean,1,1,1,1,1,1,0,0,0,0,1,1
+sant1451,Santa María Quiegolani Zapotec,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+sanu1240,Sanumá,yano1268,Yanomamic,1,1,1,1,1,1,0,1,1,1,0,1
+sapo1253,Saposa,aust1307,Austronesian,0,1,1,1,1,0,1,1,0,0,1,1
+sapu1248,Sapuan,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,1,0,0,1
+sara1321,Sara Kaba Náà,cent2225,Central Sudanic,1,1,0,0,0,0,0,0,1,0,0,1
+sara1327,Sarangani Manobo,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+sara1331,Saraveca,araw1281,Arawakan,0,0,0,0,0,0,0,0,0,0,1,0
+sara1340,Saramaccan,indo1319,Indo-European,1,1,0,1,1,0,0,1,0,0,0,1
+sars1236,Sarsi,atha1245,Athabaskan-Eyak-Tlingit,1,1,1,1,0,0,0,1,0,1,0,1
+sasa1249,Sasak,aust1307,Austronesian,1,1,0,0,0,0,0,1,1,0,1,1
+sata1237,Satawalese,aust1307,Austronesian,0,1,1,1,1,0,0,0,0,0,0,0
+sauk1252,Ma Manda,nucl1709,Nuclear Trans New Guinea,0,1,0,1,0,0,0,1,1,1,1,1
+saur1249,Sauria Paharia,drav1251,Dravidian,0,1,1,1,0,1,0,1,0,1,1,1
+saya1246,Saya,afro1255,Afro-Asiatic,0,1,1,1,1,0,1,0,0,0,0,0
+seco1242,Second Mesa,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,1,1,1,1
+seda1262,Sedang,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,0,0,0,1
+seim1238,Seimat,aust1307,Austronesian,1,1,1,1,0,1,0,0,0,0,0,1
+seke1241,Seke (Vanuatu),aust1307,Austronesian,1,1,1,1,1,0,1,0,0,1,0,1
+sekp1241,Sekpele,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,0,1,1,0,1
+sela1259,Selaru,aust1307,Austronesian,0,1,1,0,1,0,1,1,1,1,0,1
+sela1260,Selayar,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,0,1,1
+sele1249,Selee,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,1,1,0,1
+sele1250,Selepet,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,1,1,1
+sema1265,Semaq Beri,aust1305,Austroasiatic,1,1,1,1,0,0,0,1,0,0,0,1
+sema1266,Semai,aust1305,Austroasiatic,1,1,1,0,0,0,0,1,0,0,0,1
+seme1247,Semelai,aust1305,Austroasiatic,1,1,1,1,0,0,0,1,1,0,0,1
+sene1264,Seneca,iroq1247,Iroquoian,1,0,1,1,0,1,0,1,1,0,0,1
+seng1281,Sengseng,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+serr1255,Serrano,utoa1244,Uto-Aztecan,0,1,1,0,0,0,0,1,1,1,0,1
+seve1240,Severn Ojibwa,algi1248,Algic,1,1,1,1,0,0,0,1,0,0,1,0
+sgaw1245,S'gaw Karen,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,1,0,0,1
+sham1280,Shambala,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+shan1283,Shanenawa,pano1259,Pano-Tacanan,1,0,1,1,0,0,0,1,0,0,0,1
+shas1239,Shasta,shas1238,Shastan,0,1,1,1,0,0,0,0,0,0,1,1
+shaw1249,Shawnee,algi1248,Algic,1,1,1,1,1,0,0,1,0,1,1,1
+shee1238,She,hmon1336,Hmong-Mien,1,1,0,0,0,0,0,1,0,0,0,1
+shek1245,Sheko,dizo1235,Dizoid,0,0,1,1,1,1,0,1,0,1,1,1
+sher1257,Sherdukpen,sino1245,Sino-Tibetan,0,0,0,1,0,0,0,0,0,0,0,1
+sher1258,Sherbro,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,0,0,1
+shil1265,Shilluk,nilo1247,Nilotic,0,1,1,1,0,0,0,1,0,1,1,1
+ship1254,Shipibo-Conibo,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,1,0,0,0,1
+shix1238,Shixing,sino1245,Sino-Tibetan,1,0,1,1,1,0,1,1,0,1,0,1
+shol1240,Sholaga,drav1251,Dravidian,0,1,1,1,0,1,0,1,0,0,1,1
+shon1251,Shona,atla1278,Atlantic-Congo,1,0,1,1,0,1,0,1,1,1,0,1
+shor1247,Mrassu Shor-Tutal,turk1311,Turkic,0,1,1,1,0,0,0,0,0,1,1,1
+shos1248,Shoshoni,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,0,1,1,0,1
+shua1257,Shuar,jiva1245,Chicham,0,1,1,1,0,0,0,1,0,0,1,1
+shwe1236,Shwe Palaung,aust1305,Austroasiatic,0,1,0,0,0,0,0,1,1,0,0,1
+siar1238,Siar-Lak,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,0,1
+siaw1243,Siawi,amto1249,Amto-Musan,0,1,1,1,0,0,0,1,0,0,1,1
+sibe1251,Siberian Evenki,tung1282,Tungusic,0,1,1,1,0,0,0,0,0,1,1,1
+sich1238,Sichuan Yi,sino1245,Sino-Tibetan,0,1,1,1,1,1,1,1,0,0,0,1
+sici1248,Sicilian,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,1,1,1
+sici1249,Sìcìté Sénoufo,atla1278,Atlantic-Congo,1,1,1,1,1,0,1,0,0,1,0,1
+sida1246,Sidamo,afro1255,Afro-Asiatic,0,0,1,1,0,0,0,1,1,1,1,1
+siee1239,Sie,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,0,0,1
+sier1248,Sierra Negra Nahuatl,utoa1244,Uto-Aztecan,0,1,1,1,1,0,0,0,0,1,1,1
+sier1250,Sierra de Juárez Zapotec,otom1299,Otomanguean,0,1,1,1,0,0,0,1,0,0,1,1
+sika1261,Sikaiana,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+siks1238,Siksika,algi1248,Algic,1,0,1,1,0,0,0,1,0,0,1,1
+siku1242,Sikule,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+sile1255,Sirva,nucl1709,Nuclear Trans New Guinea,0,1,1,0,1,0,0,0,0,0,1,1
+simb1256,Simbo,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+sina1266,Sinaugoro,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,0,0,1
+sing1264,Northern Jinghpaw,sino1245,Sino-Tibetan,1,1,1,0,1,0,0,1,1,1,0,1
+sini1242,Sininkere,mand1469,Mande,0,1,1,1,1,0,0,0,0,0,0,1
+sion1247,Siona-Tetete,tuca1253,Tucanoan,0,0,0,0,0,1,0,0,0,0,1,1
+sioo1240,Sio,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+sira1267,Sirayaic,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+siri1273,Sirionó,tupi1275,Tupian,1,1,1,1,0,0,0,0,1,0,0,1
+siri1274,Siriano,tuca1253,Tucanoan,1,1,1,1,0,1,0,1,0,1,1,1
+siro1249,Siroi,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,0,0,1,1,0
+sirz1237,Amuzgi-Shiri,nakh1245,Nakh-Daghestanian,0,1,1,1,0,1,0,1,1,1,0,1
+sisi1250,Sisiqa,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,1,0
+situ1238,Situ,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,1,1,1
+siwa1245,Siwai,sout2948,South Bougainville,0,1,1,1,1,1,0,0,1,1,1,1
+siwi1239,Siwi,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,1,0,1,1,1
+siwu1238,Siwu,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+siyi1240,Sizang Chin,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,0,0,0,1
+skol1241,Skolt Saami,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+slov1268,Slovenian,indo1319,Indo-European,0,1,1,1,0,1,0,0,1,1,1,1
+sobe1238,Sobei,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+soch1239,Sochiapam Chinantec,otom1299,Otomanguean,1,1,1,0,0,0,0,1,0,0,0,1
+soga1242,Soga,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,0,0,1,0,1
+soli1239,Soli,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+soma1255,Somali,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,0,1,1,1
+soni1259,Soninke,mand1469,Mande,0,1,1,1,1,0,0,0,0,0,0,1
+sons1242,Sonsorol,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+sooo1254,Sô,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,0,0,0,1
+sooo1256,Soo,kuli1252,Kuliak,1,1,1,1,0,0,0,1,0,1,1,1
+sora1254,Sora,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,1,0,1,1
+sout1528,Serbian-Croatian-Bosnian,indo1319,Indo-European,0,1,1,1,0,1,0,1,1,1,1,1
+sout1549,Southeastern Kolami,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,1,1,0
+sout2649,Southern Pashto,indo1319,Indo-European,0,1,1,1,0,1,1,1,1,1,1,1
+sout2674,South Saami,ural1272,Uralic,0,1,0,0,1,0,0,1,1,0,1,1
+sout2715,Southern Ghale,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,0,1,0,0,1
+sout2728,Southern Qiang,sino1245,Sino-Tibetan,1,1,1,1,1,0,1,1,1,0,1,1
+sout2729,Southern Pumi,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+sout2730,Southern Bai,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,0,0,0,1
+sout2741,Southern Dong,taik1256,Tai-Kadai,1,1,0,0,1,0,0,1,0,0,0,1
+sout2782,South Fali,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,0,1
+sout2797,Southern Toussian,atla1278,Atlantic-Congo,1,1,0,1,0,1,0,1,1,1,0,1
+sout2807,Southern Sotho,atla1278,Atlantic-Congo,1,0,1,1,0,0,0,1,0,1,0,1
+sout2826,Southern Grebo,krua1234,Kru,0,1,1,1,0,0,0,0,0,0,0,1
+sout2856,Nafsan,aust1307,Austronesian,1,1,1,0,1,0,0,0,1,1,0,1
+sout2857,Nahavaq,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+sout2859,Southeast Ambrym,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+sout2869,Southwest Tanna,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,0,0,1
+sout2895,South Nuaulu,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,1,1
+sout2896,Eastern Atadei,aust1307,Austronesian,1,1,0,0,0,0,0,0,1,0,1,1
+sout2912,Coastal-Virac Bikol,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,0,0,1
+sout2918,Southern Sama,aust1307,Austronesian,1,1,0,0,0,0,0,1,0,0,0,1
+sout2949,Southern Kiwai,kiwa1251,Kiwaian,0,1,1,1,0,0,0,1,0,0,1,1
+sout2954,Southern Amami-Oshima,japo1237,Japonic,1,1,1,1,0,0,0,1,0,1,0,1
+sout2956,Southern Haida,haid1248,Haida,1,1,1,1,1,0,0,0,1,0,0,1
+sout2959,South Slavey,atha1245,Athabaskan-Eyak-Tlingit,0,1,1,1,0,0,0,1,0,0,0,1
+sout2976,Southeastern Tepehuan,utoa1244,Uto-Aztecan,1,1,1,1,0,0,1,0,1,0,1,1
+sout2985,Southern Sierra Miwok,miwo1274,Miwok-Costanoan,0,1,1,1,0,0,0,1,1,0,1,0
+sout2989,Enxet Sur,leng1261,Lengua-Mascoy,1,1,1,1,0,1,0,1,0,0,0,1
+sout2994,Southern Nambikuára,namb1299,Nambiquaran,0,0,1,1,1,0,0,1,0,0,1,1
+sout2996,Southern Aymara,ayma1253,Aymaran,0,0,1,1,0,0,1,0,1,0,1,1
+sout3236,Southern Gumuz,gumu1250,Gumuz,1,1,1,1,0,1,0,1,1,0,0,0
+sout3262,Southern Selkup,ural1272,Uralic,0,1,0,1,0,0,0,1,0,1,1,1
+sril1245,Sri Lanka Malay,aust1307,Austronesian,1,1,1,0,0,0,1,1,0,0,0,1
+stan1289,Catalan,indo1319,Indo-European,0,1,1,1,1,1,1,1,1,1,1,1
+stan1290,French,indo1319,Indo-European,0,1,1,1,1,1,1,0,1,0,1,1
+stan1293,English,indo1319,Indo-European,0,1,1,0,1,0,1,1,1,0,1,1
+stan1306,Standard Malay,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+stan1318,Standard Arabic,afro1255,Afro-Asiatic,1,1,1,0,1,1,1,1,0,1,1,1
+suab1238,Suabo,sout3418,South Bird's Head,0,1,1,1,0,1,0,1,1,0,1,1
+suba1238,Suba,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+suda1237,South Sudanese Creole Arabic,afro1255,Afro-Asiatic,1,1,1,1,0,0,0,1,1,0,0,1
+sude1239,Sudest,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+suen1241,Suena,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,0
+suku1259,Suku,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,1,0,0,1
+suku1261,Sukuma,atla1278,Atlantic-Congo,0,0,1,1,1,1,0,0,0,1,0,1
+suku1272,Sukur,afro1255,Afro-Asiatic,1,1,1,0,1,0,0,1,1,1,0,1
+sumi1235,Sumi Naga,sino1245,Sino-Tibetan,1,1,1,1,1,0,0,1,0,1,0,1
+sund1252,Sundanese,aust1307,Austronesian,1,1,0,1,0,0,0,1,0,0,0,1
+sunw1242,Sunwar,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,1,1,1,1
+supy1237,Supyire Senoufo,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,1,1,0,1
+surg1248,Surgut Khanty,ural1272,Uralic,0,1,1,1,0,0,0,1,0,1,1,1
+surs1246,Sursurunga,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,0
+suru1261,Suruí Do Pará,tupi1275,Tupian,1,1,1,0,0,0,0,1,0,0,0,0
+suru1262,Suruí,tupi1275,Tupian,0,0,0,0,0,0,0,0,0,0,0,1
+susu1250,Susu,mand1469,Mande,0,1,1,1,1,0,1,0,1,0,0,1
+swah1253,Swahili,atla1278,Atlantic-Congo,1,1,1,1,0,1,0,1,0,1,0,1
+swed1254,Swedish,indo1319,Indo-European,0,1,1,0,1,1,1,0,1,0,0,1
+taba1263,Tabaru,nort2923,North Halmahera,1,1,1,0,1,1,0,0,1,0,0,1
+tafi1243,Tafi,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,0,0,1,0,1
+taga1270,Tagalog,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,0,1
+taga1272,Tagabawa,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+tagb1258,Tagbanwa,aust1307,Austronesian,0,0,0,1,1,0,0,0,0,1,0,1
+tagi1241,Tagin,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,0,0,0,1
+tago1246,Tagoi,rash1249,Rashad,0,0,0,0,0,1,0,1,0,1,0,1
+tagw1240,Tagwana Senoufo,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,1,0,0,0,1
+taha1241,Tahaggart Tamahaq,afro1255,Afro-Asiatic,1,1,1,0,0,1,0,0,0,1,1,1
+tahi1242,Tahitian,aust1307,Austronesian,1,1,0,0,1,0,1,1,0,1,0,1
+taib1242,Taibei Hokkien,sino1245,Sino-Tibetan,1,1,1,0,0,1,0,1,1,1,0,1
+tain1253,Tainae,anga1289,Angan,0,1,1,1,0,1,0,1,0,0,1,0
+taji1246,Tajio,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,0,1
+taki1248,Takia,aust1307,Austronesian,0,1,1,1,0,0,0,1,1,0,0,1
+taku1257,Takuu,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,0,0,1
+tali1259,Talise,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+tama1331,Tama (Chad),tama1329,Tamaic,0,1,1,1,1,0,0,0,0,1,0,1
+tama1365,Tamasheq,afro1255,Afro-Asiatic,1,1,1,1,0,1,0,1,0,1,1,1
+tamb1254,Tambunan Dusun,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+tami1289,Tamil,drav1251,Dravidian,0,1,1,0,0,1,0,0,1,0,1,1
+tami1290,Tami,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+tane1237,Tanema,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+tang1334,Tangut,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,1,0,0,0,1
+tang1336,East-Central Tangkhul Naga,sino1245,Sino-Tibetan,1,1,1,1,1,0,0,1,0,1,0,1
+tang1347,Movono,aust1307,Austronesian,0,1,1,0,0,0,1,0,1,0,0,1
+tang1348,Tangga,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,0,0
+tang1373,Tangwang,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,0,0,0,0,1
+tang1377,Tangam,sino1245,Sino-Tibetan,1,1,1,1,1,0,1,1,1,0,0,1
+tani1257,Tanimuca-Retuarã,tuca1253,Tucanoan,0,0,0,0,0,1,0,1,0,0,0,1
+tanz1241,Tanzanian Ngoni,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,1,0,1,0,1
+tara1313,Tarao,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,1,1,0,1
+tara1319,Tarama-Minna,japo1237,Japonic,1,0,1,0,0,0,0,1,1,0,0,1
+tari1256,Tariana,araw1281,Arawakan,1,1,1,1,1,1,0,1,0,1,0,1
+tari1263,Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber,afro1255,Afro-Asiatic,0,1,1,1,0,1,1,0,0,0,1,1
+taro1264,Seediq,aust1307,Austronesian,0,1,1,1,0,0,0,0,1,0,1,1
+tata1255,Tatar,turk1311,Turkic,0,1,1,0,0,0,0,0,0,0,1,1
+tata1257,Tatana,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,1,0,1
+tata1258,Tataltepec Chatino,otom1299,Otomanguean,1,1,1,1,0,0,0,0,0,0,1,1
+taul1251,Taulil,taul1250,Taulil-Butam,0,1,0,1,0,1,0,0,0,0,0,0
+taus1251,Tausug,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,1,0,1
+tauy1241,Tauya,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+tawa1275,Tawala,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,0,1,1
+tawa1286,Tawallammat Tamajaq,afro1255,Afro-Asiatic,1,1,1,1,0,1,0,1,0,0,1,1
+taya1257,Tayart Tamajeq,afro1255,Afro-Asiatic,1,1,1,1,1,1,0,1,1,0,1,1
+tbol1240,Tboli,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,1,0,1
+tean1237,Teanu,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+teda1241,Tedaga,saha1256,Saharan,0,1,1,1,0,0,0,0,0,0,1,1
+tedi1235,Tedim Chin,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,1,0,0,1,1
+tega1236,Tegali,rash1249,Rashad,0,1,0,0,0,0,0,0,0,0,0,1
+tehu1242,Tehuelche,chon1288,Chonan,0,1,1,0,0,1,0,0,1,1,0,1
+teiw1235,Teiwa,timo1261,Timor-Alor-Pantar,1,0,1,0,0,0,0,0,0,1,0,0
+teke1275,Latege,atla1278,Atlantic-Congo,0,1,1,1,0,1,0,1,0,1,0,1
+tekt1235,Tektiteko,maya1287,Mayan,0,1,1,1,1,0,0,1,0,0,1,1
+tele1256,Telefol,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,1,0,1,0,1,1,1
+telu1262,Telugu,drav1251,Dravidian,0,1,1,1,0,1,0,1,0,0,1,1
+tema1239,Temascaltepec Nahuatl,utoa1244,Uto-Aztecan,0,1,1,1,1,0,0,0,0,0,1,0
+temb1272,Motembo-Kunda,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,0,0,1,0,1
+temi1246,Temiar,aust1305,Austroasiatic,1,1,1,1,0,0,0,1,0,1,0,1
+temo1245,Temoaya Otomi,otom1299,Otomanguean,1,1,1,1,1,0,0,0,0,0,1,1
+temp1235,Tempasuk Dusun,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+tene1248,Tengou-Togo Dogon,dogo1299,Dogon,0,1,1,1,1,0,0,1,1,0,1,1
+teng1272,Tengger,aust1307,Austronesian,0,1,1,0,1,0,0,1,0,0,1,1
+tenn1246,Tennet,surm1244,Surmic,0,1,1,1,0,0,0,1,0,1,1,1
+teop1238,Teop,aust1307,Austronesian,0,1,1,0,1,0,1,1,0,0,0,1
+tepe1278,Tepecano,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,0,0,0,0
+tera1251,Tera,afro1255,Afro-Asiatic,0,1,1,0,1,0,1,0,1,0,1,1
+tere1278,Terei,sout2948,South Bougainville,0,1,0,0,0,1,0,0,0,0,1,1
+tere1281,Terena,araw1281,Arawakan,0,1,1,0,0,1,0,1,1,0,1,1
+teri1250,Teribe,chib1249,Chibchan,0,1,1,1,0,0,1,1,0,0,0,1
+term1237,Termanu,aust1307,Austronesian,0,1,1,0,1,0,0,1,1,1,1,0
+tern1247,Ternate,nort2923,North Halmahera,1,1,1,1,0,1,0,1,0,0,0,1
+tete1251,Tetelcingo Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,0,0,1,1,1
+tetu1245,Tetum,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+tetu1246,Tetun Dili,aust1307,Austronesian,1,1,1,0,0,0,1,1,0,1,0,1
+teun1241,Te'un,aust1307,Austronesian,1,0,1,0,0,0,0,1,0,0,0,1
+tezo1238,Tezoatlán Mixtec,otom1299,Otomanguean,0,1,1,1,1,1,0,1,0,0,1,1
+thad1238,Thado Chin,sino1245,Sino-Tibetan,1,1,1,1,1,0,1,1,0,1,0,1
+thai1261,Thai,taik1256,Tai-Kadai,1,1,0,0,0,0,0,1,0,0,0,1
+thak1245,Thakali,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,1,0,0,1
+than1259,Thangmi,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,0,1,0,1,1
+thao1240,Thao,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+thar1283,Tharaka,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,1,0,1,0,1
+thay1249,Thayore,pama1250,Pama-Nyungan,0,1,1,1,0,0,0,1,0,0,1,1
+thir1234,Third Mesa,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,1,1,1,1
+thul1246,Thulung,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,0,1,0,1,1
+thur1254,Thurawal,pama1250,Pama-Nyungan,1,0,1,0,0,0,0,1,0,1,1,1
+tibe1272,Tibetan,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,1,0,1
+tibe1274,Tibea,atla1278,Atlantic-Congo,0,0,0,0,0,0,0,0,0,1,0,1
+ticu1245,Ticuna,ticu1244,Ticuna-Yuri,0,1,1,1,1,1,0,0,0,0,0,1
+tido1248,Tidore,nort2923,North Halmahera,1,1,1,0,0,0,0,1,1,0,0,1
+tief1242,Tiefo-Daramandugu,atla1278,Atlantic-Congo,0,1,1,1,1,0,1,0,0,0,0,1
+tief1244,Tiefo-Nyafogo-Numudara,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,1,0,0,1
+tien1242,Tiene,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+tiga1245,Tigak,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+tigo1236,Tigon Mbembe,atla1278,Atlantic-Congo,1,1,1,1,1,0,0,1,1,1,0,1
+tika1246,Tikar,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,0,1,1,1
+tiko1237,Tikopia,aust1307,Austronesian,0,1,1,1,1,0,1,1,0,1,0,1
+tilu1238,Tilung,sino1245,Sino-Tibetan,0,0,1,0,0,1,0,0,0,0,0,1
+tima1241,Tima,katl1246,Katla-Tima,1,0,0,1,0,0,0,0,0,1,1,0
+timn1235,Timne,atla1278,Atlantic-Congo,0,1,1,1,1,0,1,0,0,1,0,1
+timu1262,Timugon Murut,aust1307,Austronesian,1,0,1,1,1,0,0,0,0,0,0,1
+tina1248,Tinà Sambal,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+tira1254,Tira,heib1242,Heibanic,1,1,1,1,0,1,0,0,0,1,0,1
+tiri1258,Tiri-Mea,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+tiri1261,Tiri,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+tiru1241,Tiruray,aust1307,Austronesian,0,1,1,1,1,0,0,0,0,0,0,1
+tita1241,Titan,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+tivv1240,Tiv,atla1278,Atlantic-Congo,1,1,0,1,0,0,0,0,1,1,0,1
+toab1237,To'abaita,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+toar1246,Toaripi,nucl1580,Eleman,0,1,1,0,0,0,0,1,0,0,0,1
+toba1268,Toba-Enenlhet,leng1261,Lengua-Mascoy,1,1,1,0,0,1,0,1,0,0,0,1
+tobe1252,Tobelo,nort2923,North Halmahera,1,1,1,1,1,1,0,1,1,0,0,1
+toda1252,Toda,drav1251,Dravidian,1,0,1,0,0,0,0,0,0,0,0,1
+toho1245,Tohono O'odham,utoa1244,Uto-Aztecan,1,1,1,1,1,0,1,0,1,0,0,1
+tojo1241,Tojolabal,maya1287,Mayan,1,1,1,1,1,0,0,1,1,0,1,1
+toke1240,Tokelau,aust1307,Austronesian,0,1,1,0,1,0,1,1,1,0,0,1
+tokp1240,Tok Pisin,indo1319,Indo-European,1,1,1,0,0,0,0,1,1,1,0,1
+toll1241,Tol,jica1245,Jicaquean,0,1,1,1,0,0,0,0,0,0,1,1
+tolo1255,Tolomako,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,0,0,1
+toma1245,Toma,mand1469,Mande,0,1,0,1,1,0,0,1,1,1,1,1
+tomb1244,Tombonuo,aust1307,Austronesian,1,1,1,1,0,0,0,1,1,0,0,0
+tomm1242,Tommo So Dogon,dogo1299,Dogon,0,1,1,1,1,0,0,1,0,1,1,1
+tond1249,Tondi Songway Kiini,song1307,Songhay,1,1,1,0,1,0,0,0,1,0,0,1
+tong1308,Maniq,aust1305,Austroasiatic,0,1,1,1,0,0,0,0,0,1,0,1
+tong1318,Tonga (Zambia),atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,1,1,0,1
+tong1325,Tonga (Tonga Islands),aust1307,Austronesian,0,1,1,0,1,0,1,1,1,0,0,1
+tong1329,Tongva,utoa1244,Uto-Aztecan,0,1,1,0,0,0,0,1,0,0,0,1
+toor1238,Tooro,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,0,0,1,0,1
+tora1259,Torau,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,0,0,1
+torr1261,Torres Strait-Lockhart River Creole,indo1319,Indo-European,1,1,1,0,1,0,0,0,1,0,0,1
+tosk1239,Northern Tosk Albanian,indo1319,Indo-European,0,1,1,1,1,1,1,1,0,1,1,1
+tote1238,Totela,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,0,1,0,1
+toto1302,Toto,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,1,0,0,1
+trin1274,Trinitario-Javeriano-Loretano,araw1281,Arawakan,1,1,1,1,1,1,0,0,0,0,0,1
+trio1238,Trió,cari1283,Cariban,0,1,0,1,0,0,0,0,0,1,1,0
+tsam1247,Tsamai,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,1,0,0,1,1
+tsat1238,Tsat,aust1307,Austronesian,1,1,0,0,0,0,0,1,0,0,0,1
+tsha1245,Tshangla,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,0,0,0,0,1
+tsis1238,Salka-Tsishingini,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,1,0,1
+tsix1234,Ts'ixa,khoe1240,Khoe-Kwadi,1,1,1,0,1,1,0,1,1,1,0,1
+tsog1243,Tsogo,atla1278,Atlantic-Congo,0,1,1,0,1,0,0,1,1,1,0,1
+tson1249,Tsonga,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,0,0,0,1
+tsou1248,Tsou,aust1307,Austronesian,1,0,1,0,1,0,1,1,1,0,1,1
+tswa1253,Tswana,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,1,1,0,1
+tswa1255,Tswa,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,1,0,1
+tuba1278,Tübatulabal,utoa1244,Uto-Aztecan,0,1,1,1,0,0,0,0,0,0,1,1
+tuca1252,Tucano,tuca1253,Tucanoan,1,0,0,0,0,1,0,1,0,0,1,1
+tuge1241,Tugen,nilo1247,Nilotic,0,1,1,1,1,0,0,0,0,1,0,1
+tugu1245,Tugun,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+tuka1248,Tukang Besi North,aust1307,Austronesian,1,1,1,1,1,0,0,1,0,0,0,1
+tuki1240,Tuki,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,0,1,0,1
+tula1252,Tula,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,0,1
+tule1245,Tule-Kaweah Yokuts,yoku1255,Yokutsan,0,1,1,1,0,0,0,0,0,0,0,1
+tulu1258,Tulu,drav1251,Dravidian,0,1,1,0,0,1,0,1,0,0,1,1
+tuml1238,Tumleo,aust1307,Austronesian,0,0,1,0,0,0,0,0,0,0,0,1
+tumu1242,Tumulung Sisaala,atla1278,Atlantic-Congo,1,0,0,0,1,0,0,1,0,1,0,1
+tune1261,Tunen,atla1278,Atlantic-Congo,0,1,1,0,0,0,0,0,0,1,0,1
+tung1290,Tungag,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,1,0,1
+tunn1238,Tunni,afro1255,Afro-Asiatic,1,1,1,1,1,1,1,1,0,0,1,1
+tupi1273,Tupinambá,tupi1275,Tupian,1,1,1,1,0,0,0,1,0,0,1,1
+turk1303,Khalaj Turkic,turk1311,Turkic,0,1,1,0,0,0,0,0,0,1,1,1
+turk1304,Turkmen,turk1311,Turkic,0,1,1,1,0,0,0,0,0,1,1,1
+turk1308,Turkana,nilo1247,Nilotic,1,1,1,0,0,1,0,0,0,1,1,1
+tusc1257,Tuscarora,iroq1247,Iroquoian,1,0,1,1,1,1,0,1,0,1,0,1
+tutu1241,Tutuba,aust1307,Austronesian,1,1,1,1,1,0,0,0,0,0,0,1
+tuva1244,Tuvalu,aust1307,Austronesian,1,1,1,1,1,0,1,1,0,0,0,1
+tuvi1240,Tuvinian,turk1311,Turkic,0,0,1,1,0,0,0,0,0,0,1,1
+tuwa1243,Tuwali Ifugao,aust1307,Austronesian,0,0,1,0,1,0,1,0,0,0,1,1
+tuwu1238,Tuwuli,atla1278,Atlantic-Congo,0,1,1,1,1,1,0,0,0,1,0,1
+tver1240,Tver,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+twan1247,Twana,sali1255,Salishan,1,1,1,1,1,0,0,0,0,1,1,1
+ubir1237,Ubir,aust1307,Austronesian,0,1,1,0,0,0,0,0,0,0,0,1
+ubyk1235,Ubykh,abkh1242,Abkhaz-Adyge,0,1,1,1,1,0,0,0,0,1,0,1
+udih1248,Udihe,tung1282,Tungusic,0,1,1,1,1,0,0,1,0,1,1,1
+udii1243,Udi,nakh1245,Nakh-Daghestanian,1,1,1,1,0,0,0,1,1,0,1,1
+uduk1239,Uduk,koma1264,Koman,1,1,1,1,0,0,0,1,1,1,1,1
+ugar1238,Ugaritic,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,1,0,1,1,1
+ughe1237,Ughele,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+ugon1239,Ugong,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,0,0,0,1
+ukaa1243,Ukaan,atla1278,Atlantic-Congo,0,0,0,0,0,0,0,0,0,1,0,1
+ukra1253,Ukrainian,indo1319,Indo-European,0,1,1,1,0,1,0,0,1,1,1,1
+ulch1241,Ulch,tung1282,Tungusic,0,1,1,1,0,0,0,1,0,0,1,1
+ulit1238,Ulithian,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,1,1
+ulwa1239,Ulwa,misu1242,Misumalpan,0,1,1,0,1,0,0,1,0,0,1,1
+umaa1242,Uma,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+uman1240,Umanakaina,daga1274,Dagan,0,1,1,1,0,0,0,1,1,0,1,1
+umbu1257,Umbundu,atla1278,Atlantic-Congo,1,1,1,0,0,0,0,1,0,0,0,1
+umbu1258,Umbu-Ungu,nucl1709,Nuclear Trans New Guinea,0,1,1,0,1,0,0,0,0,0,1,1
+umes1235,Ume Saami,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+umii1235,Umiida-Unggarangu,worr1236,Worrorran,0,1,1,1,0,1,0,1,0,0,0,1
+umot1240,Umotína,boro1281,Bororoan,0,1,0,0,0,0,0,0,0,0,0,1
+unaa1239,Una,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,1,0,1,1
+unea1237,Uneapa,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,0,0,1
+unua1237,Unua,aust1307,Austronesian,1,1,1,0,0,0,0,0,0,0,0,1
+uppe1275,Upper Necaxa Totonac,toto1251,Totonacan,0,1,1,1,1,0,0,0,1,1,1,1
+uppe1427,Upper Kinabatangan,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+uppe1439,Upper Chehalis,sali1255,Salishan,1,1,1,1,1,1,1,0,0,0,1,1
+uraa1244,Ura,sino1245,Sino-Tibetan,0,1,1,1,1,0,0,0,0,1,0,1
+urak1238,Urak Lawoi',aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+urav1235,Ura (Vanuatu),aust1307,Austronesian,1,1,1,1,1,0,1,0,0,0,0,1
+urim1252,Urim,nucl1708,Nuclear Torricelli,0,1,1,1,1,0,1,1,0,0,0,1
+urip1239,Uripiv-Wala-Rano-Atchin,aust1307,Austronesian,1,1,1,0,1,0,0,0,1,0,1,1
+urni1239,Urningangg,giim1238,Giimbiyu,0,0,1,0,0,1,0,0,1,0,0,1
+urua1242,Uruava,aust1307,Austronesian,0,1,1,0,1,0,1,0,1,0,0,1
+uruu1244,Uru,uruc1242,Uru-Chipaya,0,1,1,1,0,0,0,0,0,0,1,1
+usan1239,Usan,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,0,0,0,1,1
+utes1238,Ute-Southern Paiute,utoa1244,Uto-Aztecan,0,1,1,1,1,0,0,1,1,1,1,1
+uuuu1243,U,aust1305,Austroasiatic,0,1,0,0,0,0,0,0,0,0,0,1
+vano1237,Lovono,aust1307,Austronesian,0,1,1,0,0,0,0,1,0,0,0,1
+veps1250,Veps,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+vera1241,Vera'a,aust1307,Austronesian,0,1,1,0,1,0,1,0,0,0,0,1
+viem1243,Viemo,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,1,1,0,1
+viet1252,Vietnamese,aust1305,Austroasiatic,0,1,0,0,1,0,0,0,0,0,0,1
+vinm1237,Neve'ei,aust1307,Austronesian,1,1,1,1,0,0,1,0,0,0,1,1
+voro1241,Võro-Mulgi-Tartu,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+voti1245,Votic,ural1272,Uralic,0,1,1,0,0,0,0,1,1,0,1,1
+vunj1238,Vunjo,atla1278,Atlantic-Congo,1,1,1,1,0,0,0,0,0,1,0,1
+vure1239,Vurës,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,1,0,1
+vwan1235,Vwanji,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,0,0,0,0,1
+waga1260,Wagaya,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,1,0,1,1,1
+waig1244,Ambel,aust1307,Austronesian,0,1,0,0,1,0,1,1,0,1,0,1
+waim1251,Waima,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,0,0,1
+waim1252,Waima'a,aust1307,Austronesian,0,1,1,0,0,0,1,1,0,0,0,1
+waim1253,Waimiri-Atroari,cari1283,Cariban,0,1,1,0,0,0,0,1,0,0,0,1
+waiw1244,Waiwai,cari1283,Cariban,1,1,1,1,0,0,0,0,0,1,0,0
+waja1257,Wajarri,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+waja1259,Waja,atla1278,Atlantic-Congo,0,0,1,1,0,0,0,1,0,1,0,1
+wala1266,Wala,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+wall1257,East Uvean,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,0,1
+walm1241,Walmajarri-Juwaliny,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,1,0
+wamb1257,Wambule,sino1245,Sino-Tibetan,0,1,1,1,0,1,1,0,0,1,1,1
+wamb1258,Wambayan,mirn1241,Mirndi,0,0,1,1,0,1,0,1,0,1,0,1
+wamb1259,Wambon,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,0,0,1,0,0,1,0
+wand1267,Wandamen,aust1307,Austronesian,1,1,1,0,1,0,1,1,0,1,0,1
+wand1278,Wandala,afro1255,Afro-Asiatic,0,1,1,1,0,1,0,1,0,0,1,0
+wang1291,Ngiyambaa,pama1250,Pama-Nyungan,0,0,1,1,1,0,0,1,0,1,0,0
+wanm1242,Wanman,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,0,1,1,1
+wann1242,Wan,mand1469,Mande,0,1,1,1,1,0,0,1,1,0,0,0
+wapi1253,Wapishana,araw1281,Arawakan,1,1,1,1,0,1,0,0,1,0,0,1
+wapp1239,Wappo,yuki1242,Yuki-Wappo,0,0,1,0,0,0,0,0,1,0,0,1
+wara1292,Samue,atla1278,Atlantic-Congo,0,1,0,1,1,0,1,0,0,1,0,1
+wara1294,Anta-Komnzo-Wára-Wérè-Kémä,more1255,Yam,0,0,1,1,1,1,1,1,0,1,1,1
+wara1300,Waray (Philippines),aust1307,Austronesian,0,1,1,1,1,1,1,1,0,0,0,1
+ward1246,Wardaman,yang1287,Yangmanic,0,0,1,1,0,0,0,0,1,1,0,1
+ware1253,Warembori,aust1307,Austronesian,0,1,1,1,0,0,0,0,0,1,0,1
+ware1255,Warekena do San Miguel,araw1281,Arawakan,1,1,1,1,0,1,0,1,0,0,0,1
+wari1268,Wari',chap1271,Chapacuran,0,1,0,0,0,1,0,1,1,0,0,1
+warj1242,War-Jaintia,aust1305,Austroasiatic,0,1,1,0,1,1,0,1,1,0,0,1
+warl1254,Warlpiri,pama1250,Pama-Nyungan,0,1,1,0,0,0,0,1,0,1,1,1
+warl1255,Warlmanpa,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,1,0,0,0
+warl1256,Warluwara,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,0,0,1,0,1
+waro1242,Waropen,aust1307,Austronesian,0,1,1,0,1,0,0,1,0,0,0,1
+warr1255,Warrgamay,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,0
+warr1258,Warrwa,nyul1248,Nyulnyulan,0,1,1,0,0,0,0,0,1,0,0,1
+waru1264,Warrongo,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,1
+waru1265,Warumungu,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,1,0,0,1,1
+wask1241,Waskia,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,1,0,1,1
+wath1238,Wathawurrung,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+waur1244,Waurá,araw1281,Arawakan,0,1,1,1,0,0,0,0,1,0,1,0
+wawa1246,Wawa,atla1278,Atlantic-Congo,0,1,1,1,1,0,0,1,0,0,0,1
+waya1268,Waya (Western Fijian),aust1307,Austronesian,1,1,1,0,1,0,0,1,0,1,0,1
+waya1269,Wayana,cari1283,Cariban,0,1,1,1,0,0,0,1,0,0,1,0
+wayu1241,Wayu,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,0,1,1,1
+wayu1243,Wayuu,araw1281,Arawakan,1,1,1,0,1,1,1,1,1,0,1,1
+weda1241,Wedau,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,0,0,1
+wels1247,Welsh,indo1319,Indo-European,0,1,1,0,1,1,0,1,0,1,1,1
+weri1253,Weri,kuni1270,Kunimaipan,0,1,1,0,0,1,0,1,1,1,1,1
+west2354,Western Frisian,indo1319,Indo-European,0,1,1,0,1,0,1,0,1,0,1,1
+west2369,Iranian Persian,indo1319,Indo-European,1,1,1,1,1,0,1,1,0,0,1,1
+west2386,Western Panjabi,indo1319,Indo-European,0,1,1,1,0,1,0,0,0,0,1,1
+west2392,Western Mari,ural1272,Uralic,0,1,1,0,0,0,0,1,0,0,1,1
+west2396,Western Lawa,aust1305,Austroasiatic,1,1,0,0,0,0,0,1,1,0,0,1
+west2397,Western Bru,aust1305,Austroasiatic,0,1,1,0,0,0,0,1,0,0,0,1
+west2415,Western Tamang,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,1,0,0,1
+west2417,Western Muya,sino1245,Sino-Tibetan,0,0,1,1,0,0,0,0,0,0,0,1
+west2418,Western Magar,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,0,0,1,1,1
+west2430,Western Xiangxi Miao,hmon1336,Hmong-Mien,1,1,1,0,0,0,0,1,1,1,0,0
+west2441,Western Arrarnta,pama1250,Pama-Nyungan,1,1,1,1,1,0,0,0,0,0,0,1
+west2466,Western Karaboro,atla1278,Atlantic-Congo,1,1,1,1,1,1,0,1,0,1,0,1
+west2516,West Uvean,aust1307,Austronesian,1,1,1,0,1,0,1,0,0,0,0,1
+west2538,West Tarangan,aust1307,Austronesian,1,0,1,1,1,0,1,1,0,0,1,1
+west2548,West Damar,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,0,0,1
+west2555,Western Bukidnon Manobo,aust1307,Austronesian,1,1,1,0,1,0,0,0,1,0,0,1
+west2557,Western Subanon,aust1307,Austronesian,1,1,1,1,0,0,0,1,0,0,1,1
+west2560,West Coast Bajau,aust1307,Austronesian,1,1,1,0,1,0,0,1,1,0,0,1
+west2564,West Berawan,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,0,1
+west2594,Western Dani,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,1,0,0,1,1
+west2599,West Kewa,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,0,1,1
+west2600,West Makian,nort2923,North Halmahera,1,1,1,0,1,0,0,0,0,0,0,1
+west2615,Western Apache,atha1245,Athabaskan-Eyak-Tlingit,1,1,1,1,0,0,0,0,1,0,0,1
+west2618,Western Canadian Inuktitut,eski1264,Eskimo-Aleut,1,0,1,0,0,0,0,0,0,1,1,1
+west2624,Western Huasteca Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,0,0,0,1,0,0,0,1
+west2632,Western Keres,kere1287,Keresan,0,0,1,0,0,0,0,1,0,0,0,1
+west2635,Akateko,maya1287,Mayan,1,1,1,1,1,1,0,0,0,0,1,1
+west2644,Western Highland Chatino,otom1299,Otomanguean,0,1,1,1,0,0,0,0,0,0,1,1
+west2650,Western Cham,aust1307,Austronesian,1,1,0,0,0,0,0,1,1,0,0,1
+west2763,Western Neo-Aramaic,afro1255,Afro-Asiatic,1,1,1,1,1,1,0,0,0,0,1,1
+west2778,Western Durango Nahuatl,utoa1244,Uto-Aztecan,1,1,1,1,1,0,0,0,1,0,1,0
+whit1269,Whitesands,aust1307,Austronesian,1,1,1,1,0,0,0,0,0,1,0,1
+wikm1247,Wik-Mungkan,pama1250,Pama-Nyungan,0,1,1,0,1,0,0,0,0,0,1,1
+wila1240,Wilawila,worr1236,Worrorran,0,1,1,1,0,0,0,1,0,0,0,1
+winj1235,Winjarumi,worr1236,Worrorran,0,1,1,1,0,1,0,1,0,1,0,1
+wint1259,Wintu,wint1258,Wintuan,1,1,1,1,0,0,0,1,0,1,1,1
+wira1265,Wirangu,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,0,0,0,0,1
+woii1237,Woi,aust1307,Austronesian,1,1,1,0,0,0,0,1,1,1,0,1
+woiw1237,Woiwurrung-Thagungwurrung,pama1250,Pama-Nyungan,0,1,1,0,0,0,0,1,0,0,1,1
+wola1242,Wolaytta,gong1255,Ta-Ne-Omotic,0,1,1,1,1,1,1,1,0,1,1,1
+wola1253,Wolane,afro1255,Afro-Asiatic,0,1,0,1,1,1,0,0,1,1,1,1
+wole1240,Woleaian,aust1307,Austronesian,1,1,1,0,0,0,0,0,1,0,0,1
+woli1241,Wolio,aust1307,Austronesian,1,1,1,0,0,0,0,1,0,1,0,1
+woly1239,Wolyamidi,worr1236,Worrorran,0,0,1,1,0,1,0,1,0,1,0,1
+wood1236,Woods Cree,algi1248,Algic,1,1,1,1,0,0,0,1,0,0,1,0
+worr1237,Worrorra,worr1236,Worrorran,0,1,1,1,0,1,0,1,0,0,0,1
+wotu1240,Wotu,aust1307,Austronesian,0,1,1,1,0,0,0,1,0,0,1,1
+woun1238,Woun Meu,choc1280,Chocoan,0,1,1,1,1,0,0,1,0,0,1,1
+wuch1236,Wu Chinese,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,0,0,0,0,1
+wudi1238,Wuding-Luquan Yi,sino1245,Sino-Tibetan,1,1,0,0,0,1,0,1,0,0,0,1
+wuna1249,Wunambal,worr1236,Worrorran,0,1,1,1,0,1,0,1,0,0,0,0
+wurl1240,Wurla,worr1236,Worrorran,0,0,1,1,0,1,0,1,0,1,0,1
+wusa1235,Wusa Nasu,sino1245,Sino-Tibetan,1,1,0,0,0,0,0,1,1,0,0,1
+wutu1241,Wutunhua,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+wuvu1239,Wuvulu-Aua,aust1307,Austronesian,0,1,1,0,0,0,0,1,1,0,0,1
+wyan1247,Huron-Wyandot,iroq1247,Iroquoian,0,0,1,1,0,0,0,0,0,0,0,0
+xamt1239,Xamtanga,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,1,1,1,1
+xara1244,Xârâcùù,aust1307,Austronesian,1,1,1,0,1,0,0,1,0,0,0,1
+xava1240,Xavánte,nucl1710,Nuclear-Macro-Je,1,1,1,0,0,0,0,1,0,1,0,1
+xhos1239,Xhosa,atla1278,Atlantic-Congo,0,1,1,1,0,0,1,0,0,1,0,1
+xinc1242,Xinca-Chiquimulilla,xinc1237,Xincan,1,1,1,1,1,0,0,0,1,0,1,1
+xinc1243,Xinca-Yupiltepeque,xinc1237,Xincan,0,1,1,1,1,0,0,0,1,0,1,1
+xinc1246,Xinca-Guazacapan,xinc1237,Xincan,1,1,1,1,1,0,0,0,1,0,1,1
+xink1235,Xinka-Jumaytepeque,xinc1237,Xincan,1,1,1,1,1,0,0,0,1,0,1,1
+xish1235,Xishanba Lalo,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,0,0,0,1
+xokl1240,Xokleng,nucl1710,Nuclear-Macro-Je,1,1,1,0,1,1,0,1,0,0,1,1
+yaak1241,Yaaku,afro1255,Afro-Asiatic,0,1,1,1,1,1,0,0,0,1,1,1
+yabe1254,Yabem,aust1307,Austronesian,0,1,1,0,0,0,0,0,1,1,0,1
+yaey1239,Yaeyama,japo1237,Japonic,1,1,1,1,0,0,0,1,1,0,0,1
+yagu1244,Yagua,peba1241,Peba-Yagua,0,1,1,1,0,0,0,0,0,0,0,1
+yaka1269,Yaka-Pelende-Lonzo,atla1278,Atlantic-Congo,1,0,1,1,0,0,0,0,0,1,0,1
+yaka1272,Yaka (Central African Republic),atla1278,Atlantic-Congo,0,1,1,0,1,1,0,0,0,1,0,1
+yaka1277,Yakan,aust1307,Austronesian,0,1,1,0,1,0,0,0,0,1,0,1
+yaki1237,Northwest Sahaptin,saha1239,Sahaptian,0,0,1,1,0,0,0,1,1,0,0,1
+yakk1236,Yakkha,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,0,0,0,0,1
+yako1252,Yakoma,atla1278,Atlantic-Congo,1,1,1,0,1,0,0,1,1,0,0,1
+yaku1245,Sakha,turk1311,Turkic,0,1,1,0,0,0,0,1,0,1,1,1
+yala1262,Yalarnnga,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,1,0,1,0,1
+yala1266,Yalahatan-Haruru-Awaiya,aust1307,Austronesian,0,0,1,0,0,0,0,0,0,1,0,0
+yami1254,Yami,aust1307,Austronesian,1,0,1,1,0,0,0,0,0,0,0,1
+yami1256,Yaminahua,pano1259,Pano-Tacanan,1,1,1,1,0,0,0,1,0,0,1,1
+yamp1242,Yamphu,sino1245,Sino-Tibetan,0,1,1,1,0,0,0,1,0,0,1,1
+yand1253,Yandruwandha,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,0,0
+yane1238,Yanesha',araw1281,Arawakan,1,1,1,1,0,1,0,1,1,0,1,1
+yank1247,Yankunytjatjara,pama1250,Pama-Nyungan,0,0,1,0,1,0,0,1,1,0,0,1
+yano1261,Yanomamö,yano1268,Yanomamic,1,1,1,1,1,1,0,1,1,0,1,1
+yano1262,Yanomám,yano1268,Yanomamic,1,0,0,0,0,1,0,1,0,0,1,1
+yany1243,Yanyuwa,pama1250,Pama-Nyungan,0,0,1,0,0,1,0,1,1,1,0,0
+yaoo1241,Yao,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,1
+yaou1238,Yaouré,mand1469,Mande,0,1,0,1,1,0,0,1,1,1,0,1
+yape1248,Yapese,aust1307,Austronesian,1,1,1,0,1,0,0,0,0,0,0,1
+yapu1240,Yeri,nucl1708,Nuclear Torricelli,0,1,1,0,0,1,0,1,1,1,1,1
+yaqu1251,Yaqui,utoa1244,Uto-Aztecan,0,1,1,1,1,0,0,1,0,0,1,1
+yare1248,Yareba,yare1250,Yareban,1,0,1,0,1,0,0,0,1,1,1,1
+yasa1242,Yasa,atla1278,Atlantic-Congo,0,1,0,0,0,0,0,0,0,1,0,1
+yatz1235,Yatzachi Zapotec,otom1299,Otomanguean,0,1,1,1,1,0,1,0,1,0,1,1
+yaul1241,Ulwa (Papua New Guinea),kera1258,Keram,0,1,1,1,0,0,0,1,1,0,0,1
+yaum1237,Yau-Nungon,nucl1709,Nuclear Trans New Guinea,0,1,1,1,0,0,0,0,0,0,1,1
+yavi1244,Yavitero-Pareni,araw1281,Arawakan,1,1,1,0,0,0,0,1,1,0,1,1
+yawa1260,Yawanawa,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,1,0,0,1,1
+yawa1261,Yawalapití,araw1281,Arawakan,0,1,0,1,0,1,0,0,0,0,0,1
+yawi1239,Yawijibaya,worr1236,Worrorran,0,1,1,1,0,1,0,1,0,0,0,1
+yawu1244,Yawuru,nyul1248,Nyulnyulan,0,0,1,1,0,0,0,0,0,1,0,0
+yayg1236,Yaygir,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,0,0,0,0,1
+yecu1235,Yecuatla Totonac,toto1251,Totonacan,0,1,1,1,1,0,0,1,0,1,1,1
+yems1235,Yemsa,gong1255,Ta-Ne-Omotic,0,1,1,1,1,1,0,1,0,0,1,1
+yess1239,Yessan-Mayo,sepi1257,Sepik,0,1,1,0,0,1,0,1,0,1,0,1
+yeyi1239,Yeyi,atla1278,Atlantic-Congo,0,0,1,0,0,0,0,1,1,1,0,1
+yidi1250,Yidiñ,pama1250,Pama-Nyungan,0,1,1,0,0,0,0,1,1,0,0,1
+yima1243,Yimas,lowe1423,Lower Sepik,1,1,1,0,0,1,0,1,0,1,0,1
+yinc1238,Yinchia,aust1305,Austroasiatic,0,1,0,0,0,0,0,0,0,0,0,1
+yind1247,Yindjibarndi,pama1250,Pama-Nyungan,0,1,1,1,0,0,0,0,0,1,0,1
+yind1248,Yindjilandji,pama1250,Pama-Nyungan,0,0,1,0,0,0,0,1,0,1,0,1
+yine1238,Yine,araw1281,Arawakan,1,1,1,0,0,1,0,0,1,1,1,0
+ying1247,Yinggarda,pama1250,Pama-Nyungan,0,0,0,0,1,0,0,0,0,0,0,1
+yoga1237,Yogad,aust1307,Austronesian,1,1,1,1,1,0,0,0,1,0,0,1
+yoku1256,Northern Yokuts,yoku1255,Yokutsan,0,1,1,1,0,0,0,1,1,0,0,1
+yona1241,Yonaguni,japo1237,Japonic,1,1,1,1,0,0,0,1,1,1,0,1
+yong1270,Narua,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,0,0,0,1
+yong1276,Yongbei Zhuang,taik1256,Tai-Kadai,1,1,0,0,0,0,0,1,0,0,0,1
+yong1280,Yonggom,nucl1709,Nuclear Trans New Guinea,0,1,1,0,0,1,0,1,1,0,1,1
+yora1241,Yora,pano1259,Pano-Tacanan,0,1,1,1,0,0,0,1,1,0,1,1
+yort1237,Yorta Yorta,pama1250,Pama-Nyungan,0,0,0,0,0,0,0,1,0,0,1,1
+youl1235,Youle Jinuo,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,0,1
+youn1235,Younuo Bunu,hmon1336,Hmong-Mien,1,1,0,0,0,0,0,1,0,0,0,1
+yuca1254,Yucatec Maya,maya1287,Mayan,0,1,1,1,1,0,0,0,0,0,1,1
+yucu1253,Yucuna,araw1281,Arawakan,0,0,0,0,1,1,0,1,0,0,0,1
+yuec1235,Yue Chinese,sino1245,Sino-Tibetan,1,1,1,1,1,1,1,1,0,0,0,1
+yuki1243,Northern Yukian,yuki1242,Yuki-Wappo,1,0,1,1,0,0,0,0,0,0,0,1
+yukp1241,Yukpa,cari1283,Cariban,1,1,1,1,0,0,0,1,1,0,1,1
+yulp1239,Yulparija,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,1,0,1,1,1
+yulu1243,Yulu-Binga,cent2225,Central Sudanic,1,1,1,0,0,0,0,1,1,0,1,1
+yuqu1240,Yuqui,tupi1275,Tupian,1,0,1,1,0,0,0,1,0,0,1,1
+yuro1248,Yurok,algi1248,Algic,1,1,0,0,1,0,0,1,1,0,0,0
+yuwa1242,Yuwaalaraay,pama1250,Pama-Nyungan,0,0,1,1,0,0,0,1,0,0,0,1
+zaba1237,Zabana,aust1307,Austronesian,1,1,1,1,1,0,0,1,1,1,0,1
+zaca1241,Zacatlán-Ahuacatlán-Tepetzintla Nahuatl,utoa1244,Uto-Aztecan,0,1,1,1,1,0,0,0,1,1,1,1
+zaca1242,Zacatepec Chatino,otom1299,Otomanguean,1,1,1,1,0,0,0,0,1,0,1,1
+zagh1240,Beria,saha1256,Saharan,1,1,1,1,1,0,1,1,0,0,1,0
+zaiw1241,Zaiwa,sino1245,Sino-Tibetan,1,1,1,0,0,0,0,1,1,1,0,1
+zakh1243,Zakhring,sino1245,Sino-Tibetan,0,1,1,0,0,0,0,1,0,0,0,1
+zamb1245,Zamba,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,0,1,1,0,1
+zand1248,Zande,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,0,1,1
+zani1235,Zaniza Zapotec,otom1299,Otomanguean,1,1,1,1,1,1,0,1,0,0,1,1
+zapa1253,Záparo,zapa1251,Zaparoan,0,0,1,1,0,1,1,0,1,1,0,1
+zarm1239,Zarma-Kaado,song1307,Songhay,1,1,1,1,1,0,1,1,0,1,0,1
+zaye1235,Lahta-Zayein Karen,sino1245,Sino-Tibetan,0,1,0,0,0,0,0,0,1,0,0,1
+zays1235,Zayse-Zergulla,gong1255,Ta-Ne-Omotic,0,1,1,1,1,1,0,1,1,0,1,1
+zeme1240,Zeme Naga,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,0,0,0,1
+zenz1235,Zenzontepec Chatino,otom1299,Otomanguean,0,1,1,1,1,0,1,0,0,0,1,1
+zhab1238,Zhaba,sino1245,Sino-Tibetan,1,1,1,1,0,0,0,1,1,0,0,1
+zigu1244,Zigula-Mushungulu,atla1278,Atlantic-Congo,0,0,0,0,0,0,0,0,0,1,0,1
+zinz1238,Zinza,atla1278,Atlantic-Congo,0,1,1,1,0,0,0,1,0,1,0,0
+zoog1238,Zoogocho Zapotec,otom1299,Otomanguean,1,1,1,1,1,0,0,0,0,0,1,1
+zulg1242,Zulgo-Gemzek,afro1255,Afro-Asiatic,0,1,1,1,0,0,0,0,0,0,1,1
+zulu1248,Zulu,atla1278,Atlantic-Congo,0,0,0,0,0,0,0,1,0,1,0,1
