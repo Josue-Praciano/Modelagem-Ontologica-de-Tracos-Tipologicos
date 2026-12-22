@@ -1,8 +1,6 @@
 ![Logo PPGI UFRJ](imagens/PPGI-ufrj-logo.png)
 
-# Pesquisa em Linguística Computacional e Ontologias — PPGI/UFRJ
-
-# Integração de Glottolog, Grambank e OLiA na Estruturação de Línguas para LLMs e MNMT
+# Modelagem Ontológica de Traços Tipológicos para Categorização em MNMT
 
 Resumo: Este repositório contém o pipeline completo desenvolvido para integrar dados genealógicos (**Glottolog**), traços tipológicos empíricos (**Grambank** no padrão CLDF) e ontologias formais modulares (**OLiA** — *Ontologies of Linguistic Annotation*), visando estruturar, comparar e visualizar o perfil gramatical de línguas em cenários de Tradução Automática Neural Multilíngue (MNMT) e Modelos de Linguagem (LLMs/SLMs).
 
@@ -14,7 +12,7 @@ Autor: Josué David Praciano [Programa de Pós-Graduação em Informática/UFRJ]
 
 ## Metodologia do Projeto
 
-A arquitetura semântica foi estruturada em três camadas modulares — genealogia (Glottolog), traços empíricos (Grambank) e formalização ontológica (OLiA) —, substituindo o GOLD (*General Ontology for Linguistic Description*) pela OLiA devido à sua manutenção ativa no ecossistema LLOD (*Linguistic Linked Open Data*) e à separação entre Modelos de Anotação e Modelo de Referência via *Linking Models*.
+A arquitetura semântica foi estruturada em três camadas modulares, genealogia (Glottolog), traços empíricos (Grambank) e formalização ontológica (OLiA), substituindo o GOLD (*General Ontology for Linguistic Description*) pela OLiA devido à sua manutenção ativa no ecossistema LLOD (*Linguistic Linked Open Data*) e à separação entre Modelos de Anotação e Modelo de Referência via *Linking Models*.
 
 O pipeline foi dividido em quatro etapas principais: geração do modelo de anotação, criação do modelo de ligação, geração de instâncias/validação via SPARQL e extração matricial/análise visual.
 
