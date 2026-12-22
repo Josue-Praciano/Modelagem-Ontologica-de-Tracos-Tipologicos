@@ -1,4 +1,4 @@
-![imagens](https://github.com/Josue-Praciano/verbos-psicol-gicos-separabilidade-linear/blob/main/imagens/PPGI-ufrj-logo.png)
+![imagens](https://github.com/Josue-Praciano/Modelagem-Ontologica-de-Tracos-Tipologicos/imagens/PPGI-ufrj-logo.png)
 
 # Pesquisa em Linguística Computacional e Ontologias — PPGI/UFRJ
 
@@ -37,7 +37,7 @@ Cruzamento entre os identificadores persistentes do Glottolog (`Glottocodes` e `
 Para inspecionar o recorte de pesquisa (**português, italiano, francês, occitano e japonês**), o grafo validado foi consultado via SPARQL e pivotado em uma matriz binária **Língua × Categoria OLiA**.
 - **Visualização de Dados:** Geração de um mapa de calor (*heatmap*) destacando o núcleo comum, a fronteira românico-japonesa e as divergências internas (`Negation` e `NumberFeature`).
 - **Visualização Ontológica:** Adoção de diagrama declarativo em **Mermaid** (em substituição a simulações físicas via `pyvis` e à reestruturação completa em UFO/OntoUML), permitindo versionamento em texto puro junto aos scripts e exportação vetorial em SVG.
-- scripts disponíveis em [6_extrair_matriz.py](scripts/6_extrair_matriz.py) e [7_gerar_heatmap.py](scripts/7_gerar_heatmap.py)
+- scripts disponíveis em [5_extrair_matriz.py](scripts/5_extrair_matriz.py) e [6_gerar_heatmap.py](scripts/6_gerar_heatmap.py)
 
 ---
 
@@ -52,9 +52,9 @@ Para inspecionar o recorte de pesquisa (**português, italiano, francês, occita
 
 ## Imagens disponibilizadas
 - Mapa de calor (*heatmap*) das 12 categorias OLiA para as 5 línguas em foco:
-![Heatmap das 5 línguas](heatmap_5_linguas.png)
+![imagens](https://github.com/Josue-Praciano/Modelagem-Ontologica-de-Tracos-Tipologicos/outputs/heatmap_5_linguas.png)
 - Diagrama estrutural da ontologia em 3 camadas (Glottolog $\rightarrow$ Grambank $\rightarrow$ OLiA) em Mermaid:
-![Diagrama Mermaid da Ontologia](imagens/diagrama_ontologia_mermaid.svg)
+![iamgens](https://github.com/Josue-Praciano/Modelagem-Ontologica-de-Tracos-Tipologicos/imagens/diagrama_ontologia_mermaid.png)
 
 ---
 
@@ -68,13 +68,13 @@ python scripts/2_gerar_linking.py
 python scripts/3_gerar_instancias.py
 python scripts/4_validar_grafo.py
 python scripts/5_extrair_matriz.py
-python scripts/_gerar_heatmap.py
+python scripts/6_gerar_heatmap.py
 ```
 
 ---
 
 ## Como citar:
-PRACIANO, J. D. Modelagem Ontológica de Traços Tipológicos para Categorização em MNMT. GitHub, 2026. Disponível em: https://github.com/Josue-Praciano/seu-repositorio.
+PRACIANO, J. D. Modelagem Ontológica de Traços Tipológicos para Categorização em MNMT. GitHub, 2026. Disponível em: https://github.com/Josue-Praciano/Modelagem-Ontologica-de-Tracos-Tipologicos.
 
 ---
 
@@ -82,5 +82,6 @@ PRACIANO, J. D. Modelagem Ontológica de Traços Tipológicos para Categorizaç�
 Este projeto utilizou o modelo Gemini (Google) de forma complementar para suporte técnico e desenvolvimento, aplicado nas seguintes tarefas:
 Estruturação do Pipeline e Depuração: Auxílio na escrita dos scripts em Python (rdflib, pandas, matplotlib/seaborn) e diagnóstico de inconsistências de URIs nas consultas SPARQL.
 Documentação e Visualização: Apoio na geração do diagrama declarativo em Mermaid e na revisão da documentação técnica.
+
 Nota: Toda a concepção conceitual da pesquisa, a fundamentação teórica de linguística computacional, as decisões de mapeamento ontológico e a análise crítica dos resultados foram de autoria inteiramente humana.
 

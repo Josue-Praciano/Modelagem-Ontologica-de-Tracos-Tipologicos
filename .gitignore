@@ -5,10 +5,7 @@ build/
 dist/
 wheels/
 *.egg-info
+lib/
 
 # Virtual environments
 .venv
-
-# Modelos salvos e arrays do NumPy
-*.joblib
-*.npy
